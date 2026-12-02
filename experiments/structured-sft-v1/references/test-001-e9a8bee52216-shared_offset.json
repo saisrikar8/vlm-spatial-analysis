@@ -1,0 +1,74 @@
+{
+  "id": "test-001-e9a8bee52216-shared_offset",
+  "condition": "shared_offset",
+  "field": [
+    7,
+    6,
+    3,
+    5,
+    2,
+    1,
+    3,
+    1,
+    6,
+    2,
+    1,
+    4
+  ],
+  "field_sha256": "e9a8bee52216f0049e21cb630ac0ccad0c3a39f106062408573a00ccd42c0ae8",
+  "points": [
+    {
+      "label": "A",
+      "index": 9,
+      "pixel": [
+        239,
+        236
+      ],
+      "displayed": 2
+    },
+    {
+      "label": "B",
+      "index": 4,
+      "pixel": [
+        91,
+        158
+      ],
+      "displayed": 2
+    }
+  ],
+  "displayed_a": 2,
+  "displayed_b": 2,
+  "target": {
+    "values": {
+      "A": {
+        "base": 2,
+        "offset": "s"
+      },
+      "B": {
+        "base": 2,
+        "offset": "s"
+      }
+    },
+    "offsets": {
+      "s": [
+        10,
+        20
+      ]
+    }
+  },
+  "feasible_readings": [
+    [
+      12,
+      12
+    ],
+    [
+      22,
+      22
+    ]
+  ],
+  "ground_truth": {
+    "true_a": 12,
+    "true_b": 12,
+    "true_difference_a_minus_b": 0
+  }
+}

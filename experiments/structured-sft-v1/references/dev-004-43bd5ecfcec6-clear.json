@@ -1,0 +1,72 @@
+{
+  "id": "dev-004-43bd5ecfcec6-clear",
+  "condition": "clear",
+  "field": [
+    1,
+    4,
+    5,
+    4,
+    8,
+    5,
+    8,
+    2,
+    8,
+    7,
+    2,
+    1
+  ],
+  "field_sha256": "43bd5ecfcec6647c09e16088e607b96ca566620df47c6655c2c2f81f8b84e8b5",
+  "points": [
+    {
+      "label": "A",
+      "index": 2,
+      "pixel": [
+        387,
+        80
+      ],
+      "displayed": 5
+    },
+    {
+      "label": "B",
+      "index": 5,
+      "pixel": [
+        239,
+        158
+      ],
+      "displayed": 5
+    }
+  ],
+  "displayed_a": 5,
+  "displayed_b": 5,
+  "target": {
+    "values": {
+      "A": {
+        "base": 5,
+        "offset": "s_A"
+      },
+      "B": {
+        "base": 5,
+        "offset": "s_B"
+      }
+    },
+    "offsets": {
+      "s_A": [
+        10
+      ],
+      "s_B": [
+        10
+      ]
+    }
+  },
+  "feasible_readings": [
+    [
+      15,
+      15
+    ]
+  ],
+  "ground_truth": {
+    "true_a": 15,
+    "true_b": 15,
+    "true_difference_a_minus_b": 0
+  }
+}

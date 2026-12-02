@@ -1,0 +1,9 @@
+{
+  "host": "hpc.brc.berkeley.edu",
+  "bundle_sha256": "d6cc561e7c2e976076460bc896a839dc2947a3d4653b451af18bf95fab88a136",
+  "remote_root": "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/arithmetic-d6cc561e7c2e",
+  "status": "completed_and_locally_reproduced",
+  "job_id": "40744514",
+  "scored_calls": 60,
+  "extra_control_calls": 1
+}

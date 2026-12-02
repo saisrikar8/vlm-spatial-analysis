@@ -1,0 +1,239 @@
+{
+  "experiment": "arithmetic_sanity_v1",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "generation": {
+    "do_sample": false,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 128,
+    "use_cache": true
+  },
+  "cases": [
+    {
+      "id": "case-00",
+      "a": 14,
+      "b": 12,
+      "answer": 2,
+      "prompts": {
+        "plain": "What is (14) minus (12)? Return only one number. Do not explain.",
+        "interval": "What is (14) minus (12)? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain.",
+        "offset": "A = (4) + 10. B = (2) + 10. What is A minus B? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain."
+      }
+    },
+    {
+      "id": "case-01",
+      "a": 18,
+      "b": 24,
+      "answer": -6,
+      "prompts": {
+        "plain": "What is (18) minus (24)? Return only one number. Do not explain.",
+        "interval": "What is (18) minus (24)? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain.",
+        "offset": "A = (8) + 10. B = (14) + 10. What is A minus B? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain."
+      }
+    },
+    {
+      "id": "case-02",
+      "a": 17,
+      "b": 12,
+      "answer": 5,
+      "prompts": {
+        "plain": "What is (17) minus (12)? Return only one number. Do not explain.",
+        "interval": "What is (17) minus (12)? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain.",
+        "offset": "A = (7) + 10. B = (2) + 10. What is A minus B? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain."
+      }
+    },
+    {
+      "id": "case-03",
+      "a": 24,
+      "b": 22,
+      "answer": 2,
+      "prompts": {
+        "plain": "What is (24) minus (22)? Return only one number. Do not explain.",
+        "interval": "What is (24) minus (22)? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain.",
+        "offset": "A = (14) + 10. B = (12) + 10. What is A minus B? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain."
+      }
+    },
+    {
+      "id": "case-04",
+      "a": 18,
+      "b": 21,
+      "answer": -3,
+      "prompts": {
+        "plain": "What is (18) minus (21)? Return only one number. Do not explain.",
+        "interval": "What is (18) minus (21)? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain.",
+        "offset": "A = (8) + 10. B = (11) + 10. What is A minus B? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain."
+      }
+    },
+    {
+      "id": "case-05",
+      "a": 21,
+      "b": 25,
+      "answer": -4,
+      "prompts": {
+        "plain": "What is (21) minus (25)? Return only one number. Do not explain.",
+        "interval": "What is (21) minus (25)? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain.",
+        "offset": "A = (11) + 10. B = (15) + 10. What is A minus B? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain."
+      }
+    },
+    {
+      "id": "case-06",
+      "a": 0,
+      "b": 0,
+      "answer": 0,
+      "prompts": {
+        "plain": "What is (0) minus (0)? Return only one number. Do not explain.",
+        "interval": "What is (0) minus (0)? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain.",
+        "offset": "A = (-10) + 10. B = (-10) + 10. What is A minus B? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain."
+      }
+    },
+    {
+      "id": "case-07",
+      "a": 5,
+      "b": 5,
+      "answer": 0,
+      "prompts": {
+        "plain": "What is (5) minus (5)? Return only one number. Do not explain.",
+        "interval": "What is (5) minus (5)? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain.",
+        "offset": "A = (-5) + 10. B = (-5) + 10. What is A minus B? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain."
+      }
+    },
+    {
+      "id": "case-08",
+      "a": 12,
+      "b": 14,
+      "answer": -2,
+      "prompts": {
+        "plain": "What is (12) minus (14)? Return only one number. Do not explain.",
+        "interval": "What is (12) minus (14)? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain.",
+        "offset": "A = (2) + 10. B = (4) + 10. What is A minus B? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain."
+      }
+    },
+    {
+      "id": "case-09",
+      "a": 1,
+      "b": 9,
+      "answer": -8,
+      "prompts": {
+        "plain": "What is (1) minus (9)? Return only one number. Do not explain.",
+        "interval": "What is (1) minus (9)? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain.",
+        "offset": "A = (-9) + 10. B = (-1) + 10. What is A minus B? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain."
+      }
+    },
+    {
+      "id": "case-10",
+      "a": 9,
+      "b": 1,
+      "answer": 8,
+      "prompts": {
+        "plain": "What is (9) minus (1)? Return only one number. Do not explain.",
+        "interval": "What is (9) minus (1)? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain.",
+        "offset": "A = (-1) + 10. B = (-9) + 10. What is A minus B? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain."
+      }
+    },
+    {
+      "id": "case-11",
+      "a": -3,
+      "b": 2,
+      "answer": -5,
+      "prompts": {
+        "plain": "What is (-3) minus (2)? Return only one number. Do not explain.",
+        "interval": "What is (-3) minus (2)? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain.",
+        "offset": "A = (-13) + 10. B = (-8) + 10. What is A minus B? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain."
+      }
+    },
+    {
+      "id": "case-12",
+      "a": 3,
+      "b": -2,
+      "answer": 5,
+      "prompts": {
+        "plain": "What is (3) minus (-2)? Return only one number. Do not explain.",
+        "interval": "What is (3) minus (-2)? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain.",
+        "offset": "A = (-7) + 10. B = (-12) + 10. What is A minus B? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain."
+      }
+    },
+    {
+      "id": "case-13",
+      "a": -3,
+      "b": -2,
+      "answer": -1,
+      "prompts": {
+        "plain": "What is (-3) minus (-2)? Return only one number. Do not explain.",
+        "interval": "What is (-3) minus (-2)? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain.",
+        "offset": "A = (-13) + 10. B = (-12) + 10. What is A minus B? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain."
+      }
+    },
+    {
+      "id": "case-14",
+      "a": 100,
+      "b": 1,
+      "answer": 99,
+      "prompts": {
+        "plain": "What is (100) minus (1)? Return only one number. Do not explain.",
+        "interval": "What is (100) minus (1)? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain.",
+        "offset": "A = (90) + 10. B = (-9) + 10. What is A minus B? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain."
+      }
+    },
+    {
+      "id": "case-15",
+      "a": 101,
+      "b": 99,
+      "answer": 2,
+      "prompts": {
+        "plain": "What is (101) minus (99)? Return only one number. Do not explain.",
+        "interval": "What is (101) minus (99)? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain.",
+        "offset": "A = (91) + 10. B = (89) + 10. What is A minus B? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain."
+      }
+    },
+    {
+      "id": "case-16",
+      "a": 7,
+      "b": 0,
+      "answer": 7,
+      "prompts": {
+        "plain": "What is (7) minus (0)? Return only one number. Do not explain.",
+        "interval": "What is (7) minus (0)? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain.",
+        "offset": "A = (-3) + 10. B = (-10) + 10. What is A minus B? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain."
+      }
+    },
+    {
+      "id": "case-17",
+      "a": 0,
+      "b": 7,
+      "answer": -7,
+      "prompts": {
+        "plain": "What is (0) minus (7)? Return only one number. Do not explain.",
+        "interval": "What is (0) minus (7)? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain.",
+        "offset": "A = (-10) + 10. B = (-3) + 10. What is A minus B? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain."
+      }
+    },
+    {
+      "id": "case-18",
+      "a": 28,
+      "b": 11,
+      "answer": 17,
+      "prompts": {
+        "plain": "What is (28) minus (11)? Return only one number. Do not explain.",
+        "interval": "What is (28) minus (11)? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain.",
+        "offset": "A = (18) + 10. B = (1) + 10. What is A minus B? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain."
+      }
+    },
+    {
+      "id": "case-19",
+      "a": 11,
+      "b": 28,
+      "answer": -17,
+      "prompts": {
+        "plain": "What is (11) minus (28)? Return only one number. Do not explain.",
+        "interval": "What is (11) minus (28)? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain.",
+        "offset": "A = (1) + 10. B = (18) + 10. What is A minus B? Give the tightest closed numerical interval containing the answer. Both endpoints must equal the answer when it is uniquely determined. Return only {\"lower\": number, \"upper\": number}. Do not explain."
+      }
+    }
+  ],
+  "scored_calls": 60,
+  "extra_control_calls": 1,
+  "control": "Repeat the first plain prompt after all scored calls; compare rendered input IDs and generated token IDs.",
+  "metrics": "Exact numerical answer and absolute error. Interval error is mean absolute endpoint error to [a-b,a-b].",
+  "scope": "Fixed diagnostic examples, including zeros, ties, signs and two-/three-digit operands; no uncertainty or generalization claim."
+}

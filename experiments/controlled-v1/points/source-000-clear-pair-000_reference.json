@@ -1,0 +1,52 @@
+{
+  "id": "source-000-clear-pair-000",
+  "points": [
+    {
+      "label": "A",
+      "index": [
+        0,
+        3
+      ],
+      "flat_index": 3,
+      "value": 14,
+      "pixel": [
+        607,
+        100
+      ],
+      "units": "controlled units"
+    },
+    {
+      "label": "B",
+      "index": [
+        2,
+        3
+      ],
+      "flat_index": 11,
+      "value": 12,
+      "pixel": [
+        607,
+        270
+      ],
+      "units": "controlled units"
+    }
+  ],
+  "ground_truth": {
+    "true_a": 14,
+    "true_b": 12,
+    "true_difference_a_minus_b": 2,
+    "true_ratio_a_over_b": 1.1666666666666667,
+    "true_a_greater_b": true,
+    "ratio_valid": true
+  },
+  "condition": "clear",
+  "feasible_readings": [
+    [
+      14,
+      12
+    ]
+  ],
+  "probabilities": [
+    1.0
+  ],
+  "registration": "Exact tile centers from this renderer"
+}

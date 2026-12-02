@@ -1,0 +1,57 @@
+{
+  "id": "source-003-shared_offset-pair-000",
+  "points": [
+    {
+      "label": "A",
+      "index": [
+        1,
+        1
+      ],
+      "flat_index": 5,
+      "value": 24,
+      "pixel": [
+        287,
+        185
+      ],
+      "units": "controlled units"
+    },
+    {
+      "label": "B",
+      "index": [
+        0,
+        1
+      ],
+      "flat_index": 1,
+      "value": 22,
+      "pixel": [
+        287,
+        100
+      ],
+      "units": "controlled units"
+    }
+  ],
+  "ground_truth": {
+    "true_a": 24,
+    "true_b": 22,
+    "true_difference_a_minus_b": 2,
+    "true_ratio_a_over_b": 1.0909090909090908,
+    "true_a_greater_b": true,
+    "ratio_valid": true
+  },
+  "condition": "shared_offset",
+  "feasible_readings": [
+    [
+      14,
+      12
+    ],
+    [
+      24,
+      22
+    ]
+  ],
+  "probabilities": [
+    0.5,
+    0.5
+  ],
+  "registration": "Exact tile centers from this renderer"
+}

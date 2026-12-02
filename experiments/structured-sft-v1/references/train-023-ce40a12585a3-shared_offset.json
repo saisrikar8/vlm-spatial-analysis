@@ -1,0 +1,74 @@
+{
+  "id": "train-023-ce40a12585a3-shared_offset",
+  "condition": "shared_offset",
+  "field": [
+    4,
+    8,
+    1,
+    1,
+    5,
+    5,
+    5,
+    3,
+    8,
+    3,
+    4,
+    8
+  ],
+  "field_sha256": "ce40a12585a3ac0161e7dba3e3dc6056a2a51204cbefeed9f1ecbafac7072105",
+  "points": [
+    {
+      "label": "A",
+      "index": 1,
+      "pixel": [
+        239,
+        80
+      ],
+      "displayed": 8
+    },
+    {
+      "label": "B",
+      "index": 0,
+      "pixel": [
+        91,
+        80
+      ],
+      "displayed": 4
+    }
+  ],
+  "displayed_a": 8,
+  "displayed_b": 4,
+  "target": {
+    "values": {
+      "A": {
+        "base": 8,
+        "offset": "s"
+      },
+      "B": {
+        "base": 4,
+        "offset": "s"
+      }
+    },
+    "offsets": {
+      "s": [
+        10,
+        20
+      ]
+    }
+  },
+  "feasible_readings": [
+    [
+      18,
+      14
+    ],
+    [
+      28,
+      24
+    ]
+  ],
+  "ground_truth": {
+    "true_a": 18,
+    "true_b": 14,
+    "true_difference_a_minus_b": 4
+  }
+}

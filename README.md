@@ -434,6 +434,21 @@ HPC entry points: `slurm/run_sft_smoke.sbatch` and `slurm/run_sft_pilot.sbatch`,
 
 Report representation validity, base-reading MAE, offset/sharing correctness, interval endpoint MAE, exact counts and matched-valid deltas. Test evaluation has **16 source groups**, not 144 independent answers. This is a small same-renderer pilot, not evidence of natural visual ambiguity, new-rule generalization, novelty or calibrated uncertainty.
 
+<!-- BEGIN SAVED EXAMPLES -->
+### Representative saved inputs and outputs
+
+**Saved example — `test-000-22db5b85e7a0-clear` (test).** Illustrative input and raw output, not an aggregate result or a selected success.
+
+> Image 1 is the clean figure with its legend and numerical rules. Image 2 is the same figure with A/B pointer marks. A/B are at the centers of the gaps in those marks. Read the displayed colors and the written rules. Extract one reusable numerical representation, without calculating any final answers. Return only a JSON object with exactly two keys: "values" and "offsets". "values" has exactly keys "A" and "B". Each has exactly "base" (the displayed numerical value) and "offset" (an offset variable name). "offsets" maps each used variable name to a list of every permitted numerical offset value. Reuse the SAME variable name when the rules specify one shared offset. Use DIFFERENT names for separate offsets. A known offset has a one-element list. Do not include unused variables. A value means base plus its named offset. Distinct named offsets vary independently. Example of the JSON shape, with placeholders to replace: {"values":{"A":{"base":number,"offset":"name1"},"B":{"base":number,"offset":"name2"}},"offsets":{"name1":[numbers],"name2":[numbers]}}. If a shared name is used, include it only once in offsets. If unreadable, return null. Do not explain.
+
+| Condition | Actual input image(s) | Raw model output | Reference |
+|---|---|---|---|
+| clear | <img src="experiments/structured-sft-v1/images/test-000-22db5b85e7a0-clear-clean.png" width="260" alt="Actual model input"><br><img src="experiments/structured-sft-v1/images/test-000-22db5b85e7a0-clear-marked.png" width="260" alt="Actual model input"> | base: <code>{&quot;values&quot;:{&quot;A&quot;:{&quot;base&quot;:10,&quot;offset&quot;:&quot;offsetA&quot;},&quot;B&quot;:{&quot;base&quot;:10,&quot;offset&quot;:&quot;offsetB&quot;}},&quot;offsets&quot;:{&quot;offsetA&quot;:[10],&quot;offsetB&quot;:[10]}}</code><br>adapted: <code>{&quot;values&quot;:{&quot;A&quot;:{&quot;base&quot;:7,&quot;offset&quot;:&quot;s_A&quot;},&quot;B&quot;:{&quot;base&quot;:7,&quot;offset&quot;:&quot;s_B&quot;}},&quot;offsets&quot;:{&quot;s_A&quot;:[10],&quot;s_B&quot;:[10]}}</code> | {&quot;values&quot;:{&quot;A&quot;:{&quot;base&quot;:6,&quot;offset&quot;:&quot;s_A&quot;},&quot;B&quot;:{&quot;base&quot;:6,&quot;offset&quot;:&quot;s_B&quot;}},&quot;offsets&quot;:{&quot;s_A&quot;:[10],&quot;s_B&quot;:[10]}} |
+
+Source: [analysis/hpc-sft-v1/sft-pilot-40773765/responses.jsonl](analysis/hpc-sft-v1/sft-pilot-40773765/responses.jsonl)
+
+<!-- END SAVED EXAMPLES -->
+
 ## Completed evidence
 
 - [Prompted representation prototype](analysis/hpc-structured-v1/results.md): exact-text inputs 54/54 exact bounds; image results mixed. No weights were trained in that earlier experiment.
@@ -442,6 +457,100 @@ Report representation validity, base-reading MAE, offset/sharing correctness, in
 - [Previous instructions](docs/archived-structured-prototype-workflow.md).
 
 Older ILAMB labels remain unvalidated and blocked from new inference by default. Raw archived results are preserved.
+
+
+<!-- BEGIN OLDER EXAMPLES -->
+### Earlier synthetic input/output examples
+
+**Component diagnostics — saved development example**
+
+<img src="experiments/component-diagnostics-v1/images/source-001-clean_image.png" width="320" alt="Actual supplied image">
+
+<img src="experiments/component-diagnostics-v1/images/source-001-image.png" width="320" alt="Actual supplied image">
+
+<details><summary>Saved prompt / rendered input</summary>
+
+```text
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+<|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|>Image 1 is the clean figure and its color legend. Image 2 shows the same figure with A/B pointer marks. Read the displayed color-coded number v at A, at the center of the gap in its pointer mark, using the legend. Return only {"answer": number}, or {"answer": null} if unreadable. Return the displayed legend number only. Do not explain.<|im_end|>
+<|im_start|>assistant
+
+```
+</details>
+
+Actual model output:
+
+```text
+6
+```
+
+[Raw record](analysis/hpc-component-v1/components-40743850/source-001/responses.jsonl)
+
+**Structured representation prototype — saved development example**
+
+<img src="experiments/controlled-v1/clean/source-001-clear.png" width="320" alt="Actual supplied image">
+
+<img src="experiments/controlled-v1/points/source-001-clear-pair-000.png" width="320" alt="Actual supplied image">
+
+<details><summary>Saved prompt / rendered input</summary>
+
+```text
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+<|vision_start|><|image_pad|><|vision_end|><|vision_start|><|image_pad|><|vision_end|>Image 1 is the clean figure with its legend and numerical rules. Image 2 is the same figure with A/B pointer marks. A/B are at the centers of the gaps in those marks. Read the displayed colors and the written rules. Extract one reusable numerical representation, without calculating any final answers. Return only a JSON object with exactly two keys: "values" and "offsets". "values" has exactly keys "A" and "B". Each has exactly "base" (the displayed numerical value) and "offset" (an offset variable name). "offsets" maps each used variable name to a list of every permitted numerical offset value. Reuse the SAME variable name when the rules specify one shared offset. Use DIFFERENT names for separate offsets. A known offset has a one-element list. Do not include unused variables. A value means base plus its named offset. Distinct named offsets vary independently. Example of the JSON shape, with placeholders to replace: {"values":{"A":{"base":number,"offset":"name1"},"B":{"base":number,"offset":"name2"}},"offsets":{"name1":[numbers],"name2":[numbers]}}. If a shared name is used, include it only once in offsets. If unreadable, return null. Do not explain.<|im_end|>
+<|im_start|>assistant
+
+```
+</details>
+
+Actual model output:
+
+```text
+```json
+{
+  "values": {
+    "A": {
+      "base": 6,
+      "offset": "offset1"
+    },
+    "B": {
+      "base": 8,
+      "offset": "offset2"
+    }
+  },
+  "offsets": {
+    "offset1": [20, 10],
+    "offset2": [20]
+  }
+}
+```
+```
+
+[Raw record](analysis/hpc-structured-v1/structured-40767716/source-001/responses.jsonl)
+
+**Arithmetic sanity — saved development example**
+
+Text-only task; no image was supplied.
+
+<details><summary>Saved prompt / rendered input</summary>
+
+```text
+What is (14) minus (12)? Return only one number. Do not explain.
+```
+</details>
+
+Actual model output:
+
+```text
+2
+```
+
+[Raw record](analysis/hpc-arithmetic-v1/arithmetic-40744514/responses.jsonl)
+
+<!-- END OLDER EXAMPLES -->
 
 ## Checks
 

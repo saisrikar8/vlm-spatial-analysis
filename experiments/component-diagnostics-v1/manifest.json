@@ -1,0 +1,82 @@
+{
+  "experiment": "component_diagnostics_v1",
+  "example_count": 6,
+  "tasks": [
+    "color_a",
+    "color_b",
+    "clear_a",
+    "clear_b",
+    "clear_difference",
+    "shared_offset_a",
+    "shared_offset_b",
+    "shared_offset_difference",
+    "independent_offset_a",
+    "independent_offset_b",
+    "independent_offset_difference"
+  ],
+  "source_manifest_sha256": "dca22a2140beec561bc0b9e3357eaf5dfa0c6df3363bfdef3d666cbae6009898",
+  "builder_sha256": "804703514e6d99e7839da04a7f1b38ce2927df27033bf97e73f813e689267dda",
+  "selection": "Same six development sources; color figures cropped above offset rules; exact displayed values supplied only to text tasks.",
+  "examples": [
+    {
+      "id": "source-000",
+      "source_group": "controlled-source-000",
+      "reference": "references/source-000.json",
+      "reference_sha256": "301182d09fb006af4fc024875529a99e44fb3a35900b7ba1a11911b00553d1a9",
+      "clean_image": "images/source-000-clean_image.png",
+      "image": "images/source-000-image.png",
+      "clean_image_sha256": "2ba8deda4c3821cf75883285b02069cab66a2e4f54cc15f971db45a289a18d6b",
+      "image_sha256": "9e7e85c8ef58370e3a131c919859f1c82e3f4b829439765f534e4e51f2f37af2"
+    },
+    {
+      "id": "source-001",
+      "source_group": "controlled-source-001",
+      "reference": "references/source-001.json",
+      "reference_sha256": "deb513fde59d45358fa1f934e6420721a971ac7d31cc4065649ce77a036990ee",
+      "clean_image": "images/source-001-clean_image.png",
+      "image": "images/source-001-image.png",
+      "clean_image_sha256": "32d1e04b0b7751435d2806d9ffc9dcfe1bc6b898af047e58acc08b808fa5fc5a",
+      "image_sha256": "522f2599fedc4d26350762be72adc5ac24229c036a000ca4e4ba0be4b909b41f"
+    },
+    {
+      "id": "source-002",
+      "source_group": "controlled-source-002",
+      "reference": "references/source-002.json",
+      "reference_sha256": "16343349a9f1a955b1b8cd10281ebca91ab93e511f1a8d90063d93e1d53fb58c",
+      "clean_image": "images/source-002-clean_image.png",
+      "image": "images/source-002-image.png",
+      "clean_image_sha256": "dd55ca63147ee0e3995f7f2f0fb830f4d8398398f4cce981d76e15cfa985f878",
+      "image_sha256": "23487a50a509efc6dc7c4dcc6c46317510a6d24e38abd138eef79a367030efdf"
+    },
+    {
+      "id": "source-003",
+      "source_group": "controlled-source-003",
+      "reference": "references/source-003.json",
+      "reference_sha256": "9cade5c1cc09fd33036edbbcf428cbae048abebbadadc6890abb09fd2537bbb9",
+      "clean_image": "images/source-003-clean_image.png",
+      "image": "images/source-003-image.png",
+      "clean_image_sha256": "dad759b5156abbfcdbc7187111b62da39e8a266e07582a5b61064c98528b39c6",
+      "image_sha256": "98e60cbdce21adeee2044e4ad920fa75cc9a6f35dc85da600c12f19acffcf0c9"
+    },
+    {
+      "id": "source-004",
+      "source_group": "controlled-source-004",
+      "reference": "references/source-004.json",
+      "reference_sha256": "5a72ce21ba38a703da53cbd23e28188c7d5d33fb14bf975ea9199f72aeb7eb82",
+      "clean_image": "images/source-004-clean_image.png",
+      "image": "images/source-004-image.png",
+      "clean_image_sha256": "07e247d9564c7b127a7d6b813b3e2e39919c6501a15a407534143a142748b088",
+      "image_sha256": "56f0a4f1f4221eac8a3bccc00655ed314ec3f252b485f65e40351cbea07f0bbd"
+    },
+    {
+      "id": "source-005",
+      "source_group": "controlled-source-005",
+      "reference": "references/source-005.json",
+      "reference_sha256": "4a9caa350525afa07dc7f9881809e843535182d716e91c174401e557ecca8f36",
+      "clean_image": "images/source-005-clean_image.png",
+      "image": "images/source-005-image.png",
+      "clean_image_sha256": "5ecb8ced37cc7e3449fdd64907311abb954b9155db46b57be8ed52ebf8dd6318",
+      "image_sha256": "17fbeb84abc1b701567393bed1e09cccd21fbd1b3bbf448fbccdc86a1e02525b"
+    }
+  ]
+}

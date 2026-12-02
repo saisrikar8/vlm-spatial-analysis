@@ -1,0 +1,4 @@
+version,expected,attempted,valid,correct,accuracy,mean_numerical_error_valid_only
+plain,20,20,20,20,1,0.0
+interval,20,20,20,20,1,0.0
+offset,20,20,20,8,0.4,4.15

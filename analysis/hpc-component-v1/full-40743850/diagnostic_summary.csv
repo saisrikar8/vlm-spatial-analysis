@@ -1,0 +1,12 @@
+diagnostic,condition,query,expected,attempted,valid,mean_numerical_error,exact_count,exact_rate,reference_width,mean_predicted_width
+color,color_only,a,6,6,6,3,1,0.16666666666666666,,
+color,color_only,b,6,6,6,1.6666666666666667,3,0.5,,
+text_intervals,clear,a,6,6,6,0.0,6,1,0,0
+text_intervals,clear,b,6,6,6,7.5,5,0.8333333333333334,0,0
+text_intervals,clear,difference,6,6,6,16.333333333333332,0,0,0,0
+text_intervals,shared_offset,a,6,6,6,5.0,0,0,10,0
+text_intervals,shared_offset,b,6,6,6,5.0,0,0,10,0
+text_intervals,shared_offset,difference,6,6,6,6.666666666666667,0,0,0,3.3333333333333335
+text_intervals,independent_offset,a,6,6,6,5.0,0,0,10,0
+text_intervals,independent_offset,b,6,6,6,5.0,0,0,10,0
+text_intervals,independent_offset,difference,6,6,6,11.666666666666666,0,0,20,10

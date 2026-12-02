@@ -1,0 +1,46 @@
+{
+  "experiment": "structured_offsets_v1",
+  "stage": "Prompted prototype; no training or weight changes",
+  "schema_instruction": "Extract one reusable numerical representation, without calculating any final answers. Return only a JSON object with exactly two keys: \"values\" and \"offsets\". \"values\" has exactly keys \"A\" and \"B\". Each has exactly \"base\" (the displayed numerical value) and \"offset\" (an offset variable name). \"offsets\" maps each used variable name to a list of every permitted numerical offset value. Reuse the SAME variable name when the rules specify one shared offset. Use DIFFERENT names for separate offsets. A known offset has a one-element list. Do not include unused variables. A value means base plus its named offset. Distinct named offsets vary independently. Example of the JSON shape, with placeholders to replace: {\"values\":{\"A\":{\"base\":number,\"offset\":\"name1\"},\"B\":{\"base\":number,\"offset\":\"name2\"}},\"offsets\":{\"name1\":[numbers],\"name2\":[numbers]}}. If a shared name is used, include it only once in offsets. If unreadable, return null. Do not explain.",
+  "source_groups": 6,
+  "conditions": [
+    "clear",
+    "shared_offset",
+    "independent_offset"
+  ],
+  "modes": [
+    "image",
+    "exact_text"
+  ],
+  "tasks": [
+    "clear_image",
+    "clear_exact_text",
+    "shared_offset_image",
+    "shared_offset_exact_text",
+    "independent_offset_image",
+    "independent_offset_exact_text"
+  ],
+  "calls": 36,
+  "generation": {
+    "do_sample": false,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 256,
+    "use_cache": true
+  },
+  "outputs": "A/B base readings, named offset domains, and calculator-derived A, B, A-B intervals",
+  "primary": "Endpoint MAE for A-B, plus all expected validity/exactness counts; A/B bounds and representation component errors reported alongside.",
+  "comparison": "Existing direct image and direct exact-text interval answers on the same source/condition/query. Matched-valid comparisons plus unconditional exactness/completion counts.",
+  "budget": "One extraction call supports three interval queries; max_new_tokens 256 versus 128 per direct query. Report this as a different output/computation protocol, not equal-cost inference.",
+  "missing": "Missing or invalid representations are failed exact answers; conditional errors and shared-valid comparison counts are explicit.",
+  "source_manifest_sha256": "dca22a2140beec561bc0b9e3357eaf5dfa0c6df3363bfdef3d666cbae6009898",
+  "components_manifest_sha256": "3f3d6ee49b0fcb6403ae0efac065cc13a32f3a534556dbd30b5705f802d8bcc5",
+  "baselines": {
+    "image_run_metadata.json": "f1e20af8b753e9a99b60d8d6806628c5ed944d0ba6d4c3185b1b35f5ab789b3a",
+    "text_answers.csv": "751cf36534aedc021bfd1e335ff6d10c0081dd3938fdde80c744d3dde0831dd2",
+    "image_answers.csv": "cc0706b47eb22ff50b7a70f085a97136dc6fcb15b634fad8e2033ad99be17b2f",
+    "text_run_metadata.json": "92ad52dc30295aa805477e4999005f3d31c4908ddbd82eb1395d70fda60d50d7"
+  },
+  "scope": "Previously inspected development sources. Restricted additive shared/separate finite offsets. No calibrated confidence, novelty, learned-method or held-out superiority claim.",
+  "tuning": "Freeze before GPU smoke; do not retry malformed answers or tune prompts on this run."
+}

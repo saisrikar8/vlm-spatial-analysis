@@ -1,0 +1,187 @@
+{
+  "displayed_a": 7,
+  "displayed_b": 2,
+  "interval_references": {
+    "clear": {
+      "id": "source-002-clear-pair-000",
+      "points": [
+        {
+          "label": "A",
+          "index": [
+            0,
+            0
+          ],
+          "flat_index": 0,
+          "value": 17,
+          "pixel": [
+            127,
+            100
+          ],
+          "units": "controlled units"
+        },
+        {
+          "label": "B",
+          "index": [
+            1,
+            0
+          ],
+          "flat_index": 4,
+          "value": 12,
+          "pixel": [
+            127,
+            185
+          ],
+          "units": "controlled units"
+        }
+      ],
+      "ground_truth": {
+        "true_a": 17,
+        "true_b": 12,
+        "true_difference_a_minus_b": 5,
+        "true_ratio_a_over_b": 1.4166666666666667,
+        "true_a_greater_b": true,
+        "ratio_valid": true
+      },
+      "condition": "clear",
+      "feasible_readings": [
+        [
+          17,
+          12
+        ]
+      ],
+      "probabilities": [
+        1.0
+      ],
+      "registration": "Exact tile centers from this renderer"
+    },
+    "shared_offset": {
+      "id": "source-002-shared_offset-pair-000",
+      "points": [
+        {
+          "label": "A",
+          "index": [
+            0,
+            0
+          ],
+          "flat_index": 0,
+          "value": 27,
+          "pixel": [
+            127,
+            100
+          ],
+          "units": "controlled units"
+        },
+        {
+          "label": "B",
+          "index": [
+            1,
+            0
+          ],
+          "flat_index": 4,
+          "value": 22,
+          "pixel": [
+            127,
+            185
+          ],
+          "units": "controlled units"
+        }
+      ],
+      "ground_truth": {
+        "true_a": 27,
+        "true_b": 22,
+        "true_difference_a_minus_b": 5,
+        "true_ratio_a_over_b": 1.2272727272727273,
+        "true_a_greater_b": true,
+        "ratio_valid": true
+      },
+      "condition": "shared_offset",
+      "feasible_readings": [
+        [
+          17,
+          12
+        ],
+        [
+          27,
+          22
+        ]
+      ],
+      "probabilities": [
+        0.5,
+        0.5
+      ],
+      "registration": "Exact tile centers from this renderer"
+    },
+    "independent_offset": {
+      "id": "source-002-independent_offset-pair-000",
+      "points": [
+        {
+          "label": "A",
+          "index": [
+            0,
+            0
+          ],
+          "flat_index": 0,
+          "value": 17,
+          "pixel": [
+            127,
+            100
+          ],
+          "units": "controlled units"
+        },
+        {
+          "label": "B",
+          "index": [
+            1,
+            0
+          ],
+          "flat_index": 4,
+          "value": 12,
+          "pixel": [
+            127,
+            185
+          ],
+          "units": "controlled units"
+        }
+      ],
+      "ground_truth": {
+        "true_a": 17,
+        "true_b": 12,
+        "true_difference_a_minus_b": 5,
+        "true_ratio_a_over_b": 1.4166666666666667,
+        "true_a_greater_b": true,
+        "ratio_valid": true
+      },
+      "condition": "independent_offset",
+      "feasible_readings": [
+        [
+          17,
+          12
+        ],
+        [
+          17,
+          22
+        ],
+        [
+          27,
+          12
+        ],
+        [
+          27,
+          22
+        ]
+      ],
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "registration": "Exact tile centers from this renderer"
+    }
+  },
+  "source_examples": {
+    "clear": "source-002-clear-pair-000",
+    "shared_offset": "source-002-shared_offset-pair-000",
+    "independent_offset": "source-002-independent_offset-pair-000"
+  }
+}

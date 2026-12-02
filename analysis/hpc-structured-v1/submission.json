@@ -1,0 +1,11 @@
+{
+  "host": "hpc.brc.berkeley.edu",
+  "bundle_sha256": "f32f12415de600585aa3fbc70ca63d5a65fbcf635d3bdb3c582cb7fc8f328d74",
+  "remote_root": "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/structured-f32f12415de6",
+  "status": "completed_and_locally_reproduced",
+  "smoke_job_id": "40767688",
+  "full_job_id": "40767716",
+  "calls": 36,
+  "source_groups": 6,
+  "analysis_job_id": "40767736"
+}

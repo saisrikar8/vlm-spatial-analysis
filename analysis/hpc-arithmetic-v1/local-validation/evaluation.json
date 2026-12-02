@@ -1,0 +1,83 @@
+{
+  "experiment": "arithmetic_sanity_v1",
+  "scored_attempts": 60,
+  "expected_scored_answers": 60,
+  "valid": 60,
+  "summary": [
+    {
+      "version": "plain",
+      "expected": 20,
+      "attempted": 20,
+      "valid": 20,
+      "correct": 20,
+      "accuracy": 1,
+      "mean_numerical_error_valid_only": 0.0
+    },
+    {
+      "version": "interval",
+      "expected": 20,
+      "attempted": 20,
+      "valid": 20,
+      "correct": 20,
+      "accuracy": 1,
+      "mean_numerical_error_valid_only": 0.0
+    },
+    {
+      "version": "offset",
+      "expected": 20,
+      "attempted": 20,
+      "valid": 20,
+      "correct": 8,
+      "accuracy": 0.4,
+      "mean_numerical_error_valid_only": 4.15
+    }
+  ],
+  "repeat_control": {
+    "present": true,
+    "identical_input_ids": true,
+    "identical_generated_ids": true,
+    "first_answer": "2",
+    "repeated_answer": "2"
+  },
+  "plan_sha256": "d949e5b097785214fc62b86bd1062ed446c68f0848ab65b93231c7955462105d",
+  "raw_sha256": "de93ed5cc0b377aefbad669e3d54ae4dd4d571adef51c08f3ca5d5ba833c87c8",
+  "loader_checks": {
+    "model_class": "Qwen2_5_VLForConditionalGeneration",
+    "model_type": "qwen2_5_vl",
+    "config_commit": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "config_name": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "architectures": [
+      "Qwen2_5_VLForConditionalGeneration"
+    ],
+    "tokenizer_class": "Qwen2TokenizerFast",
+    "tokenizer_name": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "tokenizer_requested_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "tokenizer_commit": null,
+    "parameter_count": 8292166656,
+    "parameter_device": "cuda:0",
+    "attention_implementation": "sdpa",
+    "tokenizer_length": 151665,
+    "embedding_rows": 152064,
+    "special_token_ids": {
+      "eos": 151645,
+      "pad": 151643,
+      "bos": null
+    },
+    "checkpoint_asset_sha256": {
+      "config.json": "77d9ec7321cc572e3579e2c84799c9cadaded63c49ce93b101733349fc330c43",
+      "generation_config.json": "0a3aea82869fe29f20dc95ccf3e2bcff380eca1f5ad6447a4a4b37110b08e43e",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+    },
+    "actual_model_dtype": "torch.bfloat16",
+    "model_training": false
+  },
+  "notes": [
+    "No images, uncertainty sampling, permutation or prompt selection.",
+    "Missing/invalid answers count as incorrect; numerical MAE conditions on valid answers.",
+    "One fixed model/configuration, greedy decoding, fresh user-only conversations. The repeated prompt checks order/state sensitivity.",
+    "A repeated-answer difference can reflect runtime/state/numerical effects; it does not identify a cause by itself."
+  ]
+}

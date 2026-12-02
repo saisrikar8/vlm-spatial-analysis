@@ -1,0 +1,35 @@
+{
+  "label": "Analytic oracle example, not a model prediction",
+  "representation": {
+    "values": {
+      "A": {
+        "base": 4,
+        "offset": "s"
+      },
+      "B": {
+        "base": 2,
+        "offset": "s"
+      }
+    },
+    "offsets": {
+      "s": [
+        10,
+        20
+      ]
+    }
+  },
+  "answers": {
+    "a": [
+      14,
+      24
+    ],
+    "b": [
+      12,
+      22
+    ],
+    "difference": [
+      2,
+      2
+    ]
+  }
+}

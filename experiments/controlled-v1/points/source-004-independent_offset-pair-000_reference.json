@@ -1,0 +1,67 @@
+{
+  "id": "source-004-independent_offset-pair-000",
+  "points": [
+    {
+      "label": "A",
+      "index": [
+        1,
+        2
+      ],
+      "flat_index": 6,
+      "value": 28,
+      "pixel": [
+        447,
+        185
+      ],
+      "units": "controlled units"
+    },
+    {
+      "label": "B",
+      "index": [
+        0,
+        0
+      ],
+      "flat_index": 0,
+      "value": 11,
+      "pixel": [
+        127,
+        100
+      ],
+      "units": "controlled units"
+    }
+  ],
+  "ground_truth": {
+    "true_a": 28,
+    "true_b": 11,
+    "true_difference_a_minus_b": 17,
+    "true_ratio_a_over_b": 2.5454545454545454,
+    "true_a_greater_b": true,
+    "ratio_valid": true
+  },
+  "condition": "independent_offset",
+  "feasible_readings": [
+    [
+      18,
+      11
+    ],
+    [
+      18,
+      21
+    ],
+    [
+      28,
+      11
+    ],
+    [
+      28,
+      21
+    ]
+  ],
+  "probabilities": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "registration": "Exact tile centers from this renderer"
+}

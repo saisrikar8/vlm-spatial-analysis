@@ -1,0 +1,28 @@
+{
+  "experiment": "structured_offsets_v1",
+  "expected_representations": 36,
+  "attempted": 36,
+  "valid": 36,
+  "protocol_fingerprints": [
+    "e83599a5119775ac61d47ef8e9504e2e67547bc92c4d08a2d349b9030943ba17"
+  ],
+  "source_sha256": "dca22a2140beec561bc0b9e3357eaf5dfa0c6df3363bfdef3d666cbae6009898",
+  "components_sha256": "3f3d6ee49b0fcb6403ae0efac065cc13a32f3a534556dbd30b5705f802d8bcc5",
+  "raw_sha256": {
+    "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/structured-f32f12415de6/runs/structured-40767716/source-000/responses.jsonl": "1533d498818e1c80564ed787f244f5eb72b1e33df67177aa342a76503e7ed52a",
+    "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/structured-f32f12415de6/runs/structured-40767716/source-001/responses.jsonl": "66f0b08ffa1b286c1eb6c75093421e59632d70f2e92c31e04251295c1d5689bb",
+    "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/structured-f32f12415de6/runs/structured-40767716/source-002/responses.jsonl": "9a42c8022bef969754c20b254ab932945023a218c3a7a103d3e7480ef91dd2bf",
+    "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/structured-f32f12415de6/runs/structured-40767716/source-003/responses.jsonl": "5701d4640161defaff3907afecc2780ca2d23d4ab24266593744133782956748",
+    "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/structured-f32f12415de6/runs/structured-40767716/source-004/responses.jsonl": "ed1936cb0430819546d23f2c2ac76f76d5a8bba359da530ced8b300952059515",
+    "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/structured-f32f12415de6/runs/structured-40767716/source-005/responses.jsonl": "d57ec1ec1599236791ef3a307b437f7e747397e377d7b1fceb8d1a6bcfd5b3bc"
+  },
+  "image_baseline_sha256": "cc0706b47eb22ff50b7a70f085a97136dc6fcb15b634fad8e2033ad99be17b2f",
+  "text_baseline_sha256": "751cf36534aedc021bfd1e335ff6d10c0081dd3938fdde80c744d3dde0831dd2",
+  "notes": [
+    "Prompted extraction prototype plus fixed calculator; no weight changes or training.",
+    "Variable names express dependence. No permutation or recombination of model outputs.",
+    "Six previously inspected development sources. Exact-text control supplies displayed values and rules without images.",
+    "Missing/invalid representations count as failed exact answers; conditional errors and matched-comparison counts are explicit.",
+    "This is an established extraction/execution approach with a restricted shared-offset schema, not a novelty or calibration claim."
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "train-015-60c0c6b12fb9-independent_offset",
+  "condition": "independent_offset",
+  "field": [
+    1,
+    5,
+    5,
+    4,
+    4,
+    6,
+    7,
+    3,
+    4,
+    8,
+    1,
+    2
+  ],
+  "field_sha256": "60c0c6b12fb9bff6214e0ceeb6101b034a1129ca9125e6a9b6b1870a56d71f52",
+  "points": [
+    {
+      "label": "A",
+      "index": 3,
+      "pixel": [
+        535,
+        80
+      ],
+      "displayed": 4
+    },
+    {
+      "label": "B",
+      "index": 7,
+      "pixel": [
+        535,
+        158
+      ],
+      "displayed": 3
+    }
+  ],
+  "displayed_a": 4,
+  "displayed_b": 3,
+  "target": {
+    "values": {
+      "A": {
+        "base": 4,
+        "offset": "s_A"
+      },
+      "B": {
+        "base": 3,
+        "offset": "s_B"
+      }
+    },
+    "offsets": {
+      "s_A": [
+        10,
+        20
+      ],
+      "s_B": [
+        10,
+        20
+      ]
+    }
+  },
+  "feasible_readings": [
+    [
+      14,
+      13
+    ],
+    [
+      14,
+      23
+    ],
+    [
+      24,
+      13
+    ],
+    [
+      24,
+      23
+    ]
+  ],
+  "ground_truth": {
+    "true_a": 14,
+    "true_b": 13,
+    "true_difference_a_minus_b": 1
+  }
+}

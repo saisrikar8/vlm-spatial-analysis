@@ -1,0 +1,26 @@
+{
+  "experiment": "component_diagnostics_v1",
+  "expected_answers": 66,
+  "attempted": 66,
+  "valid": 66,
+  "dataset_sha256": "3f3d6ee49b0fcb6403ae0efac065cc13a32f3a534556dbd30b5705f802d8bcc5",
+  "protocol_fingerprints": [
+    "a9aed11a44fe53e2b068dc20eb002971f3ecb768a28fb3941155f8578ed349ef"
+  ],
+  "raw_sha256": {
+    "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/components-9c0dae55c8c4/runs/components-40743850/source-000/responses.jsonl": "88bd0dc0bc20d0ffb4cfff443b06fa5465f06499829f353aeed07f2ae33b989f",
+    "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/components-9c0dae55c8c4/runs/components-40743850/source-001/responses.jsonl": "cf3ec7809f000dcd243f686023ae6b376ed2d9b65b710d84353607d8601673a9",
+    "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/components-9c0dae55c8c4/runs/components-40743850/source-002/responses.jsonl": "3d0f08fbc79ee325c17897a7ba266640e23c3c97a562d65d7d52507255a5b774",
+    "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/components-9c0dae55c8c4/runs/components-40743850/source-003/responses.jsonl": "60dfcc545bd1124916d112fda964e7cfa4c8cf99e4779192fa4475e09eb38680",
+    "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/components-9c0dae55c8c4/runs/components-40743850/source-004/responses.jsonl": "33a8fd8671894b6d0583fad8c9b74c227471f0c3f2ecd239448361da6b03ee97",
+    "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/components-9c0dae55c8c4/runs/components-40743850/source-005/responses.jsonl": "44ce4298dea403f905cf49aec4808755aea5a0b51e2e9fcfa7ada4d58c1300b8"
+  },
+  "baseline_sha256": "cc0706b47eb22ff50b7a70f085a97136dc6fcb15b634fad8e2033ad99be17b2f",
+  "notes": [
+    "Six development sources; one answer per task, greedy decoding. No prompt selection or repeated outputs.",
+    "Color images retain legend and markers but omit all offset rules. Text interval tasks receive exact displayed values and rules, with no images.",
+    "Missing/invalid answers count as unsuccessful in exactness rates; mean errors condition on valid answers.",
+    "Baseline is the previous completed image interval run on identical source examples. Changing modality also changes input presentation; this is diagnostic, not a causal proof.",
+    "No permutation, recombination, calibration, or significance claim."
+  ]
+}

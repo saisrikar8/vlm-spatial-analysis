@@ -1,0 +1,72 @@
+{
+  "id": "train-019-578d6bf45eec-clear",
+  "condition": "clear",
+  "field": [
+    5,
+    4,
+    5,
+    4,
+    2,
+    3,
+    2,
+    1,
+    3,
+    6,
+    3,
+    4
+  ],
+  "field_sha256": "578d6bf45eecf9356acd31385d9496b229ddaa7dd857e20265175b9fb50a2403",
+  "points": [
+    {
+      "label": "A",
+      "index": 10,
+      "pixel": [
+        387,
+        236
+      ],
+      "displayed": 3
+    },
+    {
+      "label": "B",
+      "index": 8,
+      "pixel": [
+        91,
+        236
+      ],
+      "displayed": 3
+    }
+  ],
+  "displayed_a": 3,
+  "displayed_b": 3,
+  "target": {
+    "values": {
+      "A": {
+        "base": 3,
+        "offset": "s_A"
+      },
+      "B": {
+        "base": 3,
+        "offset": "s_B"
+      }
+    },
+    "offsets": {
+      "s_A": [
+        10
+      ],
+      "s_B": [
+        20
+      ]
+    }
+  },
+  "feasible_readings": [
+    [
+      13,
+      23
+    ]
+  ],
+  "ground_truth": {
+    "true_a": 13,
+    "true_b": 23,
+    "true_difference_a_minus_b": -10
+  }
+}

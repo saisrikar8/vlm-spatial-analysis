@@ -1,0 +1,13 @@
+example_id,source_group,attempted,diagnostic,condition,query,valid,error,reference_value,predicted_value,absolute_error,exact
+source-000,controlled-source-000,True,color,color_only,a,True,,4,8,4,False
+source-000,controlled-source-000,True,color,color_only,b,True,,2,8,6,False
+source-001,controlled-source-001,True,color,color_only,a,True,,8,6,2,False
+source-001,controlled-source-001,True,color,color_only,b,True,,4,6,2,False
+source-002,controlled-source-002,True,color,color_only,a,True,,7,2,5,False
+source-002,controlled-source-002,True,color,color_only,b,True,,2,2,0,True
+source-003,controlled-source-003,True,color,color_only,a,True,,4,4,0,True
+source-003,controlled-source-003,True,color,color_only,b,True,,2,2,0,True
+source-004,controlled-source-004,True,color,color_only,a,True,,8,4,4,False
+source-004,controlled-source-004,True,color,color_only,b,True,,1,1,0,True
+source-005,controlled-source-005,True,color,color_only,a,True,,1,4,3,False
+source-005,controlled-source-005,True,color,color_only,b,True,,5,3,2,False

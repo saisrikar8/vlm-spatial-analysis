@@ -1,0 +1,289 @@
+example_id,source_group,condition,backend,attempted,query,reference_lower,reference_upper,reference_width,predicted_lower,predicted_upper,predicted_width,valid,error,contains_truth,contains_feasible_range,exact_bounds,endpoint_mae,width_absolute_error
+test-000-22db5b85e7a0-clear,test-000-22db5b85e7a0,clear,base,True,a,16,16,0,20,20,0,True,,False,False,False,4.0,0
+test-000-22db5b85e7a0-clear,test-000-22db5b85e7a0,clear,base,True,b,16,16,0,20,20,0,True,,False,False,False,4.0,0
+test-000-22db5b85e7a0-clear,test-000-22db5b85e7a0,clear,base,True,difference,0,0,0,0,0,0,True,,True,True,True,0.0,0
+test-000-22db5b85e7a0-clear,test-000-22db5b85e7a0,clear,adapted,True,a,16,16,0,17,17,0,True,,False,False,False,1.0,0
+test-000-22db5b85e7a0-clear,test-000-22db5b85e7a0,clear,adapted,True,b,16,16,0,17,17,0,True,,False,False,False,1.0,0
+test-000-22db5b85e7a0-clear,test-000-22db5b85e7a0,clear,adapted,True,difference,0,0,0,0,0,0,True,,True,True,True,0.0,0
+test-000-22db5b85e7a0-shared_offset,test-000-22db5b85e7a0,shared_offset,base,True,a,16,26,10,11,21,10,True,,True,False,False,5.0,0
+test-000-22db5b85e7a0-shared_offset,test-000-22db5b85e7a0,shared_offset,base,True,b,16,26,10,11,21,10,True,,True,False,False,5.0,0
+test-000-22db5b85e7a0-shared_offset,test-000-22db5b85e7a0,shared_offset,base,True,difference,0,0,0,0,0,0,True,,True,True,True,0.0,0
+test-000-22db5b85e7a0-shared_offset,test-000-22db5b85e7a0,shared_offset,adapted,True,a,16,26,10,17,27,10,True,,False,False,False,1.0,0
+test-000-22db5b85e7a0-shared_offset,test-000-22db5b85e7a0,shared_offset,adapted,True,b,16,26,10,17,27,10,True,,False,False,False,1.0,0
+test-000-22db5b85e7a0-shared_offset,test-000-22db5b85e7a0,shared_offset,adapted,True,difference,0,0,0,0,0,0,True,,True,True,True,0.0,0
+test-000-22db5b85e7a0-independent_offset,test-000-22db5b85e7a0,independent_offset,base,True,a,16,26,10,,,,False,Invalid base,False,False,False,,
+test-000-22db5b85e7a0-independent_offset,test-000-22db5b85e7a0,independent_offset,base,True,b,16,26,10,,,,False,Invalid base,False,False,False,,
+test-000-22db5b85e7a0-independent_offset,test-000-22db5b85e7a0,independent_offset,base,True,difference,-10,10,20,,,,False,Invalid base,False,False,False,,
+test-000-22db5b85e7a0-independent_offset,test-000-22db5b85e7a0,independent_offset,adapted,True,a,16,26,10,16,26,10,True,,True,True,True,0.0,0
+test-000-22db5b85e7a0-independent_offset,test-000-22db5b85e7a0,independent_offset,adapted,True,b,16,26,10,16,26,10,True,,True,True,True,0.0,0
+test-000-22db5b85e7a0-independent_offset,test-000-22db5b85e7a0,independent_offset,adapted,True,difference,-10,10,20,-10,10,20,True,,True,True,True,0.0,0
+test-001-e9a8bee52216-clear,test-001-e9a8bee52216,clear,base,True,a,22,22,0,40,40,0,True,,False,False,False,18.0,0
+test-001-e9a8bee52216-clear,test-001-e9a8bee52216,clear,base,True,b,22,22,0,40,40,0,True,,False,False,False,18.0,0
+test-001-e9a8bee52216-clear,test-001-e9a8bee52216,clear,base,True,difference,0,0,0,0,0,0,True,,True,True,True,0.0,0
+test-001-e9a8bee52216-clear,test-001-e9a8bee52216,clear,adapted,True,a,22,22,0,22,22,0,True,,True,True,True,0.0,0
+test-001-e9a8bee52216-clear,test-001-e9a8bee52216,clear,adapted,True,b,22,22,0,22,22,0,True,,True,True,True,0.0,0
+test-001-e9a8bee52216-clear,test-001-e9a8bee52216,clear,adapted,True,difference,0,0,0,0,0,0,True,,True,True,True,0.0,0
+test-001-e9a8bee52216-shared_offset,test-001-e9a8bee52216,shared_offset,base,True,a,12,22,10,12,22,10,True,,True,True,True,0.0,0
+test-001-e9a8bee52216-shared_offset,test-001-e9a8bee52216,shared_offset,base,True,b,12,22,10,13,23,10,True,,False,False,False,1.0,0
+test-001-e9a8bee52216-shared_offset,test-001-e9a8bee52216,shared_offset,base,True,difference,0,0,0,-1,-1,0,True,,False,False,False,1.0,0
+test-001-e9a8bee52216-shared_offset,test-001-e9a8bee52216,shared_offset,adapted,True,a,12,22,10,12,22,10,True,,True,True,True,0.0,0
+test-001-e9a8bee52216-shared_offset,test-001-e9a8bee52216,shared_offset,adapted,True,b,12,22,10,12,22,10,True,,True,True,True,0.0,0
+test-001-e9a8bee52216-shared_offset,test-001-e9a8bee52216,shared_offset,adapted,True,difference,0,0,0,0,0,0,True,,True,True,True,0.0,0
+test-001-e9a8bee52216-independent_offset,test-001-e9a8bee52216,independent_offset,base,True,a,12,22,10,,,,False,Invalid base,False,False,False,,
+test-001-e9a8bee52216-independent_offset,test-001-e9a8bee52216,independent_offset,base,True,b,12,22,10,,,,False,Invalid base,False,False,False,,
+test-001-e9a8bee52216-independent_offset,test-001-e9a8bee52216,independent_offset,base,True,difference,-10,10,20,,,,False,Invalid base,False,False,False,,
+test-001-e9a8bee52216-independent_offset,test-001-e9a8bee52216,independent_offset,adapted,True,a,12,22,10,12,22,10,True,,True,True,True,0.0,0
+test-001-e9a8bee52216-independent_offset,test-001-e9a8bee52216,independent_offset,adapted,True,b,12,22,10,12,22,10,True,,True,True,True,0.0,0
+test-001-e9a8bee52216-independent_offset,test-001-e9a8bee52216,independent_offset,adapted,True,difference,-10,10,20,-10,10,20,True,,True,True,True,0.0,0
+test-002-b00bc1be5ba4-clear,test-002-b00bc1be5ba4,clear,base,True,a,25,25,0,40,40,0,True,,False,False,False,15.0,0
+test-002-b00bc1be5ba4-clear,test-002-b00bc1be5ba4,clear,base,True,b,12,12,0,20,20,0,True,,False,False,False,8.0,0
+test-002-b00bc1be5ba4-clear,test-002-b00bc1be5ba4,clear,base,True,difference,13,13,0,20,20,0,True,,False,False,False,7.0,0
+test-002-b00bc1be5ba4-clear,test-002-b00bc1be5ba4,clear,adapted,True,a,25,25,0,25,25,0,True,,True,True,True,0.0,0
+test-002-b00bc1be5ba4-clear,test-002-b00bc1be5ba4,clear,adapted,True,b,12,12,0,12,12,0,True,,True,True,True,0.0,0
+test-002-b00bc1be5ba4-clear,test-002-b00bc1be5ba4,clear,adapted,True,difference,13,13,0,13,13,0,True,,True,True,True,0.0,0
+test-002-b00bc1be5ba4-shared_offset,test-002-b00bc1be5ba4,shared_offset,base,True,a,15,25,10,15,25,10,True,,True,True,True,0.0,0
+test-002-b00bc1be5ba4-shared_offset,test-002-b00bc1be5ba4,shared_offset,base,True,b,12,22,10,16,26,10,True,,False,False,False,4.0,0
+test-002-b00bc1be5ba4-shared_offset,test-002-b00bc1be5ba4,shared_offset,base,True,difference,3,3,0,-1,-1,0,True,,False,False,False,4.0,0
+test-002-b00bc1be5ba4-shared_offset,test-002-b00bc1be5ba4,shared_offset,adapted,True,a,15,25,10,15,25,10,True,,True,True,True,0.0,0
+test-002-b00bc1be5ba4-shared_offset,test-002-b00bc1be5ba4,shared_offset,adapted,True,b,12,22,10,12,22,10,True,,True,True,True,0.0,0
+test-002-b00bc1be5ba4-shared_offset,test-002-b00bc1be5ba4,shared_offset,adapted,True,difference,3,3,0,3,3,0,True,,True,True,True,0.0,0
+test-002-b00bc1be5ba4-independent_offset,test-002-b00bc1be5ba4,independent_offset,base,True,a,15,25,10,15,25,10,True,,True,True,True,0.0,0
+test-002-b00bc1be5ba4-independent_offset,test-002-b00bc1be5ba4,independent_offset,base,True,b,12,22,10,16,26,10,True,,False,False,False,4.0,0
+test-002-b00bc1be5ba4-independent_offset,test-002-b00bc1be5ba4,independent_offset,base,True,difference,-7,13,20,-11,9,20,True,,True,False,False,4.0,0
+test-002-b00bc1be5ba4-independent_offset,test-002-b00bc1be5ba4,independent_offset,adapted,True,a,15,25,10,15,25,10,True,,True,True,True,0.0,0
+test-002-b00bc1be5ba4-independent_offset,test-002-b00bc1be5ba4,independent_offset,adapted,True,b,12,22,10,12,22,10,True,,True,True,True,0.0,0
+test-002-b00bc1be5ba4-independent_offset,test-002-b00bc1be5ba4,independent_offset,adapted,True,difference,-7,13,20,-7,13,20,True,,True,True,True,0.0,0
+test-003-df92535c09ec-clear,test-003-df92535c09ec,clear,base,True,a,23,23,0,40,40,0,True,,False,False,False,17.0,0
+test-003-df92535c09ec-clear,test-003-df92535c09ec,clear,base,True,b,16,16,0,20,20,0,True,,False,False,False,4.0,0
+test-003-df92535c09ec-clear,test-003-df92535c09ec,clear,base,True,difference,7,7,0,20,20,0,True,,False,False,False,13.0,0
+test-003-df92535c09ec-clear,test-003-df92535c09ec,clear,adapted,True,a,23,23,0,23,23,0,True,,True,True,True,0.0,0
+test-003-df92535c09ec-clear,test-003-df92535c09ec,clear,adapted,True,b,16,16,0,16,16,0,True,,True,True,True,0.0,0
+test-003-df92535c09ec-clear,test-003-df92535c09ec,clear,adapted,True,difference,7,7,0,7,7,0,True,,True,True,True,0.0,0
+test-003-df92535c09ec-shared_offset,test-003-df92535c09ec,shared_offset,base,True,a,13,23,10,13,23,10,True,,True,True,True,0.0,0
+test-003-df92535c09ec-shared_offset,test-003-df92535c09ec,shared_offset,base,True,b,16,26,10,15,25,10,True,,True,False,False,1.0,0
+test-003-df92535c09ec-shared_offset,test-003-df92535c09ec,shared_offset,base,True,difference,-3,-3,0,-2,-2,0,True,,False,False,False,1.0,0
+test-003-df92535c09ec-shared_offset,test-003-df92535c09ec,shared_offset,adapted,True,a,13,23,10,13,23,10,True,,True,True,True,0.0,0
+test-003-df92535c09ec-shared_offset,test-003-df92535c09ec,shared_offset,adapted,True,b,16,26,10,16,26,10,True,,True,True,True,0.0,0
+test-003-df92535c09ec-shared_offset,test-003-df92535c09ec,shared_offset,adapted,True,difference,-3,-3,0,-3,-3,0,True,,True,True,True,0.0,0
+test-003-df92535c09ec-independent_offset,test-003-df92535c09ec,independent_offset,base,True,a,13,23,10,,,,False,Invalid base,False,False,False,,
+test-003-df92535c09ec-independent_offset,test-003-df92535c09ec,independent_offset,base,True,b,16,26,10,,,,False,Invalid base,False,False,False,,
+test-003-df92535c09ec-independent_offset,test-003-df92535c09ec,independent_offset,base,True,difference,-13,7,20,,,,False,Invalid base,False,False,False,,
+test-003-df92535c09ec-independent_offset,test-003-df92535c09ec,independent_offset,adapted,True,a,13,23,10,13,23,10,True,,True,True,True,0.0,0
+test-003-df92535c09ec-independent_offset,test-003-df92535c09ec,independent_offset,adapted,True,b,16,26,10,16,26,10,True,,True,True,True,0.0,0
+test-003-df92535c09ec-independent_offset,test-003-df92535c09ec,independent_offset,adapted,True,difference,-13,7,20,-13,7,20,True,,True,True,True,0.0,0
+test-004-72348553abc9-clear,test-004-72348553abc9,clear,base,True,a,25,25,0,40,40,0,True,,False,False,False,15.0,0
+test-004-72348553abc9-clear,test-004-72348553abc9,clear,base,True,b,15,15,0,20,20,0,True,,False,False,False,5.0,0
+test-004-72348553abc9-clear,test-004-72348553abc9,clear,base,True,difference,10,10,0,20,20,0,True,,False,False,False,10.0,0
+test-004-72348553abc9-clear,test-004-72348553abc9,clear,adapted,True,a,25,25,0,24,24,0,True,,False,False,False,1.0,0
+test-004-72348553abc9-clear,test-004-72348553abc9,clear,adapted,True,b,15,15,0,14,14,0,True,,False,False,False,1.0,0
+test-004-72348553abc9-clear,test-004-72348553abc9,clear,adapted,True,difference,10,10,0,10,10,0,True,,True,True,True,0.0,0
+test-004-72348553abc9-shared_offset,test-004-72348553abc9,shared_offset,base,True,a,15,25,10,14,24,10,True,,True,False,False,1.0,0
+test-004-72348553abc9-shared_offset,test-004-72348553abc9,shared_offset,base,True,b,15,25,10,15,25,10,True,,True,True,True,0.0,0
+test-004-72348553abc9-shared_offset,test-004-72348553abc9,shared_offset,base,True,difference,0,0,0,-1,-1,0,True,,False,False,False,1.0,0
+test-004-72348553abc9-shared_offset,test-004-72348553abc9,shared_offset,adapted,True,a,15,25,10,14,24,10,True,,True,False,False,1.0,0
+test-004-72348553abc9-shared_offset,test-004-72348553abc9,shared_offset,adapted,True,b,15,25,10,14,24,10,True,,True,False,False,1.0,0
+test-004-72348553abc9-shared_offset,test-004-72348553abc9,shared_offset,adapted,True,difference,0,0,0,0,0,0,True,,True,True,True,0.0,0
+test-004-72348553abc9-independent_offset,test-004-72348553abc9,independent_offset,base,True,a,15,25,10,,,,False,Invalid base,False,False,False,,
+test-004-72348553abc9-independent_offset,test-004-72348553abc9,independent_offset,base,True,b,15,25,10,,,,False,Invalid base,False,False,False,,
+test-004-72348553abc9-independent_offset,test-004-72348553abc9,independent_offset,base,True,difference,-10,10,20,,,,False,Invalid base,False,False,False,,
+test-004-72348553abc9-independent_offset,test-004-72348553abc9,independent_offset,adapted,True,a,15,25,10,14,24,10,True,,True,False,False,1.0,0
+test-004-72348553abc9-independent_offset,test-004-72348553abc9,independent_offset,adapted,True,b,15,25,10,14,24,10,True,,True,False,False,1.0,0
+test-004-72348553abc9-independent_offset,test-004-72348553abc9,independent_offset,adapted,True,difference,-10,10,20,-10,10,20,True,,True,True,True,0.0,0
+test-005-ab61f2ff9b6d-clear,test-005-ab61f2ff9b6d,clear,base,True,a,14,14,0,20,20,0,True,,False,False,False,6.0,0
+test-005-ab61f2ff9b6d-clear,test-005-ab61f2ff9b6d,clear,base,True,b,22,22,0,40,40,0,True,,False,False,False,18.0,0
+test-005-ab61f2ff9b6d-clear,test-005-ab61f2ff9b6d,clear,base,True,difference,-8,-8,0,-20,-20,0,True,,False,False,False,12.0,0
+test-005-ab61f2ff9b6d-clear,test-005-ab61f2ff9b6d,clear,adapted,True,a,14,14,0,14,14,0,True,,True,True,True,0.0,0
+test-005-ab61f2ff9b6d-clear,test-005-ab61f2ff9b6d,clear,adapted,True,b,22,22,0,22,22,0,True,,True,True,True,0.0,0
+test-005-ab61f2ff9b6d-clear,test-005-ab61f2ff9b6d,clear,adapted,True,difference,-8,-8,0,-8,-8,0,True,,True,True,True,0.0,0
+test-005-ab61f2ff9b6d-shared_offset,test-005-ab61f2ff9b6d,shared_offset,base,True,a,14,24,10,,,,False,Invalid base,False,False,False,,
+test-005-ab61f2ff9b6d-shared_offset,test-005-ab61f2ff9b6d,shared_offset,base,True,b,12,22,10,,,,False,Invalid base,False,False,False,,
+test-005-ab61f2ff9b6d-shared_offset,test-005-ab61f2ff9b6d,shared_offset,base,True,difference,2,2,0,,,,False,Invalid base,False,False,False,,
+test-005-ab61f2ff9b6d-shared_offset,test-005-ab61f2ff9b6d,shared_offset,adapted,True,a,14,24,10,14,24,10,True,,True,True,True,0.0,0
+test-005-ab61f2ff9b6d-shared_offset,test-005-ab61f2ff9b6d,shared_offset,adapted,True,b,12,22,10,11,21,10,True,,True,False,False,1.0,0
+test-005-ab61f2ff9b6d-shared_offset,test-005-ab61f2ff9b6d,shared_offset,adapted,True,difference,2,2,0,3,3,0,True,,False,False,False,1.0,0
+test-005-ab61f2ff9b6d-independent_offset,test-005-ab61f2ff9b6d,independent_offset,base,True,a,14,24,10,,,,False,Invalid base,False,False,False,,
+test-005-ab61f2ff9b6d-independent_offset,test-005-ab61f2ff9b6d,independent_offset,base,True,b,12,22,10,,,,False,Invalid base,False,False,False,,
+test-005-ab61f2ff9b6d-independent_offset,test-005-ab61f2ff9b6d,independent_offset,base,True,difference,-8,12,20,,,,False,Invalid base,False,False,False,,
+test-005-ab61f2ff9b6d-independent_offset,test-005-ab61f2ff9b6d,independent_offset,adapted,True,a,14,24,10,14,24,10,True,,True,True,True,0.0,0
+test-005-ab61f2ff9b6d-independent_offset,test-005-ab61f2ff9b6d,independent_offset,adapted,True,b,12,22,10,12,22,10,True,,True,True,True,0.0,0
+test-005-ab61f2ff9b6d-independent_offset,test-005-ab61f2ff9b6d,independent_offset,adapted,True,difference,-8,12,20,-8,12,20,True,,True,True,True,0.0,0
+test-006-fb8948fcac61-clear,test-006-fb8948fcac61,clear,base,True,a,14,14,0,20,20,0,True,,False,False,False,6.0,0
+test-006-fb8948fcac61-clear,test-006-fb8948fcac61,clear,base,True,b,28,28,0,40,40,0,True,,False,False,False,12.0,0
+test-006-fb8948fcac61-clear,test-006-fb8948fcac61,clear,base,True,difference,-14,-14,0,-20,-20,0,True,,False,False,False,6.0,0
+test-006-fb8948fcac61-clear,test-006-fb8948fcac61,clear,adapted,True,a,14,14,0,13,13,0,True,,False,False,False,1.0,0
+test-006-fb8948fcac61-clear,test-006-fb8948fcac61,clear,adapted,True,b,28,28,0,27,27,0,True,,False,False,False,1.0,0
+test-006-fb8948fcac61-clear,test-006-fb8948fcac61,clear,adapted,True,difference,-14,-14,0,-14,-14,0,True,,True,True,True,0.0,0
+test-006-fb8948fcac61-shared_offset,test-006-fb8948fcac61,shared_offset,base,True,a,14,24,10,15,25,10,True,,False,False,False,1.0,0
+test-006-fb8948fcac61-shared_offset,test-006-fb8948fcac61,shared_offset,base,True,b,18,28,10,16,26,10,True,,True,False,False,2.0,0
+test-006-fb8948fcac61-shared_offset,test-006-fb8948fcac61,shared_offset,base,True,difference,-4,-4,0,-1,-1,0,True,,False,False,False,3.0,0
+test-006-fb8948fcac61-shared_offset,test-006-fb8948fcac61,shared_offset,adapted,True,a,14,24,10,14,24,10,True,,True,True,True,0.0,0
+test-006-fb8948fcac61-shared_offset,test-006-fb8948fcac61,shared_offset,adapted,True,b,18,28,10,17,27,10,True,,True,False,False,1.0,0
+test-006-fb8948fcac61-shared_offset,test-006-fb8948fcac61,shared_offset,adapted,True,difference,-4,-4,0,-3,-3,0,True,,False,False,False,1.0,0
+test-006-fb8948fcac61-independent_offset,test-006-fb8948fcac61,independent_offset,base,True,a,14,24,10,,,,False,Invalid base,False,False,False,,
+test-006-fb8948fcac61-independent_offset,test-006-fb8948fcac61,independent_offset,base,True,b,18,28,10,,,,False,Invalid base,False,False,False,,
+test-006-fb8948fcac61-independent_offset,test-006-fb8948fcac61,independent_offset,base,True,difference,-14,6,20,,,,False,Invalid base,False,False,False,,
+test-006-fb8948fcac61-independent_offset,test-006-fb8948fcac61,independent_offset,adapted,True,a,14,24,10,14,24,10,True,,True,True,True,0.0,0
+test-006-fb8948fcac61-independent_offset,test-006-fb8948fcac61,independent_offset,adapted,True,b,18,28,10,17,27,10,True,,True,False,False,1.0,0
+test-006-fb8948fcac61-independent_offset,test-006-fb8948fcac61,independent_offset,adapted,True,difference,-14,6,20,-13,7,20,True,,True,False,False,1.0,0
+test-007-4452e02b2435-clear,test-007-4452e02b2435,clear,base,True,a,26,26,0,40,40,0,True,,False,False,False,14.0,0
+test-007-4452e02b2435-clear,test-007-4452e02b2435,clear,base,True,b,14,14,0,20,20,0,True,,False,False,False,6.0,0
+test-007-4452e02b2435-clear,test-007-4452e02b2435,clear,base,True,difference,12,12,0,20,20,0,True,,False,False,False,8.0,0
+test-007-4452e02b2435-clear,test-007-4452e02b2435,clear,adapted,True,a,26,26,0,26,26,0,True,,True,True,True,0.0,0
+test-007-4452e02b2435-clear,test-007-4452e02b2435,clear,adapted,True,b,14,14,0,14,14,0,True,,True,True,True,0.0,0
+test-007-4452e02b2435-clear,test-007-4452e02b2435,clear,adapted,True,difference,12,12,0,12,12,0,True,,True,True,True,0.0,0
+test-007-4452e02b2435-shared_offset,test-007-4452e02b2435,shared_offset,base,True,a,16,26,10,13,23,10,True,,True,False,False,3.0,0
+test-007-4452e02b2435-shared_offset,test-007-4452e02b2435,shared_offset,base,True,b,14,24,10,14,24,10,True,,True,True,True,0.0,0
+test-007-4452e02b2435-shared_offset,test-007-4452e02b2435,shared_offset,base,True,difference,2,2,0,-1,-1,0,True,,False,False,False,3.0,0
+test-007-4452e02b2435-shared_offset,test-007-4452e02b2435,shared_offset,adapted,True,a,16,26,10,17,27,10,True,,False,False,False,1.0,0
+test-007-4452e02b2435-shared_offset,test-007-4452e02b2435,shared_offset,adapted,True,b,14,24,10,14,24,10,True,,True,True,True,0.0,0
+test-007-4452e02b2435-shared_offset,test-007-4452e02b2435,shared_offset,adapted,True,difference,2,2,0,3,3,0,True,,False,False,False,1.0,0
+test-007-4452e02b2435-independent_offset,test-007-4452e02b2435,independent_offset,base,True,a,16,26,10,,,,False,Invalid base,False,False,False,,
+test-007-4452e02b2435-independent_offset,test-007-4452e02b2435,independent_offset,base,True,b,14,24,10,,,,False,Invalid base,False,False,False,,
+test-007-4452e02b2435-independent_offset,test-007-4452e02b2435,independent_offset,base,True,difference,-8,12,20,,,,False,Invalid base,False,False,False,,
+test-007-4452e02b2435-independent_offset,test-007-4452e02b2435,independent_offset,adapted,True,a,16,26,10,16,26,10,True,,True,True,True,0.0,0
+test-007-4452e02b2435-independent_offset,test-007-4452e02b2435,independent_offset,adapted,True,b,14,24,10,14,24,10,True,,True,True,True,0.0,0
+test-007-4452e02b2435-independent_offset,test-007-4452e02b2435,independent_offset,adapted,True,difference,-8,12,20,-8,12,20,True,,True,True,True,0.0,0
+test-008-7193f5cb5826-clear,test-008-7193f5cb5826,clear,base,True,a,21,21,0,40,40,0,True,,False,False,False,19.0,0
+test-008-7193f5cb5826-clear,test-008-7193f5cb5826,clear,base,True,b,21,21,0,40,40,0,True,,False,False,False,19.0,0
+test-008-7193f5cb5826-clear,test-008-7193f5cb5826,clear,base,True,difference,0,0,0,0,0,0,True,,True,True,True,0.0,0
+test-008-7193f5cb5826-clear,test-008-7193f5cb5826,clear,adapted,True,a,21,21,0,21,21,0,True,,True,True,True,0.0,0
+test-008-7193f5cb5826-clear,test-008-7193f5cb5826,clear,adapted,True,b,21,21,0,21,21,0,True,,True,True,True,0.0,0
+test-008-7193f5cb5826-clear,test-008-7193f5cb5826,clear,adapted,True,difference,0,0,0,0,0,0,True,,True,True,True,0.0,0
+test-008-7193f5cb5826-shared_offset,test-008-7193f5cb5826,shared_offset,base,True,a,11,21,10,11,21,10,True,,True,True,True,0.0,0
+test-008-7193f5cb5826-shared_offset,test-008-7193f5cb5826,shared_offset,base,True,b,11,21,10,11,21,10,True,,True,True,True,0.0,0
+test-008-7193f5cb5826-shared_offset,test-008-7193f5cb5826,shared_offset,base,True,difference,0,0,0,0,0,0,True,,True,True,True,0.0,0
+test-008-7193f5cb5826-shared_offset,test-008-7193f5cb5826,shared_offset,adapted,True,a,11,21,10,11,21,10,True,,True,True,True,0.0,0
+test-008-7193f5cb5826-shared_offset,test-008-7193f5cb5826,shared_offset,adapted,True,b,11,21,10,11,21,10,True,,True,True,True,0.0,0
+test-008-7193f5cb5826-shared_offset,test-008-7193f5cb5826,shared_offset,adapted,True,difference,0,0,0,0,0,0,True,,True,True,True,0.0,0
+test-008-7193f5cb5826-independent_offset,test-008-7193f5cb5826,independent_offset,base,True,a,11,21,10,,,,False,Invalid base,False,False,False,,
+test-008-7193f5cb5826-independent_offset,test-008-7193f5cb5826,independent_offset,base,True,b,11,21,10,,,,False,Invalid base,False,False,False,,
+test-008-7193f5cb5826-independent_offset,test-008-7193f5cb5826,independent_offset,base,True,difference,-10,10,20,,,,False,Invalid base,False,False,False,,
+test-008-7193f5cb5826-independent_offset,test-008-7193f5cb5826,independent_offset,adapted,True,a,11,21,10,11,21,10,True,,True,True,True,0.0,0
+test-008-7193f5cb5826-independent_offset,test-008-7193f5cb5826,independent_offset,adapted,True,b,11,21,10,11,21,10,True,,True,True,True,0.0,0
+test-008-7193f5cb5826-independent_offset,test-008-7193f5cb5826,independent_offset,adapted,True,difference,-10,10,20,-10,10,20,True,,True,True,True,0.0,0
+test-009-11f2d7c4d12f-clear,test-009-11f2d7c4d12f,clear,base,True,a,24,24,0,40,40,0,True,,False,False,False,16.0,0
+test-009-11f2d7c4d12f-clear,test-009-11f2d7c4d12f,clear,base,True,b,11,11,0,20,20,0,True,,False,False,False,9.0,0
+test-009-11f2d7c4d12f-clear,test-009-11f2d7c4d12f,clear,base,True,difference,13,13,0,20,20,0,True,,False,False,False,7.0,0
+test-009-11f2d7c4d12f-clear,test-009-11f2d7c4d12f,clear,adapted,True,a,24,24,0,24,24,0,True,,True,True,True,0.0,0
+test-009-11f2d7c4d12f-clear,test-009-11f2d7c4d12f,clear,adapted,True,b,11,11,0,11,11,0,True,,True,True,True,0.0,0
+test-009-11f2d7c4d12f-clear,test-009-11f2d7c4d12f,clear,adapted,True,difference,13,13,0,13,13,0,True,,True,True,True,0.0,0
+test-009-11f2d7c4d12f-shared_offset,test-009-11f2d7c4d12f,shared_offset,base,True,a,14,24,10,15,25,10,True,,False,False,False,1.0,0
+test-009-11f2d7c4d12f-shared_offset,test-009-11f2d7c4d12f,shared_offset,base,True,b,11,21,10,17,27,10,True,,False,False,False,6.0,0
+test-009-11f2d7c4d12f-shared_offset,test-009-11f2d7c4d12f,shared_offset,base,True,difference,3,3,0,-2,-2,0,True,,False,False,False,5.0,0
+test-009-11f2d7c4d12f-shared_offset,test-009-11f2d7c4d12f,shared_offset,adapted,True,a,14,24,10,14,24,10,True,,True,True,True,0.0,0
+test-009-11f2d7c4d12f-shared_offset,test-009-11f2d7c4d12f,shared_offset,adapted,True,b,11,21,10,11,21,10,True,,True,True,True,0.0,0
+test-009-11f2d7c4d12f-shared_offset,test-009-11f2d7c4d12f,shared_offset,adapted,True,difference,3,3,0,3,3,0,True,,True,True,True,0.0,0
+test-009-11f2d7c4d12f-independent_offset,test-009-11f2d7c4d12f,independent_offset,base,True,a,14,24,10,,,,False,Invalid base,False,False,False,,
+test-009-11f2d7c4d12f-independent_offset,test-009-11f2d7c4d12f,independent_offset,base,True,b,11,21,10,,,,False,Invalid base,False,False,False,,
+test-009-11f2d7c4d12f-independent_offset,test-009-11f2d7c4d12f,independent_offset,base,True,difference,-7,13,20,,,,False,Invalid base,False,False,False,,
+test-009-11f2d7c4d12f-independent_offset,test-009-11f2d7c4d12f,independent_offset,adapted,True,a,14,24,10,14,24,10,True,,True,True,True,0.0,0
+test-009-11f2d7c4d12f-independent_offset,test-009-11f2d7c4d12f,independent_offset,adapted,True,b,11,21,10,11,21,10,True,,True,True,True,0.0,0
+test-009-11f2d7c4d12f-independent_offset,test-009-11f2d7c4d12f,independent_offset,adapted,True,difference,-7,13,20,-7,13,20,True,,True,True,True,0.0,0
+test-010-f53eae310264-clear,test-010-f53eae310264,clear,base,True,a,27,27,0,40,40,0,True,,False,False,False,13.0,0
+test-010-f53eae310264-clear,test-010-f53eae310264,clear,base,True,b,27,27,0,40,40,0,True,,False,False,False,13.0,0
+test-010-f53eae310264-clear,test-010-f53eae310264,clear,base,True,difference,0,0,0,0,0,0,True,,True,True,True,0.0,0
+test-010-f53eae310264-clear,test-010-f53eae310264,clear,adapted,True,a,27,27,0,23,23,0,True,,False,False,False,4.0,0
+test-010-f53eae310264-clear,test-010-f53eae310264,clear,adapted,True,b,27,27,0,27,27,0,True,,True,True,True,0.0,0
+test-010-f53eae310264-clear,test-010-f53eae310264,clear,adapted,True,difference,0,0,0,-4,-4,0,True,,False,False,False,4.0,0
+test-010-f53eae310264-shared_offset,test-010-f53eae310264,shared_offset,base,True,a,17,27,10,13,23,10,True,,True,False,False,4.0,0
+test-010-f53eae310264-shared_offset,test-010-f53eae310264,shared_offset,base,True,b,17,27,10,14,24,10,True,,True,False,False,3.0,0
+test-010-f53eae310264-shared_offset,test-010-f53eae310264,shared_offset,base,True,difference,0,0,0,-1,-1,0,True,,False,False,False,1.0,0
+test-010-f53eae310264-shared_offset,test-010-f53eae310264,shared_offset,adapted,True,a,17,27,10,13,23,10,True,,True,False,False,4.0,0
+test-010-f53eae310264-shared_offset,test-010-f53eae310264,shared_offset,adapted,True,b,17,27,10,17,27,10,True,,True,True,True,0.0,0
+test-010-f53eae310264-shared_offset,test-010-f53eae310264,shared_offset,adapted,True,difference,0,0,0,-4,-4,0,True,,False,False,False,4.0,0
+test-010-f53eae310264-independent_offset,test-010-f53eae310264,independent_offset,base,True,a,17,27,10,,,,False,Invalid base,False,False,False,,
+test-010-f53eae310264-independent_offset,test-010-f53eae310264,independent_offset,base,True,b,17,27,10,,,,False,Invalid base,False,False,False,,
+test-010-f53eae310264-independent_offset,test-010-f53eae310264,independent_offset,base,True,difference,-10,10,20,,,,False,Invalid base,False,False,False,,
+test-010-f53eae310264-independent_offset,test-010-f53eae310264,independent_offset,adapted,True,a,17,27,10,14,24,10,True,,True,False,False,3.0,0
+test-010-f53eae310264-independent_offset,test-010-f53eae310264,independent_offset,adapted,True,b,17,27,10,17,27,10,True,,True,True,True,0.0,0
+test-010-f53eae310264-independent_offset,test-010-f53eae310264,independent_offset,adapted,True,difference,-10,10,20,-13,7,20,True,,True,False,False,3.0,0
+test-011-993d26994807-clear,test-011-993d26994807,clear,base,True,a,24,24,0,22,22,0,True,,False,False,False,2.0,0
+test-011-993d26994807-clear,test-011-993d26994807,clear,base,True,b,18,18,0,14,14,0,True,,False,False,False,4.0,0
+test-011-993d26994807-clear,test-011-993d26994807,clear,base,True,difference,6,6,0,8,8,0,True,,False,False,False,2.0,0
+test-011-993d26994807-clear,test-011-993d26994807,clear,adapted,True,a,24,24,0,24,24,0,True,,True,True,True,0.0,0
+test-011-993d26994807-clear,test-011-993d26994807,clear,adapted,True,b,18,18,0,18,18,0,True,,True,True,True,0.0,0
+test-011-993d26994807-clear,test-011-993d26994807,clear,adapted,True,difference,6,6,0,6,6,0,True,,True,True,True,0.0,0
+test-011-993d26994807-shared_offset,test-011-993d26994807,shared_offset,base,True,a,14,24,10,14,24,10,True,,True,True,True,0.0,0
+test-011-993d26994807-shared_offset,test-011-993d26994807,shared_offset,base,True,b,18,28,10,18,28,10,True,,True,True,True,0.0,0
+test-011-993d26994807-shared_offset,test-011-993d26994807,shared_offset,base,True,difference,-4,-4,0,-14,6,20,True,,True,True,False,10.0,20
+test-011-993d26994807-shared_offset,test-011-993d26994807,shared_offset,adapted,True,a,14,24,10,14,24,10,True,,True,True,True,0.0,0
+test-011-993d26994807-shared_offset,test-011-993d26994807,shared_offset,adapted,True,b,18,28,10,18,28,10,True,,True,True,True,0.0,0
+test-011-993d26994807-shared_offset,test-011-993d26994807,shared_offset,adapted,True,difference,-4,-4,0,-4,-4,0,True,,True,True,True,0.0,0
+test-011-993d26994807-independent_offset,test-011-993d26994807,independent_offset,base,True,a,14,24,10,14,24,10,True,,True,True,True,0.0,0
+test-011-993d26994807-independent_offset,test-011-993d26994807,independent_offset,base,True,b,18,28,10,18,28,10,True,,True,True,True,0.0,0
+test-011-993d26994807-independent_offset,test-011-993d26994807,independent_offset,base,True,difference,-14,6,20,-14,6,20,True,,True,True,True,0.0,0
+test-011-993d26994807-independent_offset,test-011-993d26994807,independent_offset,adapted,True,a,14,24,10,14,24,10,True,,True,True,True,0.0,0
+test-011-993d26994807-independent_offset,test-011-993d26994807,independent_offset,adapted,True,b,18,28,10,18,28,10,True,,True,True,True,0.0,0
+test-011-993d26994807-independent_offset,test-011-993d26994807,independent_offset,adapted,True,difference,-14,6,20,-14,6,20,True,,True,True,True,0.0,0
+test-012-0b417fc3b490-clear,test-012-0b417fc3b490,clear,base,True,a,22,22,0,40,40,0,True,,False,False,False,18.0,0
+test-012-0b417fc3b490-clear,test-012-0b417fc3b490,clear,base,True,b,13,13,0,20,20,0,True,,False,False,False,7.0,0
+test-012-0b417fc3b490-clear,test-012-0b417fc3b490,clear,base,True,difference,9,9,0,20,20,0,True,,False,False,False,11.0,0
+test-012-0b417fc3b490-clear,test-012-0b417fc3b490,clear,adapted,True,a,22,22,0,22,22,0,True,,True,True,True,0.0,0
+test-012-0b417fc3b490-clear,test-012-0b417fc3b490,clear,adapted,True,b,13,13,0,13,13,0,True,,True,True,True,0.0,0
+test-012-0b417fc3b490-clear,test-012-0b417fc3b490,clear,adapted,True,difference,9,9,0,9,9,0,True,,True,True,True,0.0,0
+test-012-0b417fc3b490-shared_offset,test-012-0b417fc3b490,shared_offset,base,True,a,12,22,10,11,21,10,True,,True,False,False,1.0,0
+test-012-0b417fc3b490-shared_offset,test-012-0b417fc3b490,shared_offset,base,True,b,13,23,10,11,21,10,True,,True,False,False,2.0,0
+test-012-0b417fc3b490-shared_offset,test-012-0b417fc3b490,shared_offset,base,True,difference,-1,-1,0,0,0,0,True,,False,False,False,1.0,0
+test-012-0b417fc3b490-shared_offset,test-012-0b417fc3b490,shared_offset,adapted,True,a,12,22,10,12,22,10,True,,True,True,True,0.0,0
+test-012-0b417fc3b490-shared_offset,test-012-0b417fc3b490,shared_offset,adapted,True,b,13,23,10,13,23,10,True,,True,True,True,0.0,0
+test-012-0b417fc3b490-shared_offset,test-012-0b417fc3b490,shared_offset,adapted,True,difference,-1,-1,0,-1,-1,0,True,,True,True,True,0.0,0
+test-012-0b417fc3b490-independent_offset,test-012-0b417fc3b490,independent_offset,base,True,a,12,22,10,,,,False,Invalid base,False,False,False,,
+test-012-0b417fc3b490-independent_offset,test-012-0b417fc3b490,independent_offset,base,True,b,13,23,10,,,,False,Invalid base,False,False,False,,
+test-012-0b417fc3b490-independent_offset,test-012-0b417fc3b490,independent_offset,base,True,difference,-11,9,20,,,,False,Invalid base,False,False,False,,
+test-012-0b417fc3b490-independent_offset,test-012-0b417fc3b490,independent_offset,adapted,True,a,12,22,10,12,22,10,True,,True,True,True,0.0,0
+test-012-0b417fc3b490-independent_offset,test-012-0b417fc3b490,independent_offset,adapted,True,b,13,23,10,13,23,10,True,,True,True,True,0.0,0
+test-012-0b417fc3b490-independent_offset,test-012-0b417fc3b490,independent_offset,adapted,True,difference,-11,9,20,-11,9,20,True,,True,True,True,0.0,0
+test-013-fdf169418771-clear,test-013-fdf169418771,clear,base,True,a,16,16,0,20,20,0,True,,False,False,False,4.0,0
+test-013-fdf169418771-clear,test-013-fdf169418771,clear,base,True,b,11,11,0,20,20,0,True,,False,False,False,9.0,0
+test-013-fdf169418771-clear,test-013-fdf169418771,clear,base,True,difference,5,5,0,0,0,0,True,,False,False,False,5.0,0
+test-013-fdf169418771-clear,test-013-fdf169418771,clear,adapted,True,a,16,16,0,16,16,0,True,,True,True,True,0.0,0
+test-013-fdf169418771-clear,test-013-fdf169418771,clear,adapted,True,b,11,11,0,12,12,0,True,,False,False,False,1.0,0
+test-013-fdf169418771-clear,test-013-fdf169418771,clear,adapted,True,difference,5,5,0,4,4,0,True,,False,False,False,1.0,0
+test-013-fdf169418771-shared_offset,test-013-fdf169418771,shared_offset,base,True,a,16,26,10,15,25,10,True,,True,False,False,1.0,0
+test-013-fdf169418771-shared_offset,test-013-fdf169418771,shared_offset,base,True,b,11,21,10,16,26,10,True,,False,False,False,5.0,0
+test-013-fdf169418771-shared_offset,test-013-fdf169418771,shared_offset,base,True,difference,5,5,0,-1,-1,0,True,,False,False,False,6.0,0
+test-013-fdf169418771-shared_offset,test-013-fdf169418771,shared_offset,adapted,True,a,16,26,10,16,26,10,True,,True,True,True,0.0,0
+test-013-fdf169418771-shared_offset,test-013-fdf169418771,shared_offset,adapted,True,b,11,21,10,12,22,10,True,,False,False,False,1.0,0
+test-013-fdf169418771-shared_offset,test-013-fdf169418771,shared_offset,adapted,True,difference,5,5,0,4,4,0,True,,False,False,False,1.0,0
+test-013-fdf169418771-independent_offset,test-013-fdf169418771,independent_offset,base,True,a,16,26,10,11,21,10,True,,True,False,False,5.0,0
+test-013-fdf169418771-independent_offset,test-013-fdf169418771,independent_offset,base,True,b,11,21,10,12,22,10,True,,False,False,False,1.0,0
+test-013-fdf169418771-independent_offset,test-013-fdf169418771,independent_offset,base,True,difference,-5,15,20,-11,9,20,True,,True,False,False,6.0,0
+test-013-fdf169418771-independent_offset,test-013-fdf169418771,independent_offset,adapted,True,a,16,26,10,16,26,10,True,,True,True,True,0.0,0
+test-013-fdf169418771-independent_offset,test-013-fdf169418771,independent_offset,adapted,True,b,11,21,10,12,22,10,True,,False,False,False,1.0,0
+test-013-fdf169418771-independent_offset,test-013-fdf169418771,independent_offset,adapted,True,difference,-5,15,20,-6,14,20,True,,True,False,False,1.0,0
+test-014-047640a7fadf-clear,test-014-047640a7fadf,clear,base,True,a,12,12,0,20,20,0,True,,False,False,False,8.0,0
+test-014-047640a7fadf-clear,test-014-047640a7fadf,clear,base,True,b,15,15,0,20,20,0,True,,False,False,False,5.0,0
+test-014-047640a7fadf-clear,test-014-047640a7fadf,clear,base,True,difference,-3,-3,0,0,0,0,True,,False,False,False,3.0,0
+test-014-047640a7fadf-clear,test-014-047640a7fadf,clear,adapted,True,a,12,12,0,11,11,0,True,,False,False,False,1.0,0
+test-014-047640a7fadf-clear,test-014-047640a7fadf,clear,adapted,True,b,15,15,0,14,14,0,True,,False,False,False,1.0,0
+test-014-047640a7fadf-clear,test-014-047640a7fadf,clear,adapted,True,difference,-3,-3,0,-3,-3,0,True,,True,True,True,0.0,0
+test-014-047640a7fadf-shared_offset,test-014-047640a7fadf,shared_offset,base,True,a,12,22,10,15,25,10,True,,False,False,False,3.0,0
+test-014-047640a7fadf-shared_offset,test-014-047640a7fadf,shared_offset,base,True,b,15,25,10,15,25,10,True,,True,True,True,0.0,0
+test-014-047640a7fadf-shared_offset,test-014-047640a7fadf,shared_offset,base,True,difference,-3,-3,0,0,0,0,True,,False,False,False,3.0,0
+test-014-047640a7fadf-shared_offset,test-014-047640a7fadf,shared_offset,adapted,True,a,12,22,10,12,22,10,True,,True,True,True,0.0,0
+test-014-047640a7fadf-shared_offset,test-014-047640a7fadf,shared_offset,adapted,True,b,15,25,10,14,24,10,True,,True,False,False,1.0,0
+test-014-047640a7fadf-shared_offset,test-014-047640a7fadf,shared_offset,adapted,True,difference,-3,-3,0,-2,-2,0,True,,False,False,False,1.0,0
+test-014-047640a7fadf-independent_offset,test-014-047640a7fadf,independent_offset,base,True,a,12,22,10,,,,False,Invalid base,False,False,False,,
+test-014-047640a7fadf-independent_offset,test-014-047640a7fadf,independent_offset,base,True,b,15,25,10,,,,False,Invalid base,False,False,False,,
+test-014-047640a7fadf-independent_offset,test-014-047640a7fadf,independent_offset,base,True,difference,-13,7,20,,,,False,Invalid base,False,False,False,,
+test-014-047640a7fadf-independent_offset,test-014-047640a7fadf,independent_offset,adapted,True,a,12,22,10,12,22,10,True,,True,True,True,0.0,0
+test-014-047640a7fadf-independent_offset,test-014-047640a7fadf,independent_offset,adapted,True,b,15,25,10,15,25,10,True,,True,True,True,0.0,0
+test-014-047640a7fadf-independent_offset,test-014-047640a7fadf,independent_offset,adapted,True,difference,-13,7,20,-13,7,20,True,,True,True,True,0.0,0
+test-015-0a44d234efab-clear,test-015-0a44d234efab,clear,base,True,a,16,16,0,20,20,0,True,,False,False,False,4.0,0
+test-015-0a44d234efab-clear,test-015-0a44d234efab,clear,base,True,b,21,21,0,40,40,0,True,,False,False,False,19.0,0
+test-015-0a44d234efab-clear,test-015-0a44d234efab,clear,base,True,difference,-5,-5,0,-20,-20,0,True,,False,False,False,15.0,0
+test-015-0a44d234efab-clear,test-015-0a44d234efab,clear,adapted,True,a,16,16,0,15,15,0,True,,False,False,False,1.0,0
+test-015-0a44d234efab-clear,test-015-0a44d234efab,clear,adapted,True,b,21,21,0,21,21,0,True,,True,True,True,0.0,0
+test-015-0a44d234efab-clear,test-015-0a44d234efab,clear,adapted,True,difference,-5,-5,0,-6,-6,0,True,,False,False,False,1.0,0
+test-015-0a44d234efab-shared_offset,test-015-0a44d234efab,shared_offset,base,True,a,16,26,10,14,24,10,True,,True,False,False,2.0,0
+test-015-0a44d234efab-shared_offset,test-015-0a44d234efab,shared_offset,base,True,b,11,21,10,14,24,10,True,,False,False,False,3.0,0
+test-015-0a44d234efab-shared_offset,test-015-0a44d234efab,shared_offset,base,True,difference,5,5,0,0,0,0,True,,False,False,False,5.0,0
+test-015-0a44d234efab-shared_offset,test-015-0a44d234efab,shared_offset,adapted,True,a,16,26,10,16,26,10,True,,True,True,True,0.0,0
+test-015-0a44d234efab-shared_offset,test-015-0a44d234efab,shared_offset,adapted,True,b,11,21,10,11,21,10,True,,True,True,True,0.0,0
+test-015-0a44d234efab-shared_offset,test-015-0a44d234efab,shared_offset,adapted,True,difference,5,5,0,5,5,0,True,,True,True,True,0.0,0
+test-015-0a44d234efab-independent_offset,test-015-0a44d234efab,independent_offset,base,True,a,16,26,10,,,,False,Invalid base,False,False,False,,
+test-015-0a44d234efab-independent_offset,test-015-0a44d234efab,independent_offset,base,True,b,11,21,10,,,,False,Invalid base,False,False,False,,
+test-015-0a44d234efab-independent_offset,test-015-0a44d234efab,independent_offset,base,True,difference,-5,15,20,,,,False,Invalid base,False,False,False,,
+test-015-0a44d234efab-independent_offset,test-015-0a44d234efab,independent_offset,adapted,True,a,16,26,10,16,26,10,True,,True,True,True,0.0,0
+test-015-0a44d234efab-independent_offset,test-015-0a44d234efab,independent_offset,adapted,True,b,11,21,10,11,21,10,True,,True,True,True,0.0,0
+test-015-0a44d234efab-independent_offset,test-015-0a44d234efab,independent_offset,adapted,True,difference,-5,15,20,-5,15,20,True,,True,True,True,0.0,0

@@ -1,0 +1,23 @@
+{
+  "experiment": "component_diagnostics_v1",
+  "source_groups": 6,
+  "questions_per_source": 11,
+  "calls": 66,
+  "do_sample": false,
+  "tasks": {
+    "color": "Two fresh image questions per source. Cropped images retain map, markers and legend; offset rules removed.",
+    "text_intervals": "Nine fresh text-only questions per source: A, B, A-B under clear, shared-offset, independent-offset rules."
+  },
+  "primary_metrics": {
+    "color": "Mean absolute numerical error for displayed color values.",
+    "text_intervals": "Mean interval endpoint absolute error."
+  },
+  "missing_rule": "Exactness denominators retain all sources; means condition on valid answers; report expected/attempted/valid counts.",
+  "baseline": {
+    "job_id": "40742508",
+    "csv_sha256": "cc0706b47eb22ff50b7a70f085a97136dc6fcb15b634fad8e2033ad99be17b2f",
+    "metadata_sha256": "f1e20af8b753e9a99b60d8d6806628c5ed944d0ba6d4c3185b1b35f5ab789b3a"
+  },
+  "interpretation": "Separate visual reading from numerical rule/interval reasoning. Six previously inspected development sources; no statistical significance, calibration, or causal isolation claim.",
+  "prompt_policy": "Frozen before smoke. Smoke checks execution and handling, not prompt selection."
+}

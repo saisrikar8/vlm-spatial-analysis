@@ -1,0 +1,20 @@
+{
+  "experiment": "structured_sft_v1",
+  "smoke": false,
+  "split": "test",
+  "source_groups": 16,
+  "examples": 48,
+  "dataset_sha256": "f1f24ab738264625d2461a7a2eab59dbd7be445c3b8930acb80d984131ab773c",
+  "responses_sha256": "dc9fe5c6ad49e29c7a375868fa000d7fb2259a6d392eda25fcc81d258d91abac",
+  "adapter_sha256": {
+    "adapter_config.json": "83b3a97abf9e03be35a9dc48543f6f6e2a4413de329708b342b2dffce63e8547",
+    "README.md": "d4aedd4733a6479163a2006859f5e39e0304e4fec4e09b6c0c70fc3d73949f34",
+    "adapter_model.safetensors": "df8b9cfee749a2ba86c80765e0d6e2bbf39f4f3a2507d411c2d16e6a2f6b8230"
+  },
+  "notes": [
+    "One fixed final-epoch adapter versus disabled-adapter base on identical test examples, prompt, processor pixel budget and calculator.",
+    "Training sources and test sources are disjoint; all related conditions remain grouped. No test-based checkpoint selection.",
+    "Readable synthetic layout with explicit numerical rules. Held-out fields in the same renderer, not natural-image or new-rule generalization.",
+    "Exact counts retain invalid responses; numerical means and paired deltas condition on valid outputs. No significance or calibration claim."
+  ]
+}
