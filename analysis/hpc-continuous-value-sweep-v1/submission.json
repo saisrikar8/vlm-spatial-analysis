@@ -1,0 +1,33 @@
+{
+ "experiment": "continuous-value-sweep",
+ "job_id": "42300484",
+ "status": "completed",
+ "submitted_at": "2026-11-29T20:50:33-08:00",
+ "snapshot": "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/continuous-value-sweep-v1",
+ "launcher": "slurm/run_continuous_value_sweep.sbatch",
+ "protocol": "docs/continuous-value-sweep-protocol.md",
+ "expected_calls": 19899,
+ "images": 5628,
+ "points": 201,
+ "maps": 41,
+ "development_only": true,
+ "hpc_verification": "13 snapshot files sha256 ok; 5628/5628 image hashes match manifest",
+ "sha256": {
+  "docs/continuous-value-sweep-protocol.md": "e659717618bfe3dede4dc92257adfafe9d79b6269453312e643bf27baac238c5",
+  "experiments/continuous-value-sweep/answer_key.csv": "ced96fed1f0dfc7f99b0bbdbd45bfacb74e7bbad229042daac8b07aa77dfe68c",
+  "experiments/continuous-value-sweep/manifest.json": "032728e7078c370125fd519da65ca51e8aa6bae245554583ee29ff042e9d7165",
+  "scripts/color_matching.py": "ce1ff86491cf949c4ada33eeb46ddc2c0e8e936219aac7693cdffbaf2c11aec1",
+  "scripts/continuous_value.py": "ba46aa00a8970a64819498765d60dc9b95d7e02a6ceaa0b0853da516899282eb",
+  "scripts/continuous_value_dev2.py": "cb9f34aebd63928891691b86211d96ddf04e139f998654d94a870497c960122f",
+  "scripts/continuous_value_diagnostic.py": "2c85cf19f237d16484d2dedf34183c80367259dd376987a36e801685871d57a9",
+  "scripts/continuous_value_filled.py": "62f3a516954a0755b8b6537d1df3671a336c430a0cb9ae94055092515ab17996",
+  "scripts/continuous_value_sweep.py": "e9e619c7d3984144f90b08e740d797482a418172e7954f4e86476789a47002fa",
+  "scripts/resolution_color_matching.py": "7e42ef660e3c33669ec9be68f3a9f0150dac10d6e9cdf3bdafabdd24d1376f32",
+  "slurm/run_continuous_value_sweep.sbatch": "b49addfacbee382ecabf30c6bebf22e2f2d7752cd58c366c93e95ebd669243df",
+  "scripts/plain_patch_matching.py": "eb01dbace89ec4ac48f1fc2a0b67575038c6e27ba8196b33a7e1cfa7b626bead"
+ },
+ "completed": "2026-11-29T23:50:51",
+ "elapsed": "02:50:35",
+ "exit_code": "0:0",
+ "responses": 19899
+}

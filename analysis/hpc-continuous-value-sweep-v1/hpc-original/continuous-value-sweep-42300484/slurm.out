@@ -1,0 +1,63 @@
+Sun Nov 29 21:00:17 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A40                     Off |   00000000:41:00.0 Off |                    0 |
+|  0%   28C    P8             31W /  300W |       0MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:02<00:11,  2.82s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:04<00:07,  2.42s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:06<00:04,  2.16s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:08<00:02,  2.06s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.60s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.90s/it]
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+== zoom
+  1        value: MAE 0.247 ρ +0.00 R² -0.01 tick 100% valid 201/201  value_exact: MAE 0.247 ρ +0.00 R² -0.01 tick 99% valid 201/201  position: MAE 0.232 ρ +0.29 R² -0.07 tick 34% valid 201/201
+  2        value: MAE 0.247 ρ +0.00 R² -0.01 tick 100% valid 201/201  value_exact: MAE 0.242 ρ +0.00 R² +0.02 tick 94% valid 201/201  position: MAE 0.212 ρ +0.67 R² +0.17 tick 37% valid 201/201
+  3        value: MAE 0.247 ρ +0.00 R² -0.01 tick 100% valid 201/201  value_exact: MAE 0.241 ρ +0.00 R² +0.02 tick 94% valid 201/201  position: MAE 0.197 ρ +0.71 R² +0.24 tick 39% valid 201/201
+  4        value: MAE 0.246 ρ +0.00 R² -0.01 tick 99% valid 201/201  value_exact: MAE 0.237 ρ +0.00 R² +0.05 tick 89% valid 201/201  position: MAE 0.190 ρ +0.71 R² +0.27 tick 38% valid 201/201
+  5        value: MAE 0.242 ρ +0.00 R² +0.03 tick 98% valid 201/201  value_exact: MAE 0.237 ρ +0.00 R² +0.06 tick 89% valid 201/201  position: MAE 0.186 ρ +0.71 R² +0.28 tick 35% valid 201/201
+  6        value: MAE 0.237 ρ +0.00 R² +0.05 tick 97% valid 201/201  value_exact: MAE 0.229 ρ +0.00 R² +0.09 tick 88% valid 201/201  position: MAE 0.179 ρ +0.87 R² +0.32 tick 34% valid 201/201
+  7        value: MAE 0.241 ρ +0.00 R² +0.03 tick 100% valid 201/201  value_exact: MAE 0.234 ρ +0.00 R² +0.07 tick 92% valid 201/201  position: MAE 0.183 ρ +0.71 R² +0.26 tick 34% valid 201/201
+  8        value: MAE 0.237 ρ +0.00 R² +0.05 tick 100% valid 201/201  value_exact: MAE 0.233 ρ +0.00 R² +0.07 tick 94% valid 201/201  position: MAE 0.188 ρ +0.74 R² +0.27 tick 34% valid 201/201
+== context
+  33       value: MAE 0.271 ρ +0.00 R² -0.36 tick 95% valid 201/201  value_exact: MAE 0.263 ρ +0.00 R² -0.30 tick 73% valid 201/201  position: MAE 0.369 ρ -0.10 R² -1.48 tick 32% valid 201/201
+  65       value: MAE 0.279 ρ +0.00 R² -0.45 tick 93% valid 201/201  value_exact: MAE 0.280 ρ +0.00 R² -0.47 tick 81% valid 201/201  position: MAE 0.327 ρ +0.16 R² -1.09 tick 39% valid 201/201
+  97       value: MAE 0.274 ρ +0.00 R² -0.44 tick 94% valid 201/201  value_exact: MAE 0.276 ρ +0.00 R² -0.48 tick 77% valid 201/201  position: MAE 0.302 ρ +0.00 R² -0.81 tick 46% valid 201/201
+  129      value: MAE 0.274 ρ +0.00 R² -0.43 tick 89% valid 201/201  value_exact: MAE 0.278 ρ +0.00 R² -0.49 tick 74% valid 201/201  position: MAE 0.291 ρ +0.00 R² -0.72 tick 51% valid 201/201
+  193      value: MAE 0.267 ρ +0.00 R² -0.41 tick 88% valid 201/201  value_exact: MAE 0.280 ρ +0.00 R² -0.52 tick 71% valid 201/201  position: MAE 0.284 ρ +0.00 R² -0.58 tick 50% valid 201/201
+  257      value: MAE 0.271 ρ +0.00 R² -0.46 tick 87% valid 201/201  value_exact: MAE 0.277 ρ +0.00 R² -0.51 tick 69% valid 201/201  position: MAE 0.284 ρ +0.00 R² -0.57 tick 46% valid 201/201
+  385      value: MAE 0.276 ρ +0.00 R² -0.48 tick 88% valid 201/201  value_exact: MAE 0.280 ρ +0.00 R² -0.54 tick 71% valid 201/201  position: MAE 0.288 ρ +0.16 R² -0.60 tick 41% valid 201/201
+  full     value: MAE 0.272 ρ +0.00 R² -0.46 tick 90% valid 201/201  value_exact: MAE 0.279 ρ +0.00 R² -0.54 tick 71% valid 201/201  position: MAE 0.308 ρ +0.00 R² -0.78 tick 47% valid 201/201
+== resolution
+  tok80    value: MAE 0.293 ρ +0.00 R² -0.62 tick 95% valid 201/201  value_exact: MAE 0.305 ρ +0.00 R² -0.73 tick 79% valid 201/201  position: MAE 0.341 ρ +0.00 R² -1.14 tick 71% valid 201/201
+  tok160   value: MAE 0.299 ρ -0.22 R² -0.70 tick 90% valid 201/201  value_exact: MAE 0.297 ρ -0.11 R² -0.69 tick 81% valid 201/201  position: MAE 0.314 ρ -0.11 R² -0.80 tick 63% valid 201/201
+  tok320   value: MAE 0.299 ρ -0.22 R² -0.66 tick 85% valid 199/201  value_exact: MAE 0.300 ρ -0.29 R² -0.72 tick 72% valid 201/201  position: MAE 0.308 ρ -0.21 R² -0.73 tick 51% valid 201/201
+  native   value: MAE 0.272 ρ +0.00 R² -0.46 tick 90% valid 201/201  value_exact: MAE 0.279 ρ +0.00 R² -0.54 tick 71% valid 201/201  position: MAE 0.308 ρ +0.00 R² -0.78 tick 47% valid 201/201
+  tok1280  value: MAE 0.270 ρ +0.00 R² -0.45 tick 89% valid 201/201  value_exact: MAE 0.277 ρ +0.00 R² -0.50 tick 75% valid 201/201  position: MAE 0.299 ρ +0.00 R² -0.72 tick 49% valid 201/201
+  tok2560  value: MAE 0.268 ρ +0.00 R² -0.38 tick 88% valid 201/201  value_exact: MAE 0.271 ρ +0.00 R² -0.43 tick 72% valid 201/201  position: MAE 0.288 ρ +0.00 R² -0.63 tick 48% valid 201/201
+== ticks_full
+  2        value: MAE 0.306 ρ +0.00 R² -0.83 tick 3% valid 201/201  value_exact: MAE 0.291 ρ +0.00 R² -0.71 tick 2% valid 201/201  position: MAE 0.305 ρ +0.00 R² -0.76 tick 0% valid 201/201
+  3        value: MAE 0.242 ρ +0.00 R² -0.01 tick 65% valid 201/201  value_exact: MAE 0.258 ρ +0.00 R² -0.20 tick 38% valid 201/201  position: MAE 0.303 ρ +0.00 R² -0.72 tick 20% valid 201/201
+  5        value: MAE 0.273 ρ +0.00 R² -0.48 tick 90% valid 201/201  value_exact: MAE 0.281 ρ +0.00 R² -0.54 tick 73% valid 201/201  position: MAE 0.308 ρ -0.29 R² -0.78 tick 47% valid 201/201
+  7        value: MAE 0.292 ρ -0.15 R² -0.60 tick 94% valid 199/201  value_exact: MAE 0.281 ρ -0.15 R² -0.58 tick 90% valid 201/201  position: MAE 0.314 ρ -0.29 R² -0.84 tick 16% valid 201/201
+  9        value: MAE 0.297 ρ -0.22 R² -0.70 tick 96% valid 200/201  value_exact: MAE 0.289 ρ -0.20 R² -0.63 tick 91% valid 201/201  position: MAE 0.318 ρ -0.32 R² -0.92 tick 56% valid 201/201
+  11       value: MAE 0.304 ρ -0.29 R² -0.79 tick 96% valid 201/201  value_exact: MAE 0.302 ρ -0.20 R² -0.75 tick 92% valid 201/201  position: MAE 0.329 ρ -0.21 R² -1.08 tick 20% valid 201/201
+== ticks_zoom5
+  2        value: MAE 0.258 ρ +0.45 R² -0.30 tick 0% valid 201/201  value_exact: MAE 0.264 ρ +0.35 R² -0.37 tick 0% valid 201/201  position: MAE 0.193 ρ +0.77 R² +0.24 tick 1% valid 201/201
+  3        value: MAE 0.241 ρ +0.00 R² +0.03 tick 88% valid 201/201  value_exact: MAE 0.236 ρ +0.67 R² +0.07 tick 65% valid 201/201  position: MAE 0.190 ρ +0.79 R² +0.26 tick 23% valid 201/201
+  5        value: MAE 0.242 ρ +0.00 R² +0.02 tick 99% valid 201/201  value_exact: MAE 0.233 ρ +0.00 R² +0.09 tick 89% valid 201/201  position: MAE 0.187 ρ +0.74 R² +0.28 tick 32% valid 201/201
+  7        value: MAE 0.245 ρ +0.00 R² +0.00 tick 100% valid 201/201  value_exact: MAE 0.244 ρ +0.00 R² +0.02 tick 99% valid 201/201  position: MAE 0.192 ρ +0.74 R² +0.26 tick 26% valid 201/201
+  9        value: MAE 0.245 ρ +0.00 R² +0.01 tick 100% valid 201/201  value_exact: MAE 0.242 ρ +0.00 R² +0.03 tick 98% valid 201/201  position: MAE 0.189 ρ +0.71 R² +0.29 tick 50% valid 201/201
+  11       value: MAE 0.248 ρ +0.00 R² +0.01 tick 100% valid 200/201  value_exact: MAE 0.244 ρ +0.00 R² +0.01 tick 100% valid 201/201  position: MAE 0.205 ρ +0.71 R² +0.17 tick 27% valid 201/201

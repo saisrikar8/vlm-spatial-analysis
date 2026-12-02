@@ -1169,3 +1169,44 @@ Median answer by true colorbar fifth (n = 112 / 81 / 79 / 80 / 28):
 
 [Protocol](docs/continuous-value-heldout-protocol.md) · [Script](scripts/continuous_value_heldout.py) · [Launcher](slurm/run_continuous_value_heldout.sbatch) · [Submission record](analysis/hpc-continuous-value-heldout-v1/submission.json) · [Run outputs](analysis/hpc-continuous-value-heldout-v1/continuous-value-heldout-41685671) · [Plot script](scripts/plot_continuous_value_heldout.py)
 
+## Continuous-value sweep — job 42300484 (completed)
+
+**November 29–30, 2026. Exploratory, development maps only.** Follows the meeting notes: more levels for zoom, context and resolution; a value prompt that tells the model not to answer with tick labels; R²; and a colorbar tick-count test. The [protocol](docs/continuous-value-sweep-protocol.md) was written before any input was rendered. 201 points (41 dev2 maps, about one point per colorbar fifth), each image asked with three prompts: **value** (v1 prompt), **value_exact** (v1 plus "The printed tick labels are only reference marks. Do not answer with a tick label unless the target color is exactly at that tick. Interpolate between the neighboring ticks and give your most exact estimate."), and **position** (dev2 colorbar-position prompt). 19,899 calls.
+
+Validation: all 13 snapshot hashes and 5,628 image hashes checked on HPC before submission; the job finished in 2h50m with 19,899/19,899 responses; the 5 downloaded files match the HPC sha256; the local rescore gives an identical answers.csv, and summary.json differs only in `r2_pearson` by at most 1e-15 (numpy rounding).
+
+**Results** (MAE in colorbar position, maps weighted equally; best constant answer 0.235, midpoint 0.247; R² is against the identity line, so 0 equals always answering the mean):
+
+| Factor | value | value_exact | position |
+|---|---|---|---|
+| Zoom 1× → 8× | MAE 0.247 → 0.237, R² ≈ 0, 97–100% ticks | MAE 0.247 → 0.233, R² ≤ 0.09, 88–99% ticks | MAE 0.232 → 0.179–0.188 (flat from 4×), R² −0.07 → 0.27–0.32 |
+| Context 33 px → full map | MAE 0.27–0.28, R² ≈ −0.4 | MAE 0.26–0.28, R² ≈ −0.5 | MAE 0.37 → 0.28–0.31, R² −1.5 → −0.6 |
+| Resolution 80 → 2,560 tokens (full map) | MAE 0.29–0.30 → 0.27 | MAE 0.30 → 0.27 | MAE 0.34 → 0.29 |
+| Ticks 2 → 11, full map | MAE 0.24–0.31; tick answers 3% → 96% | MAE 0.26–0.30; 2% → 92% | MAE 0.30–0.33 |
+| Ticks 2 → 11, 5× crop | MAE 0.24–0.26; 0% → 100% | MAE 0.23–0.26; 0% → 100% | MAE 0.186–0.205 at every count |
+
+Only the position prompt on a crop (zoom 2–8×, and the 5× crop at every tick count) "tracks" (median map ρ ≥ 0.5 and MAE below the best constant).
+
+![Zoom MAE](analysis/hpc-continuous-value-sweep-v1/figures/sweep_zoom_mae.png)
+
+![Context MAE](analysis/hpc-continuous-value-sweep-v1/figures/sweep_context_mae.png)
+
+![Resolution MAE](analysis/hpc-continuous-value-sweep-v1/figures/sweep_resolution_mae.png)
+
+![Tick count, full map: share of tick answers](analysis/hpc-continuous-value-sweep-v1/figures/sweep_ticks_full_tick.png)
+
+![Tick count, 5× crop MAE](analysis/hpc-continuous-value-sweep-v1/figures/sweep_ticks_zoom5_mae.png)
+
+R² and tick-share versions of every graph are in [figures/](analysis/hpc-continuous-value-sweep-v1/figures).
+
+**What the numbers show.**
+- **The no-tick prompt barely changes anything.** value_exact lowers tick answers somewhat (for example 90% → 71% on the full map) but changes MAE by at most 0.015, in either direction. Its non-tick answers are still one number per map: on the 5× crop the median map gives 1 distinct answer across its ~5 points (e.g. true 17.6 and 36.8 both answered near 23).
+- **More zoom levels confirm the earlier pattern.** For the position prompt, error falls from 1× to about 4× and then stays flat; the value prompts stay at the best-constant level at every zoom.
+- **More context and more resolution do not help on the full map.** Every full-map and context condition is worse than the best constant, for all prompts. Higher resolution lowers MAE a little (about 0.03–0.05 from 80 to 2,560 tokens) but R² stays negative.
+- **Tick count changes how often answers are tick labels, not whether they follow the target.** With 2 ticks (endpoints only) almost no answer is a tick label, but MAE is no better; with more ticks the value prompts answer tick labels almost always. On the 5× crop with 2 ticks the value prompt reaches median map ρ 0.45, but its MAE (0.258) is worse than the best constant. The position prompt is unaffected by tick count. (Its tick share zig-zags because its answers are mostly round numbers such as 0.25 / 0.45 / 0.5 / 0.75, which happen to be ticks at 5 and 9 ticks.)
+- **Colorbar text check.** Redrawing the colorbar text (`full` vs `full-t5`, `zoom5` vs `zoom5-t5`) leaves every MAE within 0.004, but changes up to 18% of individual answers (0.5–13% for the value prompts), so single answers are sensitive to small rendering differences even when averages are not.
+
+**Reading.** On development maps, no prompt wording, zoom, context, resolution or tick count tested here makes the value answers follow the target. The colorbar-position prompt on a crop remains the only setting that tracks, as in dev2 and the held-out run. Any candidate here would need a new protocol and fresh held-out maps.
+
+[Protocol](docs/continuous-value-sweep-protocol.md) · [Script](scripts/continuous_value_sweep.py) · [Launcher](slurm/run_continuous_value_sweep.sbatch) · [Submission record](analysis/hpc-continuous-value-sweep-v1/submission.json) · [Run outputs](analysis/hpc-continuous-value-sweep-v1/hpc-original/continuous-value-sweep-42300484) · [Plot script](scripts/plot_continuous_value_sweep.py)
+
