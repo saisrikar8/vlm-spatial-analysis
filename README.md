@@ -1210,3 +1210,37 @@ R² and tick-share versions of every graph are in [figures/](analysis/hpc-contin
 
 [Protocol](docs/continuous-value-sweep-protocol.md) · [Script](scripts/continuous_value_sweep.py) · [Launcher](slurm/run_continuous_value_sweep.sbatch) · [Submission record](analysis/hpc-continuous-value-sweep-v1/submission.json) · [Run outputs](analysis/hpc-continuous-value-sweep-v1/hpc-original/continuous-value-sweep-42300484) · [Plot script](scripts/plot_continuous_value_sweep.py)
 
+## Continuous-value isolation test — job 42412722 (completed)
+
+**November 30, 2026. Exploratory, development points only.** The context run (job 41666919) left three possible reasons why a plain square in the target color is placed on the colorbar well while the 5× crop with the marker is not: the marker rings, the small size of the colored area, or the prompt wording (each image type had always been asked with its own prompt). This run crosses them on the same 1,479 dev2 points: six images (plain square, square + rings, small disk, disk + rings, real 5× crop + rings, real 5× crop without rings, all with the target at the middle) and three prompts (a new neutral "the color at the exact middle of the area above the colorbar"; the dev2 "large plain square" prompt; the dev2 "center of the red circular marker" prompt). 11 conditions, 16,269 calls. [Protocol](docs/continuous-value-isolation-protocol.md), written before rendering.
+
+Validation: every reused image regenerated pixel-identical to the earlier runs' files; 14 snapshot hashes and 8,874 image hashes checked on HPC before submission; the job finished in 4h00m with 16,269/16,269 responses, all valid; the 5 downloaded files match the HPC sha256; the local rescore gives an identical answers.csv, and summary.json differs only in `r2_pearson` by at most 1e-15. **The four repeated conditions gave the same answer as the earlier runs on 1,479/1,479 points each.**
+
+**The neutral prompt did not work.** For every image it answered 0.5 on 97–99% of points (e.g. 1,472/1,479 on the crop without rings), apparently reading "the exact middle" as the middle of the colorbar. So the six neutral-prompt conditions, and the comparisons for rings, size and map that rely on them, say nothing. That was a flaw in the wording, not a finding about the images.
+
+**Results** (MAE in colorbar position, 41 source groups weighted equally, brackets are group bootstrap 95% intervals; best constant 0.232):
+
+| Image | "large plain square" prompt | "center of the red marker" prompt | neutral prompt |
+|---|---|---|---|
+| plain square | **0.099** [0.092, 0.107], ρ 0.95 | — | 0.242 (answers 0.5) |
+| square + rings | **0.112** [0.104, 0.121], ρ 0.91 | **0.284** [0.252, 0.315], ρ 0.35 | 0.243 (answers 0.5) |
+| disk + rings | — | 0.234 [0.211, 0.258], ρ 0.52 | 0.242 (answers 0.5) |
+| real crop + rings | — | 0.181 [0.168, 0.193], ρ 0.64 | 0.242 (answers 0.5) |
+| small disk / real crop without rings | — | — | 0.240 / 0.243 (answers 0.5) |
+
+Paired changes on the same points (positive = worse after the change):
+- **Same image (square + rings), "plain square" prompt → "red marker" prompt: +0.171 [+0.142, +0.202].**
+- Same prompt ("plain square"), adding the rings to the square: +0.013 [+0.006, +0.021].
+
+![Isolation test MAE](analysis/hpc-continuous-value-isolation-v1/figures/isolation_mae.png)
+
+![Paired changes](analysis/hpc-continuous-value-isolation-v1/figures/isolation_pairs.png)
+
+**What the numbers show.**
+- **The prompt wording, not the rings, accounts for most of the gap.** On the identical image (a large square of the target color with the marker on it), asking for "the large plain square" gives MAE 0.112 and median answers 0.05 / 0.35 / 0.45 / 0.50 / 0.80 by colorbar fifth; asking for "the single map pixel at the exact center of the red circular marker" gives 0.284, with 488 answers of 0.0. Adding the rings under the working prompt costs only 0.013.
+- The model's answers are strongly shaped by wording: "the exact middle" produced 0.5 almost every time, and the marker wording produced many 0.0 answers on a uniform square.
+- The runs are reproducible: identical images and prompts gave identical answers to the Nov 20–21 runs.
+
+**Not answered by this run.** Whether the rings, the small target or the surrounding map matter once the wording is fixed; whether the real crop can be read with a prompt like the plain-square one. A follow-up would need a neutral prompt that does not contain a word like "middle" or "center" that the model can copy as a position, chosen on development data.
+
+[Protocol](docs/continuous-value-isolation-protocol.md) · [Script](scripts/continuous_value_isolation.py) · [Launcher](slurm/run_continuous_value_isolation.sbatch) · [Submission record](analysis/hpc-continuous-value-isolation-v1/submission.json) · [Run outputs](analysis/hpc-continuous-value-isolation-v1/hpc-original/continuous-value-isolation-42412722) · [Plot script](scripts/plot_continuous_value_isolation.py)

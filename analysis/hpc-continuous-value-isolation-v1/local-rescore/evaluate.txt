@@ -1,0 +1,21 @@
+square@middle          MAE 0.242 [0.237, 0.247]  rho +0.00  R² -0.02  by fifth [0.5, 0.5, 0.5, 0.5, 0.5]  valid 1479/1479
+square-rings@middle    MAE 0.243 [0.237, 0.248]  rho +0.00  R² -0.03  by fifth [0.5, 0.5, 0.5, 0.5, 0.5]  valid 1479/1479
+disk@middle            MAE 0.240 [0.235, 0.245]  rho +0.00  R² -0.01  by fifth [0.5, 0.5, 0.5, 0.5, 0.5]  valid 1479/1479
+disk-rings@middle      MAE 0.242 [0.237, 0.247]  rho +0.00  R² -0.02  by fifth [0.5, 0.5, 0.5, 0.5, 0.5]  valid 1479/1479
+crop-rings@middle      MAE 0.242 [0.237, 0.247]  rho +0.00  R² -0.02  by fifth [0.5, 0.5, 0.5, 0.5, 0.5]  valid 1479/1479
+crop@middle            MAE 0.243 [0.237, 0.248]  rho +0.00  R² -0.02  by fifth [0.5, 0.5, 0.5, 0.5, 0.5]  valid 1479/1479
+square@patch           MAE 0.099 [0.092, 0.107]  rho +0.95  R² +0.79  by fifth [0.05, 0.45, 0.5, 0.65, 0.85]  valid 1479/1479
+square-rings@patch     MAE 0.112 [0.104, 0.121]  rho +0.91  R² +0.71  by fifth [0.05, 0.35, 0.45, 0.5, 0.8]  valid 1479/1479
+square-rings@center    MAE 0.284 [0.252, 0.315]  rho +0.35  R² -0.91  by fifth [0.0, 0.05, 0.25, 0.38, 0.05]  valid 1479/1479
+disk-rings@center      MAE 0.234 [0.211, 0.258]  rho +0.52  R² -0.30  by fifth [0.05, 0.25, 0.45, 0.45, 0.49]  valid 1479/1479
+crop-rings@center      MAE 0.181 [0.168, 0.193]  rho +0.64  R² +0.27  by fifth [0.25, 0.35, 0.45, 0.45, 0.5]  valid 1479/1479
+rings on a large square                       dMAE +0.001 [+0.000, +0.002]
+rings on a large square (patch prompt)        dMAE +0.013 [+0.006, +0.021]
+size of the colored area                      dMAE -0.001 [-0.003, +0.000]
+rings on a small disk                         dMAE +0.002 [+0.000, +0.004]
+real map around the marker                    dMAE +0.000 [-0.000, +0.001]
+rings on the real crop                        dMAE -0.000 [-0.001, -0.000]
+prompt: patch -> center (square with rings)   dMAE +0.171 [+0.142, +0.202]
+prompt: middle -> center (square with rings)  dMAE +0.041 [+0.012, +0.073]
+prompt: patch -> middle (plain square)        dMAE +0.143 [+0.135, +0.151]
+prompt: center -> middle (real crop)          dMAE +0.061 [+0.049, +0.074]

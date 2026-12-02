@@ -1,0 +1,15 @@
+{
+  "status": "finished",
+  "expected_calls": 16269,
+  "manifest_sha256": "82a524aab11a432d1b6d230a9e4c6e73463a9d97716106db8a43c075a7e65bd8",
+  "script_sha256": "01debb4b6c1566a2e1cc704c724586b76a5af27444709a942d92a27d14ef38e3",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "job_id": "42412722",
+  "packages": {
+    "torch": "2.14.1",
+    "transformers": "4.57.1",
+    "pillow": "12.3.0",
+    "accelerate": "1.15.0"
+  }
+}
