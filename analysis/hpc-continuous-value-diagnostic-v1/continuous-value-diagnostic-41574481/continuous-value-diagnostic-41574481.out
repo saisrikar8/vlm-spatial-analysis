@@ -1,0 +1,393 @@
+Thu Nov 19 11:47:48 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A40                     Off |   00000000:C1:00.0 Off |                    0 |
+|  0%   48C    P0             72W /  300W |       0MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:03<00:13,  3.28s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:05<00:08,  2.90s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:08<00:05,  2.88s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:11<00:02,  2.77s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:12<00:00,  2.06s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:12<00:00,  2.43s/it]
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+source00-point00-full-value ok
+source00-point00-full-position ok
+source00-point00-full-steps ok
+source00-point00-scale5-value ok
+source00-point00-scale5-position ok
+source00-point00-scale5-steps ok
+source00-point01-full-value ok
+source00-point01-full-position ok
+source00-point01-full-steps ok
+source00-point01-scale5-value ok
+source00-point01-scale5-position ok
+source00-point01-scale5-steps ok
+source00-point02-full-value ok
+source00-point02-full-position ok
+source00-point02-full-steps ok
+source00-point02-scale5-value ok
+source00-point02-scale5-position ok
+source00-point02-scale5-steps ok
+source00-point03-full-value ok
+source00-point03-full-position ok
+source00-point03-full-steps ok
+source00-point03-scale5-value ok
+source00-point03-scale5-position ok
+source00-point03-scale5-steps ok
+source00-point04-full-value ok
+source00-point04-full-position ok
+source00-point04-full-steps ok
+source00-point04-scale5-value ok
+source00-point04-scale5-position ok
+source00-point04-scale5-steps ok
+source00-point05-full-value ok
+source00-point05-full-position ok
+source00-point05-full-steps ok
+source00-point05-scale5-value ok
+source00-point05-scale5-position ok
+source00-point05-scale5-steps ok
+source00-point06-full-value ok
+source00-point06-full-position ok
+source00-point06-full-steps ok
+source00-point06-scale5-value ok
+source00-point06-scale5-position ok
+source00-point06-scale5-steps ok
+source00-point07-full-value ok
+source00-point07-full-position ok
+source00-point07-full-steps ok
+source00-point07-scale5-value ok
+source00-point07-scale5-position ok
+source00-point07-scale5-steps ok
+source00-point08-full-value ok
+source00-point08-full-position ok
+source00-point08-full-steps ok
+source00-point08-scale5-value ok
+source00-point08-scale5-position ok
+source00-point08-scale5-steps ok
+source00-point09-full-value ok
+source00-point09-full-position ok
+source00-point09-full-steps ok
+source00-point09-scale5-value ok
+source00-point09-scale5-position ok
+source00-point09-scale5-steps ok
+source00-point10-full-value ok
+source00-point10-full-position ok
+source00-point10-full-steps ok
+source00-point10-scale5-value ok
+source00-point10-scale5-position ok
+source00-point10-scale5-steps ok
+source00-point11-full-value ok
+source00-point11-full-position ok
+source00-point11-full-steps ok
+source00-point11-scale5-value ok
+source00-point11-scale5-position ok
+source00-point11-scale5-steps ok
+source00-point12-full-value ok
+source00-point12-full-position ok
+source00-point12-full-steps ok
+source00-point12-scale5-value ok
+source00-point12-scale5-position ok
+source00-point12-scale5-steps ok
+source00-point13-full-value ok
+source00-point13-full-position ok
+source00-point13-full-steps ok
+source00-point13-scale5-value ok
+source00-point13-scale5-position ok
+source00-point13-scale5-steps ok
+source00-point14-full-value ok
+source00-point14-full-position ok
+source00-point14-full-steps ok
+source00-point14-scale5-value ok
+source00-point14-scale5-position ok
+source00-point14-scale5-steps ok
+source00-point15-full-value ok
+source00-point15-full-position ok
+source00-point15-full-steps ok
+source00-point15-scale5-value ok
+source00-point15-scale5-position ok
+source00-point15-scale5-steps ok
+source00-point16-full-value ok
+source00-point16-full-position ok
+source00-point16-full-steps ok
+source00-point16-scale5-value ok
+source00-point16-scale5-position ok
+source00-point16-scale5-steps ok
+source00-point17-full-value ok
+source00-point17-full-position ok
+source00-point17-full-steps ok
+source00-point17-scale5-value ok
+source00-point17-scale5-position ok
+source00-point17-scale5-steps ok
+source00-point18-full-value ok
+source00-point18-full-position ok
+source00-point18-full-steps ok
+source00-point18-scale5-value ok
+source00-point18-scale5-position ok
+source00-point18-scale5-steps ok
+source00-point19-full-value ok
+source00-point19-full-position ok
+source00-point19-full-steps ok
+source00-point19-scale5-value ok
+source00-point19-scale5-position ok
+source00-point19-scale5-steps ok
+source01-point00-full-value ok
+source01-point00-full-position ok
+source01-point00-full-steps ok
+source01-point00-scale5-value ok
+source01-point00-scale5-position ok
+source01-point00-scale5-steps ok
+source01-point01-full-value ok
+source01-point01-full-position ok
+source01-point01-full-steps ok
+source01-point01-scale5-value ok
+source01-point01-scale5-position ok
+source01-point01-scale5-steps ok
+source01-point02-full-value ok
+source01-point02-full-position ok
+source01-point02-full-steps ok
+source01-point02-scale5-value ok
+source01-point02-scale5-position ok
+source01-point02-scale5-steps ok
+source01-point03-full-value ok
+source01-point03-full-position ok
+source01-point03-full-steps ok
+source01-point03-scale5-value ok
+source01-point03-scale5-position ok
+source01-point03-scale5-steps ok
+source01-point04-full-value ok
+source01-point04-full-position ok
+source01-point04-full-steps ok
+source01-point04-scale5-value ok
+source01-point04-scale5-position ok
+source01-point04-scale5-steps ok
+source01-point05-full-value ok
+source01-point05-full-position ok
+source01-point05-full-steps ok
+source01-point05-scale5-value ok
+source01-point05-scale5-position ok
+source01-point05-scale5-steps ok
+source01-point06-full-value ok
+source01-point06-full-position ok
+source01-point06-full-steps ok
+source01-point06-scale5-value ok
+source01-point06-scale5-position ok
+source01-point06-scale5-steps ok
+source01-point07-full-value ok
+source01-point07-full-position ok
+source01-point07-full-steps ok
+source01-point07-scale5-value ok
+source01-point07-scale5-position ok
+source01-point07-scale5-steps ok
+source01-point08-full-value ok
+source01-point08-full-position ok
+source01-point08-full-steps ok
+source01-point08-scale5-value ok
+source01-point08-scale5-position ok
+source01-point08-scale5-steps ok
+source01-point09-full-value ok
+source01-point09-full-position ok
+source01-point09-full-steps ok
+source01-point09-scale5-value ok
+source01-point09-scale5-position ok
+source01-point09-scale5-steps ok
+source01-point10-full-value ok
+source01-point10-full-position ok
+source01-point10-full-steps ok
+source01-point10-scale5-value ok
+source01-point10-scale5-position ok
+source01-point10-scale5-steps ok
+source01-point11-full-value ok
+source01-point11-full-position ok
+source01-point11-full-steps ok
+source01-point11-scale5-value ok
+source01-point11-scale5-position ok
+source01-point11-scale5-steps ok
+source01-point12-full-value ok
+source01-point12-full-position ok
+source01-point12-full-steps ok
+source01-point12-scale5-value ok
+source01-point12-scale5-position ok
+source01-point12-scale5-steps ok
+source01-point13-full-value ok
+source01-point13-full-position ok
+source01-point13-full-steps ok
+source01-point13-scale5-value ok
+source01-point13-scale5-position ok
+source01-point13-scale5-steps ok
+source01-point14-full-value ok
+source01-point14-full-position ok
+source01-point14-full-steps ok
+source01-point14-scale5-value ok
+source01-point14-scale5-position ok
+source01-point14-scale5-steps ok
+source01-point15-full-value ok
+source01-point15-full-position ok
+source01-point15-full-steps ok
+source01-point15-scale5-value ok
+source01-point15-scale5-position ok
+source01-point15-scale5-steps ok
+source01-point16-full-value ok
+source01-point16-full-position ok
+source01-point16-full-steps ok
+source01-point16-scale5-value ok
+source01-point16-scale5-position ok
+source01-point16-scale5-steps ok
+source01-point17-full-value ok
+source01-point17-full-position ok
+source01-point17-full-steps ok
+source01-point17-scale5-value ok
+source01-point17-scale5-position ok
+source01-point17-scale5-steps ok
+source01-point18-full-value ok
+source01-point18-full-position ok
+source01-point18-full-steps ok
+source01-point18-scale5-value ok
+source01-point18-scale5-position ok
+source01-point18-scale5-steps ok
+source01-point19-full-value ok
+source01-point19-full-position ok
+source01-point19-full-steps ok
+source01-point19-scale5-value ok
+source01-point19-scale5-position ok
+source01-point19-scale5-steps ok
+source00-patch00-patch-value ok
+source00-patch00-patch-position ok
+source00-patch00-patch-steps ok
+source00-patch01-patch-value ok
+source00-patch01-patch-position ok
+source00-patch01-patch-steps ok
+source00-patch02-patch-value ok
+source00-patch02-patch-position ok
+source00-patch02-patch-steps ok
+source00-patch03-patch-value ok
+source00-patch03-patch-position ok
+source00-patch03-patch-steps ok
+source00-patch04-patch-value ok
+source00-patch04-patch-position ok
+source00-patch04-patch-steps ok
+source00-patch05-patch-value ok
+source00-patch05-patch-position ok
+source00-patch05-patch-steps ok
+source00-patch06-patch-value ok
+source00-patch06-patch-position ok
+source00-patch06-patch-steps ok
+source00-patch07-patch-value ok
+source00-patch07-patch-position ok
+source00-patch07-patch-steps ok
+source00-patch08-patch-value ok
+source00-patch08-patch-position ok
+source00-patch08-patch-steps ok
+source00-patch09-patch-value ok
+source00-patch09-patch-position ok
+source00-patch09-patch-steps ok
+source00-patch10-patch-value ok
+source00-patch10-patch-position ok
+source00-patch10-patch-steps ok
+source00-patch11-patch-value ok
+source00-patch11-patch-position ok
+source00-patch11-patch-steps ok
+source00-patch12-patch-value ok
+source00-patch12-patch-position ok
+source00-patch12-patch-steps ok
+source00-patch13-patch-value ok
+source00-patch13-patch-position ok
+source00-patch13-patch-steps ok
+source00-patch14-patch-value ok
+source00-patch14-patch-position ok
+source00-patch14-patch-steps ok
+source00-patch15-patch-value ok
+source00-patch15-patch-position ok
+source00-patch15-patch-steps ok
+source00-patch16-patch-value ok
+source00-patch16-patch-position ok
+source00-patch16-patch-steps ok
+source00-patch17-patch-value ok
+source00-patch17-patch-position ok
+source00-patch17-patch-steps ok
+source00-patch18-patch-value ok
+source00-patch18-patch-position ok
+source00-patch18-patch-steps ok
+source00-patch19-patch-value ok
+source00-patch19-patch-position ok
+source00-patch19-patch-steps ok
+source01-patch00-patch-value ok
+source01-patch00-patch-position ok
+source01-patch00-patch-steps ok
+source01-patch01-patch-value ok
+source01-patch01-patch-position ok
+source01-patch01-patch-steps ok
+source01-patch02-patch-value ok
+source01-patch02-patch-position ok
+source01-patch02-patch-steps ok
+source01-patch03-patch-value ok
+source01-patch03-patch-position ok
+source01-patch03-patch-steps ok
+source01-patch04-patch-value ok
+source01-patch04-patch-position ok
+source01-patch04-patch-steps ok
+source01-patch05-patch-value ok
+source01-patch05-patch-position ok
+source01-patch05-patch-steps ok
+source01-patch06-patch-value ok
+source01-patch06-patch-position ok
+source01-patch06-patch-steps ok
+source01-patch07-patch-value ok
+source01-patch07-patch-position ok
+source01-patch07-patch-steps ok
+source01-patch08-patch-value ok
+source01-patch08-patch-position ok
+source01-patch08-patch-steps ok
+source01-patch09-patch-value ok
+source01-patch09-patch-position ok
+source01-patch09-patch-steps ok
+source01-patch10-patch-value ok
+source01-patch10-patch-position ok
+source01-patch10-patch-steps ok
+source01-patch11-patch-value ok
+source01-patch11-patch-position ok
+source01-patch11-patch-steps ok
+source01-patch12-patch-value ok
+source01-patch12-patch-position ok
+source01-patch12-patch-steps ok
+source01-patch13-patch-value ok
+source01-patch13-patch-position ok
+source01-patch13-patch-steps ok
+source01-patch14-patch-value ok
+source01-patch14-patch-position ok
+source01-patch14-patch-steps ok
+source01-patch15-patch-value ok
+source01-patch15-patch-position ok
+source01-patch15-patch-steps ok
+source01-patch16-patch-value ok
+source01-patch16-patch-position ok
+source01-patch16-patch-steps ok
+source01-patch17-patch-value ok
+source01-patch17-patch-position ok
+source01-patch17-patch-steps ok
+source01-patch18-patch-value ok
+source01-patch18-patch-position ok
+source01-patch18-patch-steps ok
+source01-patch19-patch-value ok
+source01-patch19-patch-position ok
+source01-patch19-patch-steps ok
+full-value       valid 40/40  spearman [-0.16, 0.12]  posMAE 0.486 vs 0.5-const 0.411  on-tick 40  tracks=False
+full-position    valid 40/40  spearman [-0.13, -0.07]  posMAE 0.391 vs 0.5-const 0.411  on-tick 23  tracks=False
+full-steps       valid 40/40  spearman [-0.0, -0.11]  posMAE 0.572 vs 0.5-const 0.411  on-tick 36  tracks=False
+scale5-value     valid 40/40  spearman [None, None]  posMAE 0.411 vs 0.5-const 0.411  on-tick 40  tracks=False
+scale5-position  valid 40/40  spearman [0.26, 0.74]  posMAE 0.076 vs 0.5-const 0.411  on-tick 6  tracks=False
+scale5-steps     valid 40/40  spearman [None, 0.58]  posMAE 0.187 vs 0.5-const 0.411  on-tick 40  tracks=False
+patch-value      valid 40/40  spearman [0.85, 0.69]  posMAE 0.169 vs 0.5-const 0.250  on-tick 39  tracks=True
+patch-position   valid 40/40  spearman [0.97, 0.97]  posMAE 0.11 vs 0.5-const 0.250  on-tick 14  tracks=True
+patch-steps      valid 40/40  spearman [0.92, 0.91]  posMAE 0.115 vs 0.5-const 0.250  on-tick 40  tracks=True

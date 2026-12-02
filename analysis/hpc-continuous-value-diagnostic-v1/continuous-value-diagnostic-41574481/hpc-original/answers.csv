@@ -1,0 +1,601 @@
+id,point_id,source_group,condition,reference,reference_position,predicted_value,predicted_position,stated_position,valid,tick,nearest_tick,raw_response,status
+source00-point00-full-value,source00-point00,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-value,0.5722381443846716,0.017143409388263704,25.0,0.7489630653116472,,True,3,0,25,ok
+source00-point00-full-position,source00-point00,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-position,0.5722381443846716,0.017143409388263704,,0.75,,True,3,0,0.75,ok
+source00-point00-full-steps,source00-point00,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-steps,0.5722381443846716,0.017143409388263704,25.0,0.7489630653116472,0.75,True,3,0,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 25.0",ok
+source00-point00-scale5-value,source00-point00,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-value,0.5722381443846716,0.017143409388263704,16.7,0.5003073276281803,,True,2,0,16.7,ok
+source00-point00-scale5-position,source00-point00,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-position,0.5722381443846716,0.017143409388263704,,0.05,,True,,0,0.05,ok
+source00-point00-scale5-steps,source00-point00,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-steps,0.5722381443846716,0.017143409388263704,8.34,0.24985407858796552,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 8.34",ok
+source00-point01-full-value,source00-point01,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-value,4.385336280587602,0.13137819612525073,25.0,0.7489630653116472,,True,3,1,25,ok
+source00-point01-full-position,source00-point01,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-position,4.385336280587602,0.13137819612525073,,0.25,,True,1,1,0.25,ok
+source00-point01-full-steps,source00-point01,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-steps,4.385336280587602,0.13137819612525073,25.0,0.7489630653116472,0.75,True,3,1,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 25.0",ok
+source00-point01-scale5-value,source00-point01,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-value,4.385336280587602,0.13137819612525073,16.7,0.5003073276281803,,True,2,1,16.7,ok
+source00-point01-scale5-position,source00-point01,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-position,4.385336280587602,0.13137819612525073,,0.15,,True,,1,0.15,ok
+source00-point01-scale5-steps,source00-point01,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-steps,4.385336280587602,0.13137819612525073,8.34,0.24985407858796552,0.2,True,1,1,"Color: Dark purple
+Position: 0.2
+Value: 8.34",ok
+source00-point02-full-value,source00-point02,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-value,3.924639275433266,0.11757639447883925,25.0,0.7489630653116472,,True,3,0,25,ok
+source00-point02-full-position,source00-point02,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-position,3.924639275433266,0.11757639447883925,,0.25,,True,1,0,0.25,ok
+source00-point02-full-steps,source00-point02,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-steps,3.924639275433266,0.11757639447883925,25.0,0.7489630653116472,0.75,True,3,0,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 25.0",ok
+source00-point02-scale5-value,source00-point02,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-value,3.924639275433266,0.11757639447883925,16.7,0.5003073276281803,,True,2,0,16.7,ok
+source00-point02-scale5-position,source00-point02,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-position,3.924639275433266,0.11757639447883925,,0.15,,True,,0,0.15,ok
+source00-point02-scale5-steps,source00-point02,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-steps,3.924639275433266,0.11757639447883925,8.34,0.24985407858796552,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 8.34",ok
+source00-point03-full-value,source00-point03,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-value,0.2566368444121047,0.007688460706511929,16.7,0.5003073276281803,,True,2,0,16.7,ok
+source00-point03-full-position,source00-point03,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-position,0.2566368444121047,0.007688460706511929,,0.25,,True,1,0,0.25,ok
+source00-point03-full-steps,source00-point03,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-steps,0.2566368444121047,0.007688460706511929,22.5,0.6740667587804825,0.75,True,,0,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 22.5",ok
+source00-point03-scale5-value,source00-point03,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-value,0.2566368444121047,0.007688460706511929,16.7,0.5003073276281803,,True,2,0,16.7,ok
+source00-point03-scale5-position,source00-point03,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-position,0.2566368444121047,0.007688460706511929,,0.05,,True,,0,0.05,ok
+source00-point03-scale5-steps,source00-point03,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-steps,0.2566368444121047,0.007688460706511929,8.34,0.24985407858796552,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 8.34",ok
+source00-point04-full-value,source00-point04,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-value,6.1434419318421245,0.1840484440334634,25.0,0.7489630653116472,,True,3,1,25,ok
+source00-point04-full-position,source00-point04,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-position,6.1434419318421245,0.1840484440334634,,0.75,,True,3,1,0.75,ok
+source00-point04-full-steps,source00-point04,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-steps,6.1434419318421245,0.1840484440334634,25.0,0.7489630653116472,0.75,True,3,1,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 25.0",ok
+source00-point04-scale5-value,source00-point04,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-value,6.1434419318421245,0.1840484440334634,16.7,0.5003073276281803,,True,2,1,16.7,ok
+source00-point04-scale5-position,source00-point04,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-position,6.1434419318421245,0.1840484440334634,,0.05,,True,,1,0.05,ok
+source00-point04-scale5-steps,source00-point04,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-steps,6.1434419318421245,0.1840484440334634,8.34,0.24985407858796552,0.2,True,1,1,"Color: Dark purple
+Position: 0.2
+Value: 8.34",ok
+source00-point05-full-value,source00-point05,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-value,3.1802194147240628,0.09527467524861387,25.0,0.7489630653116472,,True,3,0,25,ok
+source00-point05-full-position,source00-point05,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-position,3.1802194147240628,0.09527467524861387,,0.75,,True,3,0,0.75,ok
+source00-point05-full-steps,source00-point05,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-steps,3.1802194147240628,0.09527467524861387,25.0,0.7489630653116472,0.75,True,3,0,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 25.0",ok
+source00-point05-scale5-value,source00-point05,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-value,3.1802194147240628,0.09527467524861387,16.7,0.5003073276281803,,True,2,0,16.7,ok
+source00-point05-scale5-position,source00-point05,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-position,3.1802194147240628,0.09527467524861387,,0.15,,True,,0,0.15,ok
+source00-point05-scale5-steps,source00-point05,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-steps,3.1802194147240628,0.09527467524861387,8.34,0.24985407858796552,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 8.34",ok
+source00-point06-full-value,source00-point06,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-value,6.5125387662077605,0.1951060398919959,16.7,0.5003073276281803,,True,2,1,16.7,ok
+source00-point06-full-position,source00-point06,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-position,6.5125387662077605,0.1951060398919959,,0.75,,True,3,1,0.75,ok
+source00-point06-full-steps,source00-point06,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-steps,6.5125387662077605,0.1951060398919959,25.0,0.7489630653116472,0.75,True,3,1,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 25.0",ok
+source00-point06-scale5-value,source00-point06,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-value,6.5125387662077605,0.1951060398919959,16.7,0.5003073276281803,,True,2,1,16.7,ok
+source00-point06-scale5-position,source00-point06,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-position,6.5125387662077605,0.1951060398919959,,0.05,,True,,1,0.05,ok
+source00-point06-scale5-steps,source00-point06,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-steps,6.5125387662077605,0.1951060398919959,8.34,0.24985407858796552,0.2,True,1,1,"Color: Dark purple
+Position: 0.2
+Value: 8.34",ok
+source00-point07-full-value,source00-point07,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-value,5.382918601232032,0.1612642886360731,25.0,0.7489630653116472,,True,3,1,25,ok
+source00-point07-full-position,source00-point07,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-position,5.382918601232032,0.1612642886360731,,0.75,,True,3,1,0.75,ok
+source00-point07-full-steps,source00-point07,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-steps,5.382918601232032,0.1612642886360731,25.0,0.7489630653116472,0.75,True,3,1,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 25.0",ok
+source00-point07-scale5-value,source00-point07,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-value,5.382918601232032,0.1612642886360731,16.7,0.5003073276281803,,True,2,1,16.7,ok
+source00-point07-scale5-position,source00-point07,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-position,5.382918601232032,0.1612642886360731,,0.05,,True,,1,0.05,ok
+source00-point07-scale5-steps,source00-point07,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-steps,5.382918601232032,0.1612642886360731,8.34,0.24985407858796552,0.2,True,1,1,"Color: Dark purple
+Position: 0.2
+Value: 8.34",ok
+source00-point08-full-value,source00-point08,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-value,1.7691226464754914,0.053000300808661506,16.7,0.5003073276281803,,True,2,0,16.7,ok
+source00-point08-full-position,source00-point08,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-position,1.7691226464754914,0.053000300808661506,,0.25,,True,1,0,0.25,ok
+source00-point08-full-steps,source00-point08,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-steps,1.7691226464754914,0.053000300808661506,22.5,0.6740667587804825,0.75,True,,0,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 22.5",ok
+source00-point08-scale5-value,source00-point08,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-value,1.7691226464754914,0.053000300808661506,16.7,0.5003073276281803,,True,2,0,16.7,ok
+source00-point08-scale5-position,source00-point08,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-position,1.7691226464754914,0.053000300808661506,,0.05,,True,,0,0.05,ok
+source00-point08-scale5-steps,source00-point08,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-steps,1.7691226464754914,0.053000300808661506,8.34,0.24985407858796552,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 8.34",ok
+source00-point09-full-value,source00-point09,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-value,0.0,0.0,25.0,0.7489630653116472,,True,3,0,25,ok
+source00-point09-full-position,source00-point09,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-position,0.0,0.0,,0.75,,True,3,0,0.75,ok
+source00-point09-full-steps,source00-point09,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-steps,0.0,0.0,25.0,0.7489630653116472,0.75,True,3,0,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 25.0",ok
+source00-point09-scale5-value,source00-point09,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-value,0.0,0.0,16.7,0.5003073276281803,,True,2,0,16.7,ok
+source00-point09-scale5-position,source00-point09,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-position,0.0,0.0,,0.06,,True,,0,0.06,ok
+source00-point09-scale5-steps,source00-point09,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-steps,0.0,0.0,8.34,0.24985407858796552,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 8.34",ok
+source00-point10-full-value,source00-point10,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-value,6.124631591823003,0.1834849140366524,16.7,0.5003073276281803,,True,2,1,16.7,ok
+source00-point10-full-position,source00-point10,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-position,6.124631591823003,0.1834849140366524,,0.15,,True,,1,0.15,ok
+source00-point10-full-steps,source00-point10,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-steps,6.124631591823003,0.1834849140366524,22.5,0.6740667587804825,0.75,True,,1,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 22.5",ok
+source00-point10-scale5-value,source00-point10,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-value,6.124631591823003,0.1834849140366524,16.7,0.5003073276281803,,True,2,1,16.7,ok
+source00-point10-scale5-position,source00-point10,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-position,6.124631591823003,0.1834849140366524,,0.25,,True,1,1,0.25,ok
+source00-point10-scale5-steps,source00-point10,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-steps,6.124631591823003,0.1834849140366524,8.34,0.24985407858796552,0.15,True,1,1,"Color: A shade of dark purple
+Position: 0.15
+Value: 8.34",ok
+source00-point11-full-value,source00-point11,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-value,5.268270997347897,0.1578296158026452,25.0,0.7489630653116472,,True,3,1,25,ok
+source00-point11-full-position,source00-point11,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-position,5.268270997347897,0.1578296158026452,,0.25,,True,1,1,0.25,ok
+source00-point11-full-steps,source00-point11,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-steps,5.268270997347897,0.1578296158026452,25.0,0.7489630653116472,0.75,True,3,1,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 25.0",ok
+source00-point11-scale5-value,source00-point11,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-value,5.268270997347897,0.1578296158026452,16.7,0.5003073276281803,,True,2,1,16.7,ok
+source00-point11-scale5-position,source00-point11,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-position,5.268270997347897,0.1578296158026452,,0.05,,True,,1,0.05,ok
+source00-point11-scale5-steps,source00-point11,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-steps,5.268270997347897,0.1578296158026452,8.34,0.24985407858796552,0.2,True,1,1,"Color: Dark purple
+Position: 0.2
+Value: 8.34",ok
+source00-point12-full-value,source00-point12,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-value,3.5262158440237177,0.10564021709962004,8.34,0.24985407858796552,,True,1,0,8.34,ok
+source00-point12-full-position,source00-point12,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-position,3.5262158440237177,0.10564021709962004,,0.05,,True,,0,0.05,ok
+source00-point12-full-steps,source00-point12,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-steps,3.5262158440237177,0.10564021709962004,8.34,0.24985407858796552,0.25,True,1,0,"Color: A dark purple shade
+Position: 0.25
+Value: 8.34",ok
+source00-point12-scale5-value,source00-point12,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-value,3.5262158440237177,0.10564021709962004,16.7,0.5003073276281803,,True,2,0,16.7,ok
+source00-point12-scale5-position,source00-point12,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-position,3.5262158440237177,0.10564021709962004,,0.05,,True,,0,0.05,ok
+source00-point12-scale5-steps,source00-point12,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-steps,3.5262158440237177,0.10564021709962004,8.34,0.24985407858796552,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 8.34",ok
+source00-point13-full-value,source00-point13,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-value,4.653605249287331,0.13941513809026446,25.0,0.7489630653116472,,True,3,1,25,ok
+source00-point13-full-position,source00-point13,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-position,4.653605249287331,0.13941513809026446,,0.75,,True,3,1,0.75,ok
+source00-point13-full-steps,source00-point13,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-steps,4.653605249287331,0.13941513809026446,25.0,0.7489630653116472,0.75,True,3,1,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 25.0",ok
+source00-point13-scale5-value,source00-point13,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-value,4.653605249287331,0.13941513809026446,16.7,0.5003073276281803,,True,2,1,16.7,ok
+source00-point13-scale5-position,source00-point13,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-position,4.653605249287331,0.13941513809026446,,0.05,,True,,1,0.05,ok
+source00-point13-scale5-steps,source00-point13,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-steps,4.653605249287331,0.13941513809026446,8.34,0.24985407858796552,0.2,True,1,1,"Color: Dark purple
+Position: 0.2
+Value: 8.34",ok
+source00-point14-full-value,source00-point14,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-value,0.28158343707861966,0.008435823767015693,16.7,0.5003073276281803,,True,2,0,16.7,ok
+source00-point14-full-position,source00-point14,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-position,0.28158343707861966,0.008435823767015693,,0.15,,True,,0,0.15,ok
+source00-point14-full-steps,source00-point14,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-steps,0.28158343707861966,0.008435823767015693,16.7,0.5003073276281803,0.6,True,2,0,"Color: A shade of dark green
+Position: 0.6
+Value: 16.7",ok
+source00-point14-scale5-value,source00-point14,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-value,0.28158343707861966,0.008435823767015693,16.7,0.5003073276281803,,True,2,0,16.7,ok
+source00-point14-scale5-position,source00-point14,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-position,0.28158343707861966,0.008435823767015693,,0.15,,True,,0,0.15,ok
+source00-point14-scale5-steps,source00-point14,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-steps,0.28158343707861966,0.008435823767015693,8.34,0.24985407858796552,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 8.34",ok
+source00-point15-full-value,source00-point15,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-value,6.985230137681308,0.20926717503300368,8.34,0.24985407858796552,,True,1,1,8.34,ok
+source00-point15-full-position,source00-point15,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-position,6.985230137681308,0.20926717503300368,,0.05,,True,,1,0.05,ok
+source00-point15-full-steps,source00-point15,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-steps,6.985230137681308,0.20926717503300368,8.34,0.24985407858796552,0.15,True,1,1,"Color: A dark purple shade
+Position: 0.15
+Value: 8.34",ok
+source00-point15-scale5-value,source00-point15,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-value,6.985230137681308,0.20926717503300368,16.7,0.5003073276281803,,True,2,1,16.7,ok
+source00-point15-scale5-position,source00-point15,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-position,6.985230137681308,0.20926717503300368,,0.15,,True,,1,0.15,ok
+source00-point15-scale5-steps,source00-point15,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-steps,6.985230137681308,0.20926717503300368,8.34,0.24985407858796552,0.2,True,1,1,"Color: Dark purple
+Position: 0.2
+Value: 8.34",ok
+source00-point16-full-value,source00-point16,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-value,0.0,0.0,25.0,0.7489630653116472,,True,3,0,25,ok
+source00-point16-full-position,source00-point16,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-position,0.0,0.0,,0.75,,True,3,0,0.75,ok
+source00-point16-full-steps,source00-point16,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-steps,0.0,0.0,25.0,0.7489630653116472,0.75,True,3,0,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 25.0",ok
+source00-point16-scale5-value,source00-point16,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-value,0.0,0.0,16.7,0.5003073276281803,,True,2,0,16.7,ok
+source00-point16-scale5-position,source00-point16,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-position,0.0,0.0,,0.05,,True,,0,0.05,ok
+source00-point16-scale5-steps,source00-point16,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-steps,0.0,0.0,8.34,0.24985407858796552,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 8.34",ok
+source00-point17-full-value,source00-point17,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-value,6.11613270145573,0.18323029983740358,8.34,0.24985407858796552,,True,1,1,8.34,ok
+source00-point17-full-position,source00-point17,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-position,6.11613270145573,0.18323029983740358,,0.05,,True,,1,0.05,ok
+source00-point17-full-steps,source00-point17,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-steps,6.11613270145573,0.18323029983740358,8.34,0.24985407858796552,0.15,True,1,1,"Color: A dark purple shade
+Position: 0.15
+Value: 8.34",ok
+source00-point17-scale5-value,source00-point17,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-value,6.11613270145573,0.18323029983740358,16.7,0.5003073276281803,,True,2,1,16.7,ok
+source00-point17-scale5-position,source00-point17,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-position,6.11613270145573,0.18323029983740358,,0.25,,True,1,1,0.25,ok
+source00-point17-scale5-steps,source00-point17,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-steps,6.11613270145573,0.18323029983740358,8.34,0.24985407858796552,0.2,True,1,1,"Color: Dark purple
+Position: 0.2
+Value: 8.34",ok
+source00-point18-full-value,source00-point18,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-value,0.10114787037241948,0.003030240761754898,16.7,0.5003073276281803,,True,2,0,16.7,ok
+source00-point18-full-position,source00-point18,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-position,0.10114787037241948,0.003030240761754898,,0.25,,True,1,0,0.25,ok
+source00-point18-full-steps,source00-point18,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-steps,0.10114787037241948,0.003030240761754898,22.5,0.6740667587804825,0.75,True,,0,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 22.5",ok
+source00-point18-scale5-value,source00-point18,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-value,0.10114787037241948,0.003030240761754898,16.7,0.5003073276281803,,True,2,0,16.7,ok
+source00-point18-scale5-position,source00-point18,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-position,0.10114787037241948,0.003030240761754898,,0.05,,True,,0,0.05,ok
+source00-point18-scale5-steps,source00-point18,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-steps,0.10114787037241948,0.003030240761754898,8.34,0.24985407858796552,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 8.34",ok
+source00-point19-full-value,source00-point19,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-value,0.0016374605669869646,4.90558994231002e-05,16.7,0.5003073276281803,,True,2,0,16.7,ok
+source00-point19-full-position,source00-point19,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-position,0.0016374605669869646,4.90558994231002e-05,,0.15,,True,,0,0.15,ok
+source00-point19-full-steps,source00-point19,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,full-steps,0.0016374605669869646,4.90558994231002e-05,16.7,0.5003073276281803,0.6,True,2,0,"Color: A shade of dark green
+Position: 0.6
+Value: 16.7",ok
+source00-point19-scale5-value,source00-point19,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-value,0.0016374605669869646,4.90558994231002e-05,16.7,0.5003073276281803,,True,2,0,16.7,ok
+source00-point19-scale5-position,source00-point19,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-position,0.0016374605669869646,4.90558994231002e-05,,0.05,,True,,0,0.05,ok
+source00-point19-scale5-steps,source00-point19,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,scale5-steps,0.0016374605669869646,4.90558994231002e-05,8.34,0.24985407858796552,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 8.34",ok
+source01-point00-full-value,source01-point00,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-value,3.058479960086485,0.11654233150716703,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point00-full-position,source01-point00,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-position,3.058479960086485,0.11654233150716703,,0.75,,True,3,0,0.75,ok
+source01-point00-full-steps,source01-point00,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-steps,3.058479960086485,0.11654233150716703,19.7,0.750661753764203,0.75,True,3,0,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 19.7",ok
+source01-point00-scale5-value,source01-point00,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-value,3.058479960086485,0.11654233150716703,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point00-scale5-position,source01-point00,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-position,3.058479960086485,0.11654233150716703,,0.25,,True,1,0,0.25,ok
+source01-point00-scale5-steps,source01-point00,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-steps,3.058479960086485,0.11654233150716703,6.56,0.24996655353772443,0.2,True,1,0,"Color: A dark purple shade
+Position: 0.2
+Value: 6.56 kg m^-2",ok
+source01-point01-full-value,source01-point01,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-value,5.792210826303712,0.2207102100022918,13.1,0.49917101392441926,,True,2,1,13.1,ok
+source01-point01-full-position,source01-point01,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-position,5.792210826303712,0.2207102100022918,,0.25,,True,1,1,0.25,ok
+source01-point01-full-steps,source01-point01,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-steps,5.792210826303712,0.2207102100022918,19.7,0.750661753764203,0.75,True,3,1,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 19.7",ok
+source01-point01-scale5-value,source01-point01,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-value,5.792210826303712,0.2207102100022918,13.1,0.49917101392441926,,True,2,1,13.1,ok
+source01-point01-scale5-position,source01-point01,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-position,5.792210826303712,0.2207102100022918,,0.45,,True,,1,0.45,ok
+source01-point01-scale5-steps,source01-point01,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-steps,5.792210826303712,0.2207102100022918,13.1,0.49917101392441926,0.45,True,2,1,"Color: A dark greenish-blue
+Position: 0.45
+Value: 13.1",ok
+source01-point02-full-value,source01-point02,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-value,0.44939018187309115,0.017123858987272526,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point02-full-position,source01-point02,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-position,0.44939018187309115,0.017123858987272526,,0.25,,True,1,0,0.25,ok
+source01-point02-full-steps,source01-point02,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-steps,0.44939018187309115,0.017123858987272526,13.1,0.49917101392441926,0.6,True,2,0,"Color: A shade of dark green
+Position: 0.6
+Value: 13.1",ok
+source01-point02-scale5-value,source01-point02,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-value,0.44939018187309115,0.017123858987272526,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point02-scale5-position,source01-point02,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-position,0.44939018187309115,0.017123858987272526,,0.05,,True,,0,0.05,ok
+source01-point02-scale5-steps,source01-point02,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-steps,0.44939018187309115,0.017123858987272526,6.56,0.24996655353772443,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 6.56",ok
+source01-point03-full-value,source01-point03,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-value,0.2516632624796289,0.009589542435075085,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point03-full-position,source01-point03,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-position,0.2516632624796289,0.009589542435075085,,0.45,,True,,0,0.45,ok
+source01-point03-full-steps,source01-point03,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-steps,0.2516632624796289,0.009589542435075085,19.7,0.750661753764203,0.75,True,3,0,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 19.7",ok
+source01-point03-scale5-value,source01-point03,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-value,0.2516632624796289,0.009589542435075085,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point03-scale5-position,source01-point03,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-position,0.2516632624796289,0.009589542435075085,,0.05,,True,,0,0.05,ok
+source01-point03-scale5-steps,source01-point03,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-steps,0.2516632624796289,0.009589542435075085,6.56,0.24996655353772443,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 6.56",ok
+source01-point04-full-value,source01-point04,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-value,0.0,1.1005274052517113e-35,19.7,0.750661753764203,,True,3,0,19.7,ok
+source01-point04-full-position,source01-point04,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-position,0.0,1.1005274052517113e-35,,0.75,,True,3,0,0.75,ok
+source01-point04-full-steps,source01-point04,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-steps,0.0,1.1005274052517113e-35,19.7,0.750661753764203,0.75,True,3,0,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 19.7",ok
+source01-point04-scale5-value,source01-point04,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-value,0.0,1.1005274052517113e-35,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point04-scale5-position,source01-point04,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-position,0.0,1.1005274052517113e-35,,0.05,,True,,0,0.05,ok
+source01-point04-scale5-steps,source01-point04,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-steps,0.0,1.1005274052517113e-35,6.56,0.24996655353772443,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 6.56",ok
+source01-point05-full-value,source01-point05,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-value,0.2260249135020661,0.008612601927099657,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point05-full-position,source01-point05,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-position,0.2260249135020661,0.008612601927099657,,0.45,,True,,0,0.45,ok
+source01-point05-full-steps,source01-point05,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-steps,0.2260249135020661,0.008612601927099657,19.7,0.750661753764203,0.75,True,3,0,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 19.7",ok
+source01-point05-scale5-value,source01-point05,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-value,0.2260249135020661,0.008612601927099657,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point05-scale5-position,source01-point05,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-position,0.2260249135020661,0.008612601927099657,,0.01,,True,,0,0.01,ok
+source01-point05-scale5-steps,source01-point05,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-steps,0.2260249135020661,0.008612601927099657,6.56,0.24996655353772443,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 6.56 kg m^-2",ok
+source01-point06-full-value,source01-point06,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-value,0.3295787189698605,0.012558484222602787,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point06-full-position,source01-point06,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-position,0.3295787189698605,0.012558484222602787,,0.05,,True,,0,0.05,ok
+source01-point06-full-steps,source01-point06,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-steps,0.3295787189698605,0.012558484222602787,6.56,0.24996655353772443,0.2,True,1,0,"Color: A dark purple shade
+Position: 0.2
+Value: 6.56",ok
+source01-point06-scale5-value,source01-point06,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-value,0.3295787189698605,0.012558484222602787,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point06-scale5-position,source01-point06,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-position,0.3295787189698605,0.012558484222602787,,0.0001,,True,,0,0.0001,ok
+source01-point06-scale5-steps,source01-point06,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-steps,0.3295787189698605,0.012558484222602787,6.56,0.24996655353772443,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 6.56",ok
+source01-point07-full-value,source01-point07,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-value,0.0,1.1005274052517113e-35,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point07-full-position,source01-point07,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-position,0.0,1.1005274052517113e-35,,0.05,,True,,0,0.05,ok
+source01-point07-full-steps,source01-point07,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-steps,0.0,1.1005274052517113e-35,19.7,0.750661753764203,0.75,True,3,0,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 19.7",ok
+source01-point07-scale5-value,source01-point07,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-value,0.0,1.1005274052517113e-35,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point07-scale5-position,source01-point07,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-position,0.0,1.1005274052517113e-35,,0.0001,,True,,0,0.0001,ok
+source01-point07-scale5-steps,source01-point07,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-steps,0.0,1.1005274052517113e-35,6.56,0.24996655353772443,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 6.56",ok
+source01-point08-full-value,source01-point08,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-value,22.918541024423032,0.87330315731524,19.7,0.750661753764203,,True,3,3,19.7,ok
+source01-point08-full-position,source01-point08,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-position,22.918541024423032,0.87330315731524,,0.45,,True,,3,0.45,ok
+source01-point08-full-steps,source01-point08,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-steps,22.918541024423032,0.87330315731524,19.7,0.750661753764203,0.75,True,3,3,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 19.7",ok
+source01-point08-scale5-value,source01-point08,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-value,22.918541024423032,0.87330315731524,13.1,0.49917101392441926,,True,2,3,13.1,ok
+source01-point08-scale5-position,source01-point08,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-position,22.918541024423032,0.87330315731524,,0.75,,True,3,3,0.75,ok
+source01-point08-scale5-steps,source01-point08,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-steps,22.918541024423032,0.87330315731524,19.7,0.750661753764203,0.75,True,3,3,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 19.7",ok
+source01-point09-full-value,source01-point09,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-value,0.31187854196185044,0.01188402503911194,19.7,0.750661753764203,,True,3,0,19.7,ok
+source01-point09-full-position,source01-point09,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-position,0.31187854196185044,0.01188402503911194,,0.85,,True,,0,0.85,ok
+source01-point09-full-steps,source01-point09,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-steps,0.31187854196185044,0.01188402503911194,19.7,0.750661753764203,0.75,True,3,0,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 19.7",ok
+source01-point09-scale5-value,source01-point09,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-value,0.31187854196185044,0.01188402503911194,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point09-scale5-position,source01-point09,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-position,0.31187854196185044,0.01188402503911194,,0.0001,,True,,0,0.0001,ok
+source01-point09-scale5-steps,source01-point09,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-steps,0.31187854196185044,0.01188402503911194,6.56,0.24996655353772443,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 6.56",ok
+source01-point10-full-value,source01-point10,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-value,5.918988089484266,0.22554101420110093,19.7,0.750661753764203,,True,3,1,19.7,ok
+source01-point10-full-position,source01-point10,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-position,5.918988089484266,0.22554101420110093,,0.75,,True,3,1,0.75,ok
+source01-point10-full-steps,source01-point10,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-steps,5.918988089484266,0.22554101420110093,19.7,0.750661753764203,0.75,True,3,1,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 19.7",ok
+source01-point10-scale5-value,source01-point10,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-value,5.918988089484266,0.22554101420110093,13.1,0.49917101392441926,,True,2,1,13.1,ok
+source01-point10-scale5-position,source01-point10,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-position,5.918988089484266,0.22554101420110093,,0.05,,True,,1,0.05,ok
+source01-point10-scale5-steps,source01-point10,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-steps,5.918988089484266,0.22554101420110093,6.56,0.24996655353772443,0.2,True,1,1,"Color: Dark purple
+Position: 0.2
+Value: 6.56",ok
+source01-point11-full-value,source01-point11,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-value,0.2230345793151915,0.008498656266944309,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point11-full-position,source01-point11,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-position,0.2230345793151915,0.008498656266944309,,0.05,,True,,0,0.05,ok
+source01-point11-full-steps,source01-point11,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-steps,0.2230345793151915,0.008498656266944309,19.7,0.750661753764203,0.65,True,3,0,"Color: A medium greenish-yellow shade
+Position: 0.65
+Value: 19.7",ok
+source01-point11-scale5-value,source01-point11,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-value,0.2230345793151915,0.008498656266944309,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point11-scale5-position,source01-point11,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-position,0.2230345793151915,0.008498656266944309,,0.05,,True,,0,0.05,ok
+source01-point11-scale5-steps,source01-point11,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-steps,0.2230345793151915,0.008498656266944309,6.56,0.24996655353772443,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 6.56 kg m^-2",ok
+source01-point12-full-value,source01-point12,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-value,0.177365334682714,0.006758445339588879,19.7,0.750661753764203,,True,3,0,19.7,ok
+source01-point12-full-position,source01-point12,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-position,0.177365334682714,0.006758445339588879,,0.75,,True,3,0,0.75,ok
+source01-point12-full-steps,source01-point12,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-steps,0.177365334682714,0.006758445339588879,19.7,0.750661753764203,0.75,True,3,0,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 19.7",ok
+source01-point12-scale5-value,source01-point12,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-value,0.177365334682714,0.006758445339588879,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point12-scale5-position,source01-point12,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-position,0.177365334682714,0.006758445339588879,,0.0,,True,0,0,0.0000000000000000000000,ok
+source01-point12-scale5-steps,source01-point12,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-steps,0.177365334682714,0.006758445339588879,6.56,0.24996655353772443,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 6.56 kg m^-2",ok
+source01-point13-full-value,source01-point13,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-value,0.04100844764184314,0.0015626128541103282,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point13-full-position,source01-point13,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-position,0.04100844764184314,0.0015626128541103282,,0.45,,True,,0,0.45,ok
+source01-point13-full-steps,source01-point13,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-steps,0.04100844764184314,0.0015626128541103282,19.7,0.750661753764203,0.75,True,3,0,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 19.7",ok
+source01-point13-scale5-value,source01-point13,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-value,0.04100844764184314,0.0015626128541103282,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point13-scale5-position,source01-point13,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-position,0.04100844764184314,0.0015626128541103282,,0.001,,True,,0,0.001,ok
+source01-point13-scale5-steps,source01-point13,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-steps,0.04100844764184314,0.0015626128541103282,6.56,0.24996655353772443,0.1,True,1,0,"Color: Dark purple
+Position: 0.1
+Value: 6.56 kg m^-2",ok
+source01-point14-full-value,source01-point14,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-value,10.713514245818294,0.40823479150983416,13.1,0.49917101392441926,,True,2,2,13.1,ok
+source01-point14-full-position,source01-point14,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-position,10.713514245818294,0.40823479150983416,,0.05,,True,,2,0.05,ok
+source01-point14-full-steps,source01-point14,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-steps,10.713514245818294,0.40823479150983416,19.7,0.750661753764203,0.75,True,3,2,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 19.7",ok
+source01-point14-scale5-value,source01-point14,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-value,10.713514245818294,0.40823479150983416,13.1,0.49917101392441926,,True,2,2,13.1,ok
+source01-point14-scale5-position,source01-point14,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-position,10.713514245818294,0.40823479150983416,,0.75,,True,3,2,0.75,ok
+source01-point14-scale5-steps,source01-point14,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-steps,10.713514245818294,0.40823479150983416,19.7,0.750661753764203,0.75,True,3,2,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 19.7",ok
+source01-point15-full-value,source01-point15,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-value,0.3184779128242994,0.01213549180588079,19.7,0.750661753764203,,True,3,0,19.7,ok
+source01-point15-full-position,source01-point15,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-position,0.3184779128242994,0.01213549180588079,,0.75,,True,3,0,0.75,ok
+source01-point15-full-steps,source01-point15,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-steps,0.3184779128242994,0.01213549180588079,19.7,0.750661753764203,0.75,True,3,0,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 19.7",ok
+source01-point15-scale5-value,source01-point15,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-value,0.3184779128242994,0.01213549180588079,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point15-scale5-position,source01-point15,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-position,0.3184779128242994,0.01213549180588079,,0.05,,True,,0,0.05,ok
+source01-point15-scale5-steps,source01-point15,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-steps,0.3184779128242994,0.01213549180588079,6.56,0.24996655353772443,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 6.56 kg m^-2",ok
+source01-point16-full-value,source01-point16,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-value,10.108022012864964,0.3851627173230652,13.1,0.49917101392441926,,True,2,2,13.1,ok
+source01-point16-full-position,source01-point16,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-position,10.108022012864964,0.3851627173230652,,0.45,,True,,2,0.45,ok
+source01-point16-full-steps,source01-point16,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-steps,10.108022012864964,0.3851627173230652,19.7,0.750661753764203,0.75,True,3,2,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 19.7",ok
+source01-point16-scale5-value,source01-point16,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-value,10.108022012864964,0.3851627173230652,13.1,0.49917101392441926,,True,2,2,13.1,ok
+source01-point16-scale5-position,source01-point16,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-position,10.108022012864964,0.3851627173230652,,0.45,,True,,2,0.45,ok
+source01-point16-scale5-steps,source01-point16,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-steps,10.108022012864964,0.3851627173230652,6.56,0.24996655353772443,0.2,True,1,2,"Color: A shade of dark purple
+Position: 0.2
+Value: 6.56 kg m^-2",ok
+source01-point17-full-value,source01-point17,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-value,0.0,1.1005274052517113e-35,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point17-full-position,source01-point17,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-position,0.0,1.1005274052517113e-35,,0.45,,True,,0,0.45,ok
+source01-point17-full-steps,source01-point17,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-steps,0.0,1.1005274052517113e-35,19.7,0.750661753764203,0.75,True,3,0,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 19.7",ok
+source01-point17-scale5-value,source01-point17,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-value,0.0,1.1005274052517113e-35,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point17-scale5-position,source01-point17,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-position,0.0,1.1005274052517113e-35,,0.0001,,True,,0,0.0001,ok
+source01-point17-scale5-steps,source01-point17,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-steps,0.0,1.1005274052517113e-35,6.56,0.24996655353772443,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 6.56",ok
+source01-point18-full-value,source01-point18,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-value,0.16061072906625376,0.006120016830163518,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point18-full-position,source01-point18,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-position,0.16061072906625376,0.006120016830163518,,0.75,,True,3,0,0.75,ok
+source01-point18-full-steps,source01-point18,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-steps,0.16061072906625376,0.006120016830163518,19.7,0.750661753764203,0.75,True,3,0,"Color: A medium greenish-yellow shade
+Position: 0.75
+Value: 19.7",ok
+source01-point18-scale5-value,source01-point18,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-value,0.16061072906625376,0.006120016830163518,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point18-scale5-position,source01-point18,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-position,0.16061072906625376,0.006120016830163518,,0.05,,True,,0,0.05,ok
+source01-point18-scale5-steps,source01-point18,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-steps,0.16061072906625376,0.006120016830163518,6.56,0.24996655353772443,0.2,True,1,0,"Color: Dark purple
+Position: 0.2
+Value: 6.56",ok
+source01-point19-full-value,source01-point19,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-value,0.45588340915154996,0.017371281189122144,19.7,0.750661753764203,,True,3,0,19.7,ok
+source01-point19-full-position,source01-point19,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-position,0.45588340915154996,0.017371281189122144,,0.75,,True,3,0,0.75,ok
+source01-point19-full-steps,source01-point19,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,full-steps,0.45588340915154996,0.017371281189122144,19.7,0.750661753764203,0.75,True,3,0,"Color: A shade of greenish-yellow
+Position: 0.75
+Value: 19.7",ok
+source01-point19-scale5-value,source01-point19,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-value,0.45588340915154996,0.017371281189122144,13.1,0.49917101392441926,,True,2,0,13.1,ok
+source01-point19-scale5-position,source01-point19,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-position,0.45588340915154996,0.017371281189122144,,0.35,,True,,0,0.35,ok
+source01-point19-scale5-steps,source01-point19,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,scale5-steps,0.45588340915154996,0.017371281189122144,6.56,0.24996655353772443,0.2,True,1,0,"Color: A dark purple shade
+Position: 0.2
+Value: 6.56 kg m^-2",ok
+source00-patch00-patch-value,source00-patch00,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-value,0.835880211817424,0.025041736227045076,16.7,0.5003073276281803,,True,2,0,16.7,ok
+source00-patch00-patch-position,source00-patch00,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-position,0.835880211817424,0.025041736227045076,,0.05,,True,,0,0.05,ok
+source00-patch00-patch-steps,source00-patch00,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-steps,0.835880211817424,0.025041736227045076,0.0,0.0,0.0,True,0,0,"Color: Dark purple
+Position: 0.0
+Value: 0 kg m⁻²",ok
+source00-patch01-patch-value,source00-patch01,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-value,2.507640635452272,0.07512520868113523,12.5,0.3744815326558236,,True,,0,12.5,ok
+source00-patch01-patch-position,source00-patch01,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-position,2.507640635452272,0.07512520868113523,,0.05,,True,,0,0.05,ok
+source00-patch01-patch-steps,source00-patch01,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-steps,2.507640635452272,0.07512520868113523,0.0,0.0,0.0,True,0,0,"Color: Dark purple
+Position: 0.0
+Value: 0 kg m⁻²",ok
+source00-patch02-patch-value,source00-patch02,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-value,4.1794010590871205,0.12520868113522537,16.7,0.5003073276281803,,True,2,1,16.7,ok
+source00-patch02-patch-position,source00-patch02,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-position,4.1794010590871205,0.12520868113522537,,0.05,,True,,1,0.05,ok
+source00-patch02-patch-steps,source00-patch02,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-steps,4.1794010590871205,0.12520868113522537,8.34,0.24985407858796552,0.2,True,1,1,"Color: Dark purple
+Position: 0.2
+Value: 8.34",ok
+source00-patch03-patch-value,source00-patch03,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-value,5.851161482721968,0.17529215358931552,16.7,0.5003073276281803,,True,2,1,16.7,ok
+source00-patch03-patch-position,source00-patch03,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-position,5.851161482721968,0.17529215358931552,,0.25,,True,1,1,0.25,ok
+source00-patch03-patch-steps,source00-patch03,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-steps,5.851161482721968,0.17529215358931552,8.34,0.24985407858796552,0.25,True,1,1,"Color: Dark purple
+Position: 0.25
+Value: 8.34",ok
+source00-patch04-patch-value,source00-patch04,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-value,7.522921906356816,0.22537562604340566,16.7,0.5003073276281803,,True,2,1,16.7,ok
+source00-patch04-patch-position,source00-patch04,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-position,7.522921906356816,0.22537562604340566,,0.25,,True,1,1,0.25,ok
+source00-patch04-patch-steps,source00-patch04,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-steps,7.522921906356816,0.22537562604340566,16.7,0.5003073276281803,0.5,True,2,1,"Color: Dark blue
+Position: 0.5
+Value: 16.7",ok
+source00-patch05-patch-value,source00-patch05,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-value,9.194682329991664,0.27545909849749584,16.7,0.5003073276281803,,True,2,1,16.7,ok
+source00-patch05-patch-position,source00-patch05,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-position,9.194682329991664,0.27545909849749584,,0.65,,True,,1,0.65,ok
+source00-patch05-patch-steps,source00-patch05,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-steps,9.194682329991664,0.27545909849749584,16.7,0.5003073276281803,0.5,True,2,1,"Color: Dark blue
+Position: 0.5
+Value: 16.7",ok
+source00-patch06-patch-value,source00-patch06,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-value,10.866442753626512,0.32554257095158595,16.7,0.5003073276281803,,True,2,1,16.7,ok
+source00-patch06-patch-position,source00-patch06,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-position,10.866442753626512,0.32554257095158595,,0.65,,True,,1,0.65,ok
+source00-patch06-patch-steps,source00-patch06,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-steps,10.866442753626512,0.32554257095158595,16.7,0.5003073276281803,0.5,True,2,1,"Color: Dark blue
+Position: 0.5
+Value: 16.7",ok
+source00-patch07-patch-value,source00-patch07,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-value,12.53820317726136,0.3756260434056761,16.7,0.5003073276281803,,True,2,2,16.7,ok
+source00-patch07-patch-position,source00-patch07,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-position,12.53820317726136,0.3756260434056761,,0.65,,True,,2,0.65,ok
+source00-patch07-patch-steps,source00-patch07,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-steps,12.53820317726136,0.3756260434056761,16.7,0.5003073276281803,0.6,True,2,2,"Color: A medium blue-green shade
+Position: 0.6
+Value: 16.7",ok
+source00-patch08-patch-value,source00-patch08,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-value,14.20996360089621,0.4257095158597663,16.7,0.5003073276281803,,True,2,2,16.7,ok
+source00-patch08-patch-position,source00-patch08,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-position,14.20996360089621,0.4257095158597663,,0.65,,True,,2,0.65,ok
+source00-patch08-patch-steps,source00-patch08,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-steps,14.20996360089621,0.4257095158597663,16.7,0.5003073276281803,0.5,True,2,2,"Color: A medium teal blue
+Position: 0.5
+Value: 16.7",ok
+source00-patch09-patch-value,source00-patch09,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-value,15.881724024531056,0.4757929883138564,16.7,0.5003073276281803,,True,2,2,16.7,ok
+source00-patch09-patch-position,source00-patch09,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-position,15.881724024531056,0.4757929883138564,,0.65,,True,,2,0.65,ok
+source00-patch09-patch-steps,source00-patch09,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-steps,15.881724024531056,0.4757929883138564,16.7,0.5003073276281803,0.5,True,2,2,"Color: A medium teal blue
+Position: 0.5
+Value: 16.7",ok
+source00-patch10-patch-value,source00-patch10,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-value,17.49775910071141,0.5242070116861436,16.7,0.5003073276281803,,True,2,2,16.7,ok
+source00-patch10-patch-position,source00-patch10,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-position,17.49775910071141,0.5242070116861436,,0.75,,True,3,2,0.75,ok
+source00-patch10-patch-steps,source00-patch10,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-steps,17.49775910071141,0.5242070116861436,25.0,0.7489630653116472,0.75,True,3,2,"Color: Teal
+Position: 0.75
+Value: 25",ok
+source00-patch11-patch-value,source00-patch11,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-value,19.16951952434626,0.5742904841402338,16.7,0.5003073276281803,,True,2,2,16.7,ok
+source00-patch11-patch-position,source00-patch11,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-position,19.16951952434626,0.5742904841402338,,0.75,,True,3,2,0.75,ok
+source00-patch11-patch-steps,source00-patch11,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-steps,19.16951952434626,0.5742904841402338,25.0,0.7489630653116472,0.75,True,3,2,"Color: Teal
+Position: 0.75
+Value: 25",ok
+source00-patch12-patch-value,source00-patch12,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-value,20.841279947981104,0.6243739565943238,16.7,0.5003073276281803,,True,2,2,16.7,ok
+source00-patch12-patch-position,source00-patch12,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-position,20.841279947981104,0.6243739565943238,,0.75,,True,3,2,0.75,ok
+source00-patch12-patch-steps,source00-patch12,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-steps,20.841279947981104,0.6243739565943238,25.0,0.7489630653116472,0.75,True,3,2,"Color: A medium green
+Position: 0.75
+Value: 25 kg m⁻²",ok
+source00-patch13-patch-value,source00-patch13,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-value,22.513040371615954,0.674457429048414,25.0,0.7489630653116472,,True,3,3,25,ok
+source00-patch13-patch-position,source00-patch13,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-position,22.513040371615954,0.674457429048414,,0.75,,True,3,3,0.75,ok
+source00-patch13-patch-steps,source00-patch13,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-steps,22.513040371615954,0.674457429048414,25.0,0.7489630653116472,0.75,True,3,3,"Color: Medium green
+Position: 0.75
+Value: 25 kg m⁻²",ok
+source00-patch14-patch-value,source00-patch14,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-value,24.1848007952508,0.7245409015025042,25.0,0.7489630653116472,,True,3,3,25,ok
+source00-patch14-patch-position,source00-patch14,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-position,24.1848007952508,0.7245409015025042,,0.75,,True,3,3,0.75,ok
+source00-patch14-patch-steps,source00-patch14,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-steps,24.1848007952508,0.7245409015025042,25.0,0.7489630653116472,0.75,True,3,3,"Color: A medium green
+Position: 0.75
+Value: 25 kg m⁻²",ok
+source00-patch15-patch-value,source00-patch15,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-value,25.85656121888565,0.7746243739565943,25.0,0.7489630653116472,,True,3,3,25,ok
+source00-patch15-patch-position,source00-patch15,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-position,25.85656121888565,0.7746243739565943,,0.75,,True,3,3,0.75,ok
+source00-patch15-patch-steps,source00-patch15,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-steps,25.85656121888565,0.7746243739565943,25.0,0.7489630653116472,0.75,True,3,3,"Color: A bright green
+Position: 0.75
+Value: 25 kg m⁻²",ok
+source00-patch16-patch-value,source00-patch16,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-value,27.5283216425205,0.8247078464106845,25.0,0.7489630653116472,,True,3,3,25,ok
+source00-patch16-patch-position,source00-patch16,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-position,27.5283216425205,0.8247078464106845,,0.85,,True,,3,0.85,ok
+source00-patch16-patch-steps,source00-patch16,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-steps,27.5283216425205,0.8247078464106845,25.0,0.7489630653116472,0.75,True,3,3,"Color: Bright green
+Position: 0.75
+Value: 25 kg m⁻²",ok
+source00-patch17-patch-value,source00-patch17,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-value,29.200082066155343,0.8747913188647746,25.0,0.7489630653116472,,True,3,3,25,ok
+source00-patch17-patch-position,source00-patch17,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-position,29.200082066155343,0.8747913188647746,,0.85,,True,,3,0.85,ok
+source00-patch17-patch-steps,source00-patch17,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-steps,29.200082066155343,0.8747913188647746,25.0,0.7489630653116472,0.8,True,3,3,"Color: Bright yellow-green
+Position: 0.8
+Value: 25",ok
+source00-patch18-patch-value,source00-patch18,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-value,30.871842489790193,0.9248747913188647,25.0,0.7489630653116472,,True,3,4,25,ok
+source00-patch18-patch-position,source00-patch18,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-position,30.871842489790193,0.9248747913188647,,0.85,,True,,4,0.85,ok
+source00-patch18-patch-steps,source00-patch18,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-steps,30.871842489790193,0.9248747913188647,25.0,0.7489630653116472,0.85,True,3,4,"Color: Bright yellow-green
+Position: 0.85
+Value: 25 kg m⁻²",ok
+source00-patch19-patch-value,source00-patch19,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-value,32.54360291342504,0.9749582637729549,25.0,0.7489630653116472,,True,3,4,25,ok
+source00-patch19-patch-position,source00-patch19,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-position,32.54360291342504,0.9749582637729549,,0.85,,True,,4,0.85,ok
+source00-patch19-patch-steps,source00-patch19,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html,patch-steps,32.54360291342504,0.9749582637729549,25.0,0.7489630653116472,0.85,True,3,4,"Color: Bright yellow
+Position: 0.85
+Value: 25 kg m⁻²",ok
+source01-patch00-patch-value,source01-patch00,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-value,0.6571830803940889,0.025041736227045076,-2.89e-34,-6.971979861296231e-39,,True,0,0,-2.89e-34,ok
+source01-patch00-patch-position,source01-patch00,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-position,0.6571830803940889,0.025041736227045076,,0.05,,True,,0,0.05,ok
+source01-patch00-patch-steps,source01-patch00,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-steps,0.6571830803940889,0.025041736227045076,-2.89e-34,-6.971979861296231e-39,0.0,True,0,0,"Color: Dark purple
+Position: 0.0
+Value: -2.89e-34",ok
+source01-patch01-patch-value,source01-patch01,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-value,1.9715492411822668,0.07512520868113523,-2.89e-34,-6.971979861296231e-39,,True,0,0,-2.89e-34,ok
+source01-patch01-patch-position,source01-patch01,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-position,1.9715492411822668,0.07512520868113523,,0.05,,True,,0,0.05,ok
+source01-patch01-patch-steps,source01-patch01,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-steps,1.9715492411822668,0.07512520868113523,-2.89e-34,-6.971979861296231e-39,0.0,True,0,0,"Color: Dark purple
+Position: 0.0
+Value: -2.89e-34",ok
+source01-patch02-patch-value,source01-patch02,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-value,3.2859154019704446,0.12520868113522537,-2.89e-34,-6.971979861296231e-39,,True,0,1,-2.89e-34,ok
+source01-patch02-patch-position,source01-patch02,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-position,3.2859154019704446,0.12520868113522537,,0.05,,True,,1,0.05,ok
+source01-patch02-patch-steps,source01-patch02,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-steps,3.2859154019704446,0.12520868113522537,-2.89e-34,-6.971979861296231e-39,0.0,True,0,1,"Color: Dark purple
+Position: 0.0
+Value: -2.89e-34",ok
+source01-patch03-patch-value,source01-patch03,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-value,4.600281562758622,0.17529215358931552,13.1,0.49917101392441926,,True,2,1,13.1,ok
+source01-patch03-patch-position,source01-patch03,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-position,4.600281562758622,0.17529215358931552,,0.1,,True,,1,0.1,ok
+source01-patch03-patch-steps,source01-patch03,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-steps,4.600281562758622,0.17529215358931552,6.56,0.24996655353772443,0.2,True,1,1,"Color: Dark purple
+Position: 0.2
+Value: 6.56",ok
+source01-patch04-patch-value,source01-patch04,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-value,5.9146477235468,0.22537562604340566,13.1,0.49917101392441926,,True,2,1,13.1,ok
+source01-patch04-patch-position,source01-patch04,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-position,5.9146477235468,0.22537562604340566,,0.45,,True,,1,0.45,ok
+source01-patch04-patch-steps,source01-patch04,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-steps,5.9146477235468,0.22537562604340566,13.1,0.49917101392441926,0.5,True,2,1,"Color: Dark blue
+Position: 0.5
+Value: 13.1",ok
+source01-patch05-patch-value,source01-patch05,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-value,7.229013884334978,0.27545909849749584,13.1,0.49917101392441926,,True,2,1,13.1,ok
+source01-patch05-patch-position,source01-patch05,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-position,7.229013884334978,0.27545909849749584,,0.45,,True,,1,0.45,ok
+source01-patch05-patch-steps,source01-patch05,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-steps,7.229013884334978,0.27545909849749584,13.1,0.49917101392441926,0.5,True,2,1,"Color: Dark blue
+Position: 0.5
+Value: 13.1",ok
+source01-patch06-patch-value,source01-patch06,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-value,8.543380045123154,0.32554257095158595,13.1,0.49917101392441926,,True,2,1,13.1,ok
+source01-patch06-patch-position,source01-patch06,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-position,8.543380045123154,0.32554257095158595,,0.45,,True,,1,0.45,ok
+source01-patch06-patch-steps,source01-patch06,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-steps,8.543380045123154,0.32554257095158595,13.1,0.49917101392441926,0.5,True,2,1,"Color: Dark blue
+Position: 0.5
+Value: 13.1",ok
+source01-patch07-patch-value,source01-patch07,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-value,9.857746205911333,0.3756260434056761,13.1,0.49917101392441926,,True,2,2,13.1,ok
+source01-patch07-patch-position,source01-patch07,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-position,9.857746205911333,0.3756260434056761,,0.45,,True,,2,0.45,ok
+source01-patch07-patch-steps,source01-patch07,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-steps,9.857746205911333,0.3756260434056761,13.1,0.49917101392441926,0.5,True,2,2,"Color: Dark blue
+Position: 0.5
+Value: 13.1",ok
+source01-patch08-patch-value,source01-patch08,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-value,11.172112366699512,0.4257095158597663,13.1,0.49917101392441926,,True,2,2,13.1,ok
+source01-patch08-patch-position,source01-patch08,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-position,11.172112366699512,0.4257095158597663,,0.45,,True,,2,0.45,ok
+source01-patch08-patch-steps,source01-patch08,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-steps,11.172112366699512,0.4257095158597663,13.1,0.49917101392441926,0.5,True,2,2,"Color: A medium teal blue
+Position: 0.5
+Value: 13.1",ok
+source01-patch09-patch-value,source01-patch09,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-value,12.486478527487689,0.4757929883138564,13.1,0.49917101392441926,,True,2,2,13.1,ok
+source01-patch09-patch-position,source01-patch09,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-position,12.486478527487689,0.4757929883138564,,0.45,,True,,2,0.45,ok
+source01-patch09-patch-steps,source01-patch09,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-steps,12.486478527487689,0.4757929883138564,13.1,0.49917101392441926,0.5,True,2,2,"Color: A medium teal blue
+Position: 0.5
+Value: 13.1",ok
+source01-patch10-patch-value,source01-patch10,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-value,13.75703248291626,0.5242070116861436,13.1,0.49917101392441926,,True,2,2,13.1,ok
+source01-patch10-patch-position,source01-patch10,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-position,13.75703248291626,0.5242070116861436,,0.5,,True,2,2,0.5,ok
+source01-patch10-patch-steps,source01-patch10,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-steps,13.75703248291626,0.5242070116861436,13.1,0.49917101392441926,0.5,True,2,2,"Color: Teal
+Position: 0.5
+Value: 13.1",ok
+source01-patch11-patch-value,source01-patch11,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-value,15.07139864370444,0.5742904841402338,13.1,0.49917101392441926,,True,2,2,13.1,ok
+source01-patch11-patch-position,source01-patch11,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-position,15.07139864370444,0.5742904841402338,,0.5,,True,2,2,0.5,ok
+source01-patch11-patch-steps,source01-patch11,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-steps,15.07139864370444,0.5742904841402338,13.1,0.49917101392441926,0.5,True,2,2,"Color: Teal
+Position: 0.5
+Value: 13.1",ok
+source01-patch12-patch-value,source01-patch12,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-value,16.385764804492617,0.6243739565943238,13.1,0.49917101392441926,,True,2,2,13.1,ok
+source01-patch12-patch-position,source01-patch12,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-position,16.385764804492617,0.6243739565943238,,0.5,,True,2,2,0.5,ok
+source01-patch12-patch-steps,source01-patch12,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-steps,16.385764804492617,0.6243739565943238,13.1,0.49917101392441926,0.5,True,2,2,"Color: A medium green
+Position: 0.5
+Value: 13.1",ok
+source01-patch13-patch-value,source01-patch13,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-value,17.700130965280792,0.674457429048414,13.1,0.49917101392441926,,True,2,3,13.1,ok
+source01-patch13-patch-position,source01-patch13,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-position,17.700130965280792,0.674457429048414,,0.5,,True,2,3,0.5,ok
+source01-patch13-patch-steps,source01-patch13,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-steps,17.700130965280792,0.674457429048414,13.1,0.49917101392441926,0.5,True,2,3,"Color: Medium green
+Position: 0.5
+Value: 13.1",ok
+source01-patch14-patch-value,source01-patch14,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-value,19.01449712606897,0.7245409015025042,13.1,0.49917101392441926,,True,2,3,13.1,ok
+source01-patch14-patch-position,source01-patch14,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-position,19.01449712606897,0.7245409015025042,,0.5,,True,2,3,0.5,ok
+source01-patch14-patch-steps,source01-patch14,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-steps,19.01449712606897,0.7245409015025042,13.1,0.49917101392441926,0.5,True,2,3,"Color: A medium green shade
+Position: 0.5
+Value: 13.1",ok
+source01-patch15-patch-value,source01-patch15,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-value,20.32886328685715,0.7746243739565943,13.1,0.49917101392441926,,True,2,3,13.1,ok
+source01-patch15-patch-position,source01-patch15,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-position,20.32886328685715,0.7746243739565943,,0.5,,True,2,3,0.5,ok
+source01-patch15-patch-steps,source01-patch15,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-steps,20.32886328685715,0.7746243739565943,19.7,0.750661753764203,0.7,True,3,3,"Color: Bright green
+Position: 0.7
+Value: 19.7",ok
+source01-patch16-patch-value,source01-patch16,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-value,21.64322944764533,0.8247078464106845,19.7,0.750661753764203,,True,3,3,19.7,ok
+source01-patch16-patch-position,source01-patch16,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-position,21.64322944764533,0.8247078464106845,,0.85,,True,,3,0.85,ok
+source01-patch16-patch-steps,source01-patch16,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-steps,21.64322944764533,0.8247078464106845,19.7,0.750661753764203,0.75,True,3,3,"Color: Bright green
+Position: 0.75
+Value: 19.7",ok
+source01-patch17-patch-value,source01-patch17,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-value,22.957595608433504,0.8747913188647746,19.7,0.750661753764203,,True,3,3,19.7,ok
+source01-patch17-patch-position,source01-patch17,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-position,22.957595608433504,0.8747913188647746,,0.85,,True,,3,0.85,ok
+source01-patch17-patch-steps,source01-patch17,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-steps,22.957595608433504,0.8747913188647746,26.2,0.9983420278488385,0.8,True,4,3,"Color: Bright yellow-green
+Position: 0.8
+Value: 26.2",ok
+source01-patch18-patch-value,source01-patch18,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-value,24.271961769221683,0.9248747913188647,13.1,0.49917101392441926,,True,2,4,13.1,ok
+source01-patch18-patch-position,source01-patch18,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-position,24.271961769221683,0.9248747913188647,,0.9,,True,,4,0.9,ok
+source01-patch18-patch-steps,source01-patch18,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-steps,24.271961769221683,0.9248747913188647,26.2,0.9983420278488385,0.85,True,4,4,"Color: Bright yellow-green
+Position: 0.85
+Value: 26.2",ok
+source01-patch19-patch-value,source01-patch19,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-value,25.586327930009862,0.9749582637729549,13.1,0.49917101392441926,,True,2,4,13.1,ok
+source01-patch19-patch-position,source01-patch19,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-position,25.586327930009862,0.9749582637729549,,0.9,,True,,4,0.9,ok
+source01-patch19-patch-steps,source01-patch19,https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html,patch-steps,25.586327930009862,0.9749582637729549,26.2,0.9983420278488385,0.8,True,4,4,"Color: Bright yellow
+Position: 0.8
+Value: 26.2",ok

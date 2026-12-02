@@ -959,3 +959,55 @@ An answer counts as on-tick when it equals a tick's printed label, which is roun
 
 The 3×, 4×, 129 and 257 conditions also answered `11.1`. Every answer here is a rounded tick label. The true value falls near the middle tick, so the midpoint answer happens to be close for this point.
 
+## Continuous-value diagnostic — job 41574481 (completed)
+
+Run November 19, 2026, on the two **development** maps only (both biomass, kg m⁻²). No held-out point was used. The design and the rule for "tracks the target" were fixed before running: [Protocol](docs/continuous-value-diagnostic-protocol.md). It took 7m19s on one A40.
+
+**Inputs.** The v1 full map and 5× crop images (unchanged) for the 40 development points, and 40 plain-color patches. The patches show 20 evenly spaced colorbar colors per map in the crop area, with no marker or map, next to the same labeled colorbar. **Prompts:** *value* (the frozen v1 prompt), *position* (where the color lies along the colorbar, 0 at the left end to 1 at the right end), and *steps* (`Color:`, `Position:`, `Value:` lines). This gives 9 conditions × 40 = 360 calls.
+
+**Validation.** The 360 responses have 360 unique IDs that match the manifest. All 360 have status `ok` and 616 visual tokens. The script and manifest hashes match the submission record. All 5 downloaded files match their HPC SHA-256 checksums. The local rescore gives a summary and answer table that are byte-identical to the HPC ones, and all 360 answers parsed. [Validation inputs](analysis/hpc-continuous-value-diagnostic-v1/continuous-value-diagnostic-41574481/hpc-sha256.txt).
+
+**Results.** Every answer is converted to a colorbar position (0–1). Spearman is computed within each map. A condition tracks the target if Spearman ≥ 0.5 in both maps and its error is below always answering 0.5.
+
+| Input | Prompt | Spearman (map 0 / map 1) | Position MAE | Always 0.5 | Answer is a tick | Tracks |
+|---|---|---|---|---|---|---|
+| Full map | value | −0.16 / 0.12 | 0.486 | 0.411 | 40/40 | no |
+| Full map | position | −0.13 / −0.07 | 0.391 | 0.411 | 23/40 | no |
+| Full map | steps (`Value:`) | −0.00 / −0.11 | 0.572 | 0.411 | 36/40 | no |
+| 5× crop | value | constant / constant | 0.411 | 0.411 | 40/40 | no |
+| 5× crop | position | 0.26 / 0.74 | 0.076 | 0.411 | 6/40 | no |
+| 5× crop | steps (`Value:`) | constant / 0.58 | 0.187 | 0.411 | 40/40 | no |
+| Plain patch | value | 0.85 / 0.69 | 0.169 | 0.250 | 39/40 | **yes** |
+| Plain patch | position | **0.97 / 0.97** | **0.110** | 0.250 | 14/40 | **yes** |
+| Plain patch | steps (`Value:`) | 0.92 / 0.91 | 0.115 | 0.250 | 40/40 | **yes** |
+
+The `Position:` lines stated in the steps answers give similar results: full map −0.13 / −0.02, 5× crop −0.26 / 0.61 (MAE 0.141), patch 0.96 / 0.91 (MAE 0.112). "Constant" means every answer in that map was the same, so Spearman is undefined.
+
+![Position MAE by input and prompt](analysis/hpc-continuous-value-diagnostic-v1/diagnostic_position_mae.png)
+
+![Spearman by input and prompt](analysis/hpc-continuous-value-diagnostic-v1/diagnostic_spearman.png)
+
+**What this shows.**
+- **Reading a color off the colorbar works when the color is given alone.** On the plain patches, every prompt tracks the target. With the value prompt the model still answers a tick label 39 of 40 times, but it picks the nearest tick 21 times, against 10.8 expected if the choice ignored the color. In v1 the tick choice was at chance. The position prompt is the most accurate (Spearman 0.97 in both maps). Its answers are still coarse: for example, 0.75 for a patch at 0.52.
+- **On the full map, no prompt tracks the target.** The answers sit high on the colorbar (median position 0.45–0.75), while the development points are near the dark end (median 0.017). In the steps answers the model often names a color that is not the target's. For `source00-point00`, the target is dark purple at position 0.017, and the model answered "greenish-yellow, 0.75".
+- **On the 5× crop, the prompt matters.** The value prompt gave the middle tick label for every point (`16.7` for every point in map 0 and `13.1` in map 1). On the same images, the position prompt answered near the dark end (median 0.05) with error 0.076, much lower than 0.411. The steps answers mostly say "Dark purple, Position: 0.2". The crop misses the tracking rule only on Spearman in map 0 (0.26). Map 0's points all lie in the lowest 21% of the colorbar, and only 16 of 20 target colors are distinct, so there is little variation to rank. A low error on these points is also partly explained by always answering a dark-end position, which this rule does not separate out.
+
+**Reading against the decision table.** The outcome is "patch tracks, map inputs do not". By the protocol, isolating the target in the map, not colorbar reading, is the failing step. One nuance: on the 5× crop, the position prompt gives answers near the right part of the colorbar, while the value prompt on the same image gives the middle label. Removing the printed labels as a ready answer appears to change the behavior on cropped inputs. These are behavioral results from 40 points on two maps of one product type. They do not establish an internal cause.
+
+**Not decided by this run.** By the protocol's rule, no map prompt goes forward to the held-out maps. The protocol's limitations allow checking a map prompt that failed only because of low spread, such as 5× crop + position, on maps with more spread under a new versioned protocol. That would be a separate, new decision.
+
+[Raw responses](analysis/hpc-continuous-value-diagnostic-v1/continuous-value-diagnostic-41574481/responses.jsonl) · [Scored answers](analysis/hpc-continuous-value-diagnostic-v1/continuous-value-diagnostic-41574481/answers.csv) · [Summary](analysis/hpc-continuous-value-diagnostic-v1/continuous-value-diagnostic-41574481/summary.json) · [Untouched HPC outputs](analysis/hpc-continuous-value-diagnostic-v1/continuous-value-diagnostic-41574481/hpc-original/) · [Log](analysis/hpc-continuous-value-diagnostic-v1/continuous-value-diagnostic-41574481/continuous-value-diagnostic-41574481.out) · [Submission](analysis/hpc-continuous-value-diagnostic-v1/submission.json) · [Plot script](scripts/plot_continuous_value_diagnostic.py).
+
+### Representative saved inputs and outputs
+
+These were chosen in advance by index, not for their outcome: the first development point (`source00-point00`), and the first and middle patches of map 0 (`patch00`, `patch10`). Map 0's colorbar runs 0–33.38 kg m⁻², with ticks printed 0 / 8.34 / 16.7 / 25 / 33.4.
+
+| Input (true value, position) | Actual input image | value | position | steps |
+|---|---|---|---|---|
+| Full map, `source00-point00` (0.572, 0.017) | <img src="experiments/continuous-value-v1/images/source00-point00-full.png" width="240" alt="Actual model input"> | <code>25</code> | <code>0.75</code> | <code>Color: A shade of greenish-yellow / Position: 0.75 / Value: 25.0</code> |
+| 5× crop, same point | <img src="experiments/continuous-value-v1/images/source00-point00-scale_5x.png" width="240" alt="Actual model input"> | <code>16.7</code> | <code>0.05</code> | <code>Color: Dark purple / Position: 0.2 / Value: 8.34</code> |
+| Patch `source00-patch00` (0.836, 0.025) | <img src="experiments/continuous-value-diagnostic-v1/images/source00-patch00.png" width="240" alt="Actual model input"> | <code>16.7</code> | <code>0.05</code> | <code>Color: Dark purple / Position: 0.0 / Value: 0 kg m⁻²</code> |
+| Patch `source00-patch10` (17.50, 0.524) | <img src="experiments/continuous-value-diagnostic-v1/images/source00-patch10.png" width="240" alt="Actual model input"> | <code>16.7</code> | <code>0.75</code> | <code>Color: Teal / Position: 0.75 / Value: 25</code> |
+
+In the steps column, line breaks are shown as " / ".
+
