@@ -1,0 +1,9 @@
+{
+  "job_id": 41366118,
+  "status": "completed_verified_locally",
+  "snapshot": "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/factor-sweep-v1",
+  "remote_output": "runs/factor-sweep-41366118",
+  "cases": 13,
+  "calls": 650,
+  "manifest_sha256": "2b542f6bd22da8dc3998122a58a8933365e167c0b6c04a54de1072890745cf51"
+}

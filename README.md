@@ -728,3 +728,59 @@ Source: [analysis/hpc-fresh-zoom-v3/fresh-zoom-41352264/responses.jsonl](analysi
 
 <!-- END SAVED EXAMPLES -->
 
+## Expanded factor comparison (completed)
+
+Job **41366118**, 650 calls on 48 reused test points and two dev controls. Compare color matching at four marked-region scales (1x,3x,4x,5x), four visible-context levels (65/129/257-pixel neighborhoods/full map), and low/baseline/high processor resolution. Separately evaluate fixed-grid localization at those three resolutions. Original model weights unchanged; no training. Hold choices, prompt and pixels fixed within each intervention as specified. Context masks also change boundary contrast; scale also changes marker size. These are intervention effects, not direct internal-noise measurements. Finer/coarser grids clipped to map support are not part of this run. Results are reported below.
+
+[Protocol](docs/factor-sweep-protocol.md) · [Script](scripts/factor_sweep.py) · [Submission](analysis/hpc-factor-sweep-v1/submission.json).
+
+### Factor-sweep results — 41366118
+
+All 650 responses valid, downloaded and locally rescored identically. Same 48 exploratory test points, unchanged base model.
+
+| Factor | Levels | Correct / 48 |
+|---|---|---|
+| Target scale on fixed gray background | 1x / 3x / 4x / 5x | 9 / 22 / 19 / 20 |
+| Native-position visible context | 65 / 129 / 257-pixel neighborhood / full | 9 / 9 / 11 / 16 |
+| Full-map color processing resolution | Low / baseline / high | 10 / 16 / 13 |
+| Fixed-grid localization resolution | Low / baseline / high | 26 / 40 / 38 |
+
+![Target enlargement accuracy](analysis/hpc-factor-sweep-v1/target_scale.png)
+
+![Visible map context accuracy](analysis/hpc-factor-sweep-v1/visible_context.png)
+
+![Color matching by processing resolution](analysis/hpc-factor-sweep-v1/color_resolution.png)
+
+![Grid localization by processing resolution](analysis/hpc-factor-sweep-v1/localization_resolution.png)
+
+Charts use only the 48 test points. Target-scale conditions center the same region on gray; context conditions preserve its native position, with windows clipped to map bounds. Both use 616 visual tokens. Resolution conditions resize the same full-map PNG; they do not regrid the underlying data. Reproduce all four charts with `python scripts/plot_factor_sweep.py` ([plotting script](scripts/plot_factor_sweep.py)).
+
+Enlargement improved color matching but gains were not monotonic. Masking context did not beat the full map. Baseline resolution outperformed high resolution for both tasks on this set; more tokens did not guarantee higher accuracy. Three-fold scale was best among tested scales, but these inspected exploratory points cannot establish a universal optimum. Grid granularity was unchanged. [Raw/scored answers](analysis/hpc-factor-sweep-v1/factor-sweep-41366118/answers.csv).
+
+<!-- BEGIN SAVED EXAMPLES -->
+### Representative saved inputs and outputs
+
+**Saved example — `source08-point00` (test).** Illustrative input and raw output, not an aggregate result or a selected success.
+
+> Which numbered color swatch at the bottom best matches the target color in the upper part of the image? If a circular marker is present, the target is the underlying map color at its CENTER, not the marker outline or grid lines. Otherwise, the target is the large plain colored square. Return only one digit from 1 to 6. Do not read numerical map values or report the grid cell.
+
+| Condition | Actual input image(s) | Raw model output | Reference |
+|---|---|---|---|
+| full_high | <img src="experiments/factor-sweep-v1/images/source08-point00-full.png" width="260" alt="Actual model input"> | model: <code>3</code> | 5 |
+| masked | <img src="experiments/factor-sweep-v1/images/source08-point00-masked.png" width="260" alt="Actual model input"> | model: <code>3</code> | 5 |
+| small_centered | <img src="experiments/factor-sweep-v1/images/source08-point00-small_centered.png" width="260" alt="Actual model input"> | model: <code>3</code> | 5 |
+| large_centered | <img src="experiments/factor-sweep-v1/images/source08-point00-large_centered.png" width="260" alt="Actual model input"> | model: <code>3</code> | 5 |
+| size_3x | <img src="experiments/factor-sweep-v1/images/source08-point00-size_3x.png" width="260" alt="Actual model input"> | model: <code>3</code> | 5 |
+| size_4x | <img src="experiments/factor-sweep-v1/images/source08-point00-size_4x.png" width="260" alt="Actual model input"> | model: <code>3</code> | 5 |
+| context_129 | <img src="experiments/factor-sweep-v1/images/source08-point00-context_129.png" width="260" alt="Actual model input"> | model: <code>3</code> | 5 |
+| context_257 | <img src="experiments/factor-sweep-v1/images/source08-point00-context_257.png" width="260" alt="Actual model input"> | model: <code>3</code> | 5 |
+| location_low | <img src="experiments/factor-sweep-v1/images/source08-point00-full.png" width="260" alt="Actual model input"> | model: <code>C3</code> | C3 |
+| location_baseline | <img src="experiments/factor-sweep-v1/images/source08-point00-full.png" width="260" alt="Actual model input"> | model: <code>C3</code> | C3 |
+| location_high | <img src="experiments/factor-sweep-v1/images/source08-point00-full.png" width="260" alt="Actual model input"> | model: <code>B3</code> | C3 |
+| full_low | <img src="experiments/factor-sweep-v1/images/source08-point00-full.png" width="260" alt="Actual model input"> | model: <code>3</code> | 5 |
+| full_baseline | <img src="experiments/factor-sweep-v1/images/source08-point00-full.png" width="260" alt="Actual model input"> | model: <code>3</code> | 5 |
+
+Source: [analysis/hpc-factor-sweep-v1/factor-sweep-41366118/responses.jsonl](analysis/hpc-factor-sweep-v1/factor-sweep-41366118/responses.jsonl)
+
+<!-- END SAVED EXAMPLES -->
+

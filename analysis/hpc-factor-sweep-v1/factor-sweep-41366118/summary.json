@@ -1,0 +1,240 @@
+{
+  "development": {
+    "full_low": {
+      "n": 2,
+      "correct": 0,
+      "valid": 2,
+      "accuracy": 0,
+      "mean_visual_tokens": 154,
+      "mean_generation_seconds": 21.37896254810039,
+      "mean_peak_allocated_bytes": 16649264640
+    },
+    "full_baseline": {
+      "n": 2,
+      "correct": 0,
+      "valid": 2,
+      "accuracy": 0,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.30162610695697367,
+      "mean_peak_allocated_bytes": 16754984960
+    },
+    "full_high": {
+      "n": 2,
+      "correct": 0,
+      "valid": 2,
+      "accuracy": 0,
+      "mean_visual_tokens": 2610,
+      "mean_generation_seconds": 0.9845715940464288,
+      "mean_peak_allocated_bytes": 17207769600
+    },
+    "masked": {
+      "n": 2,
+      "correct": 0,
+      "valid": 2,
+      "accuracy": 0,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.27675310743507,
+      "mean_peak_allocated_bytes": 16754984960
+    },
+    "small_centered": {
+      "n": 2,
+      "correct": 0,
+      "valid": 2,
+      "accuracy": 0,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.27644451591186225,
+      "mean_peak_allocated_bytes": 16754984960
+    },
+    "large_centered": {
+      "n": 2,
+      "correct": 1,
+      "valid": 2,
+      "accuracy": 0.5,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.2765761959599331,
+      "mean_peak_allocated_bytes": 16754984960
+    },
+    "size_3x": {
+      "n": 2,
+      "correct": 1,
+      "valid": 2,
+      "accuracy": 0.5,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.27660445554647595,
+      "mean_peak_allocated_bytes": 16754984960
+    },
+    "size_4x": {
+      "n": 2,
+      "correct": 1,
+      "valid": 2,
+      "accuracy": 0.5,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.27677046100143343,
+      "mean_peak_allocated_bytes": 16754984960
+    },
+    "context_129": {
+      "n": 2,
+      "correct": 0,
+      "valid": 2,
+      "accuracy": 0,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.2766211179550737,
+      "mean_peak_allocated_bytes": 16754984960
+    },
+    "context_257": {
+      "n": 2,
+      "correct": 0,
+      "valid": 2,
+      "accuracy": 0,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.29206543311011046,
+      "mean_peak_allocated_bytes": 16754984960
+    },
+    "location_low": {
+      "n": 2,
+      "correct": 0,
+      "valid": 2,
+      "accuracy": 0,
+      "mean_visual_tokens": 154,
+      "mean_generation_seconds": 0.1510670220013708,
+      "mean_peak_allocated_bytes": 16644234240
+    },
+    "location_baseline": {
+      "n": 2,
+      "correct": 1,
+      "valid": 2,
+      "accuracy": 0.5,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.30660613300278783,
+      "mean_peak_allocated_bytes": 16751056896
+    },
+    "location_high": {
+      "n": 2,
+      "correct": 0,
+      "valid": 2,
+      "accuracy": 0,
+      "mean_visual_tokens": 2610,
+      "mean_generation_seconds": 0.9777905534720048,
+      "mean_peak_allocated_bytes": 17203766784
+    }
+  },
+  "test": {
+    "full_low": {
+      "n": 48,
+      "correct": 10,
+      "valid": 48,
+      "accuracy": 0.20833333333333334,
+      "mean_visual_tokens": 154,
+      "mean_generation_seconds": 0.12187962197155382,
+      "mean_peak_allocated_bytes": 16649264640
+    },
+    "full_baseline": {
+      "n": 48,
+      "correct": 16,
+      "valid": 48,
+      "accuracy": 0.3333333333333333,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.2807008077167363,
+      "mean_peak_allocated_bytes": 16754984960
+    },
+    "full_high": {
+      "n": 48,
+      "correct": 13,
+      "valid": 48,
+      "accuracy": 0.2708333333333333,
+      "mean_visual_tokens": 2610,
+      "mean_generation_seconds": 0.9823272566087932,
+      "mean_peak_allocated_bytes": 17207769600
+    },
+    "masked": {
+      "n": 48,
+      "correct": 9,
+      "valid": 48,
+      "accuracy": 0.1875,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.28063199048726045,
+      "mean_peak_allocated_bytes": 16754984960
+    },
+    "small_centered": {
+      "n": 48,
+      "correct": 9,
+      "valid": 48,
+      "accuracy": 0.1875,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.2804323709375846,
+      "mean_peak_allocated_bytes": 16754984960
+    },
+    "large_centered": {
+      "n": 48,
+      "correct": 20,
+      "valid": 48,
+      "accuracy": 0.4166666666666667,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.28053981345631956,
+      "mean_peak_allocated_bytes": 16754984960
+    },
+    "size_3x": {
+      "n": 48,
+      "correct": 22,
+      "valid": 48,
+      "accuracy": 0.4583333333333333,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.2804269838282683,
+      "mean_peak_allocated_bytes": 16754984960
+    },
+    "size_4x": {
+      "n": 48,
+      "correct": 19,
+      "valid": 48,
+      "accuracy": 0.3958333333333333,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.2804700255364878,
+      "mean_peak_allocated_bytes": 16754984960
+    },
+    "context_129": {
+      "n": 48,
+      "correct": 9,
+      "valid": 48,
+      "accuracy": 0.1875,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.28041660633365,
+      "mean_peak_allocated_bytes": 16754984960
+    },
+    "context_257": {
+      "n": 48,
+      "correct": 11,
+      "valid": 48,
+      "accuracy": 0.22916666666666666,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.28041687248817954,
+      "mean_peak_allocated_bytes": 16754984960
+    },
+    "location_low": {
+      "n": 48,
+      "correct": 26,
+      "valid": 48,
+      "accuracy": 0.5416666666666666,
+      "mean_visual_tokens": 154,
+      "mean_generation_seconds": 0.15193054776076073,
+      "mean_peak_allocated_bytes": 16644234240
+    },
+    "location_baseline": {
+      "n": 48,
+      "correct": 40,
+      "valid": 48,
+      "accuracy": 0.8333333333333334,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.31039934188205126,
+      "mean_peak_allocated_bytes": 16751056896
+    },
+    "location_high": {
+      "n": 48,
+      "correct": 38,
+      "valid": 48,
+      "accuracy": 0.7916666666666666,
+      "mean_visual_tokens": 2610,
+      "mean_generation_seconds": 0.9959391203107467,
+      "mean_peak_allocated_bytes": 17203766784
+    }
+  }
+}
