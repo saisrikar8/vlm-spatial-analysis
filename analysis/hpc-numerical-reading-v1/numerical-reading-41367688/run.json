@@ -1,0 +1,29 @@
+{
+  "status": "finished",
+  "manifest_sha256": "c0fb8ca932c7651a43436553fca11c0a96049c0254ad38db8a4fdcf0431b78bb",
+  "protocol_sha256": "c0eb1f71535e3a9021e48f03ef53e708dacc9f131cd639a53ec1fea9f74bd833",
+  "script_sha256": "eaf1583644ec20677576392c3da0f198fc354b70708a1e7f88ce105e73cab244",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "prompt": "Read the numerical value at the CENTER of the red circular marker using the color legend. Each cell has exactly one of the six values labeled on the legend. Return only the numerical value, with no explanation. Ignore the marker outline color.",
+  "generation": {
+    "do_sample": false,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 16,
+    "use_cache": true
+  },
+  "processor": {
+    "min_pixels": 3136,
+    "max_pixels": 1003520
+  },
+  "gpu": "NVIDIA A40",
+  "job_id": "41367688",
+  "packages": {
+    "torch": "2.14.1",
+    "transformers": "4.57.1",
+    "peft": "0.17.1",
+    "pillow": "12.3.0",
+    "accelerate": "1.15.0"
+  }
+}

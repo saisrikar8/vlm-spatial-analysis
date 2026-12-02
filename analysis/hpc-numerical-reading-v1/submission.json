@@ -1,0 +1,9 @@
+{
+  "status": "completed_verified_locally",
+  "job_id": 41367688,
+  "snapshot": "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/numerical-reading-v1",
+  "remote_output": "runs/numerical-reading-41367688",
+  "synthetic": true,
+  "fields": 24,
+  "calls": 96
+}

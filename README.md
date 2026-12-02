@@ -784,3 +784,27 @@ Source: [analysis/hpc-factor-sweep-v1/factor-sweep-41366118/responses.jsonl](ana
 
 <!-- END SAVED EXAMPLES -->
 
+## Numerical legend-reading sanity test (completed)
+
+Job **41367688** tests base and saved joint adapter on 24 new SYNTHETIC fields with known discrete values 10,20,30,40,50,60 and an exact labeled six-color legend. Full map and fixed 5x nearest-neighbor crop, same prompt and choices/legend, 96 inference calls, no training. Values/center pixels/legend panels verified. Report exact numeric accuracy, completion and valid-answer MAE. Numerical-equivalence scoring (e.g. 10 and 10.0) verified. This is an initial discrete-value controlled test, not continuous numerical interpolation, real-map validation, or a fine-tuned numerical-reading claim. Results are reported below. [Builder](scripts/prepare_numerical_reading.py) · [Evaluator](scripts/evaluate_numerical_reading.py) · [Examples](experiments/numerical-reading-v1/preview.html).
+
+### Numerical-reading results — 41367688
+
+All 96 responses downloaded and valid, with locally reproduced scores. On 24 synthetic fields: base full 2/24 (8.3%), MAE 19.79; base crop 3/24 (12.5%), MAE 23.75; joint full 4/24 (16.7%), MAE 18.75; joint crop 4/24 (16.7%), MAE 25.00. Values are discrete 10..60 in steps of ten. The color-choice gains did not establish successful transfer to this numerical-reading task. This also changes renderer, palette, prompt and answer vocabulary; it does not isolate an internal arithmetic or legend-reading defect. The joint adapter was trained on option digits, not numerical extraction. [Raw/scored answers](analysis/hpc-numerical-reading-v1/numerical-reading-41367688/answers.csv).
+
+<!-- BEGIN SAVED EXAMPLES -->
+### Representative saved inputs and outputs
+
+**Saved example — `field00` (development/source example).** Illustrative input and raw output, not an aggregate result or a selected success.
+
+> Read the numerical value at the CENTER of the red circular marker using the color legend. Each cell has exactly one of the six values labeled on the legend. Return only the numerical value, with no explanation. Ignore the marker outline color.
+
+| Condition | Actual input image(s) | Raw model output | Reference |
+|---|---|---|---|
+| full | <img src="experiments/numerical-reading-v1/images/field00-full.png" width="260" alt="Actual model input"> | base: <code>50</code><br>joint: <code>50</code> | 40 |
+| crop | <img src="experiments/numerical-reading-v1/images/field00-crop.png" width="260" alt="Actual model input"> | base: <code>40</code><br>joint: <code>60</code> | 40 |
+
+Source: [analysis/hpc-numerical-reading-v1/numerical-reading-41367688/responses.jsonl](analysis/hpc-numerical-reading-v1/numerical-reading-41367688/responses.jsonl)
+
+<!-- END SAVED EXAMPLES -->
+

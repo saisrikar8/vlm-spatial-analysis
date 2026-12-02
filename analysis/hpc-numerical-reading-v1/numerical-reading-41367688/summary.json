@@ -1,0 +1,426 @@
+{
+  "base": {
+    "full": {
+      "n": 24,
+      "correct": 2,
+      "valid": 24,
+      "accuracy": 0.08333333333333333,
+      "per_source": {
+        "synthetic-field-00": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-01": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-02": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-03": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-04": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-05": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-06": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-07": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-08": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-09": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-10": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-11": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-12": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-13": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-14": {
+          "n": 1,
+          "correct": 1
+        },
+        "synthetic-field-15": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-16": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-17": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-18": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-19": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-20": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-21": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-22": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-23": {
+          "n": 1,
+          "correct": 1
+        }
+      },
+      "mae_valid": 19.791666666666668
+    },
+    "crop": {
+      "n": 24,
+      "correct": 3,
+      "valid": 24,
+      "accuracy": 0.125,
+      "per_source": {
+        "synthetic-field-00": {
+          "n": 1,
+          "correct": 1
+        },
+        "synthetic-field-01": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-02": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-03": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-04": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-05": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-06": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-07": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-08": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-09": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-10": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-11": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-12": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-13": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-14": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-15": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-16": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-17": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-18": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-19": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-20": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-21": {
+          "n": 1,
+          "correct": 1
+        },
+        "synthetic-field-22": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-23": {
+          "n": 1,
+          "correct": 1
+        }
+      },
+      "mae_valid": 23.75
+    }
+  },
+  "joint": {
+    "full": {
+      "n": 24,
+      "correct": 4,
+      "valid": 24,
+      "accuracy": 0.16666666666666666,
+      "per_source": {
+        "synthetic-field-00": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-01": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-02": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-03": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-04": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-05": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-06": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-07": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-08": {
+          "n": 1,
+          "correct": 1
+        },
+        "synthetic-field-09": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-10": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-11": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-12": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-13": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-14": {
+          "n": 1,
+          "correct": 1
+        },
+        "synthetic-field-15": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-16": {
+          "n": 1,
+          "correct": 1
+        },
+        "synthetic-field-17": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-18": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-19": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-20": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-21": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-22": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-23": {
+          "n": 1,
+          "correct": 1
+        }
+      },
+      "mae_valid": 18.75
+    },
+    "crop": {
+      "n": 24,
+      "correct": 4,
+      "valid": 24,
+      "accuracy": 0.16666666666666666,
+      "per_source": {
+        "synthetic-field-00": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-01": {
+          "n": 1,
+          "correct": 1
+        },
+        "synthetic-field-02": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-03": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-04": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-05": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-06": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-07": {
+          "n": 1,
+          "correct": 1
+        },
+        "synthetic-field-08": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-09": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-10": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-11": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-12": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-13": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-14": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-15": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-16": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-17": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-18": {
+          "n": 1,
+          "correct": 1
+        },
+        "synthetic-field-19": {
+          "n": 1,
+          "correct": 1
+        },
+        "synthetic-field-20": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-21": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-22": {
+          "n": 1,
+          "correct": 0
+        },
+        "synthetic-field-23": {
+          "n": 1,
+          "correct": 0
+        }
+      },
+      "mae_valid": 25.0
+    }
+  }
+}
