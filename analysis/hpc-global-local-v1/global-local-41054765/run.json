@@ -1,0 +1,29 @@
+{
+  "status": "finished",
+  "manifest_sha256": "a3191747d2eec5da59d61fe6f5ed84588e7c3c2c05d6be79685a21cb12064ded",
+  "script_sha256": "7dd501d7eb7040510f6863f725423dd6883ecbb1c3fbeaf562a3780b90661e3e",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "prompt": "All supplied images depict the same marked map point and the same six numbered color choices. Which numbered swatch best matches the underlying map color at the CENTER of the circular marker? Use the available views together. Match the map color, not the marker outline or grid lines. Return only one digit from 1 to 6. Do not read numerical map values or report the grid cell.",
+  "generation": {
+    "do_sample": false,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 16,
+    "use_cache": true
+  },
+  "adapter_sha256": {
+    "adapter_config.json": "bc85ff1f15cd6260e3cf31d14041d0223bc4a731de13ce2558c46d1b4940718a",
+    "README.md": "d4aedd4733a6479163a2006859f5e39e0304e4fec4e09b6c0c70fc3d73949f34",
+    "adapter_model.safetensors": "860b7b0b51ecde93f50f71f6f0c5db332c3acaf89f3c984c0761362b8a667a2d"
+  },
+  "gpu": "NVIDIA A40",
+  "job_id": "41054765",
+  "packages": {
+    "torch": "2.14.1",
+    "transformers": "4.57.1",
+    "peft": "0.17.1",
+    "pillow": "12.3.0",
+    "accelerate": "1.15.0"
+  }
+}

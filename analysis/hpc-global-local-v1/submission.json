@@ -1,0 +1,7 @@
+{
+  "job_id": 41054765,
+  "status": "completed_verified_locally",
+  "snapshot": "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/global-local-v1",
+  "remote_output": "runs/global-local-41054765",
+  "calls": 200
+}

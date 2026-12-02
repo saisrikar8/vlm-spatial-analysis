@@ -415,6 +415,30 @@ Source: [analysis/hpc-trained-resolution-v1/trained-resolution-41050824/base/res
 
 <!-- END SAVED EXAMPLES -->
 
+## Step 10 — Global/local two-view input (completed)
+
+Job **41054765** evaluates the saved joint adapter on full map, crop, full+crop, and full+full controls. Same new prompt, same images and choices; no training. Two-image conditions have matched token budgets, distinguishing local detail from simply adding another image. 48 previously inspected test points plus two dev controls, 200 calls. Record accuracy, paired predictions, source-level counts, actual visual tokens, runtime and memory. This is an input baseline, not a new architecture or independent confirmation. All 200 responses downloaded and scoring reproduced locally. Test results: full 15/48 (31.25%), crop 27/48 (56.25%), full+crop 23/48 (47.92%), full twice 19/48 (39.58%). Full+crop did not outperform crop alone, so these results do not yet motivate learned global/local fusion. This new shared prompt differs from the training/evaluation prompt: the crop score fell from 43/48 in the earlier run to 27/48 here, a substantial prompt-sensitivity confound. Do not interpret this comparison as demonstrating an architecture limit. [Raw/scored answers](analysis/hpc-global-local-v1/global-local-41054765/answers.csv).
+
+[Script](scripts/global_local_comparison.py) · [Submission](analysis/hpc-global-local-v1/submission.json).
+
+<!-- BEGIN SAVED EXAMPLES -->
+### Representative saved inputs and outputs
+
+**Saved example — `source08-point00` (test).** Illustrative input and raw output, not an aggregate result or a selected success.
+
+> All supplied images depict the same marked map point and the same six numbered color choices. Which numbered swatch best matches the underlying map color at the CENTER of the circular marker? Use the available views together. Match the map color, not the marker outline or grid lines. Return only one digit from 1 to 6. Do not read numerical map values or report the grid cell.
+
+| Condition | Actual input image(s) | Raw model output | Reference |
+|---|---|---|---|
+| global_local | <img src="experiments/global-local-v1/images/source08-point00-full.png" width="260" alt="Actual model input"><br><img src="experiments/global-local-v1/images/source08-point00-crop.png" width="260" alt="Actual model input"> | model: <code>5</code> | 5 |
+| full_twice | <img src="experiments/global-local-v1/images/source08-point00-full.png" width="260" alt="Actual model input"><br><img src="experiments/global-local-v1/images/source08-point00-full.png" width="260" alt="Actual model input"> | model: <code>3</code> | 5 |
+| full | <img src="experiments/global-local-v1/images/source08-point00-full.png" width="260" alt="Actual model input"> | model: <code>3</code> | 5 |
+| crop | <img src="experiments/global-local-v1/images/source08-point00-crop.png" width="260" alt="Actual model input"> | model: <code>5</code> | 5 |
+
+Source: [analysis/hpc-global-local-v1/global-local-41054765/responses.jsonl](analysis/hpc-global-local-v1/global-local-41054765/responses.jsonl)
+
+<!-- END SAVED EXAMPLES -->
+
 ## Repository artifacts
 
 Experiment scripts, frozen diagnostic/training inputs, raw model responses, training logs, scores and chart scripts are versioned. Large model-weight files (`*.safetensors`, `*.pt`, `*.pth`) and archived bundles are kept locally/HPC and excluded from Git. Links to saved adapter paths above describe local artifacts; adapter configuration and recorded weight hashes remain available in the run folders for provenance. The Git repository does not contain the trained weight files.
