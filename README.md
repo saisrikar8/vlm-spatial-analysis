@@ -1011,3 +1011,50 @@ These were chosen in advance by index, not for their outcome: the first developm
 
 In the steps column, line breaks are shown as " / ".
 
+## Continuous-value development set 2 — job 41624999 (completed)
+
+**November 20, 2026.** The diagnostic used two maps whose points were nearly all at the dark end of the colorbar, so it could not settle whether the 5× crop with the position prompt really works. This run repeats the question on many more maps, still development only:
+
+- **Maps:** 163 ILAMB global mean-state maps from 41 catalog source groups that continuous-value-v1 never used, up to 4 per group (seeded model shuffle). 21 site-based groups (FLUXNET2015, WRMC.BSRN) have no 2-D grid and were excluded automatically. The held-out v1 groups are excluded by construction. Rendering matches v1 pixel for pixel.
+- **Points:** up to 2 land points per colorbar fifth per map: 1,479 points, spread [324, 318, 310, 293, 234] across the fifths.
+- **Calls:** full-value, full-position, scale5-value and scale5-position on every point, plus patch-position on 5 plain-color patches per map. 6,731 calls in total.
+- **Scoring fixed before running:** invalid answers count as an error of 1.0. Each source group is compared against its own best constant answer (the group's median true position). A condition **tracks the target** if the median group Spearman is at least 0.5 and its MAE beats that best constant. The protocol's decision table says which single condition, if any, goes on to a frozen run on the 380 held-out points.
+
+All 9 script, launcher and manifest hashes and all 6,731 image hashes were verified on HPC before submission. The job completed in 50m20s. Validation: 6,731/6,731 unique IDs, all responses ok, all at 616 visual tokens; the 5 downloaded files match the HPC sha256; the local rescore is byte-identical to the HPC summary and answers.
+
+**Results** (41 source groups weighted equally; brackets are source-group bootstrap 95% intervals):
+
+| Condition | Median group Spearman | Groups ρ ≥ 0.5 | Position MAE | Best-constant MAE | MAE − best constant | Tracks |
+|---|---|---|---|---|---|---|
+| full-value | −0.01 [−0.07, 0.10] | 0% | 0.272 [0.260, 0.285] | 0.232 | +0.028 to +0.052 | no |
+| full-position | −0.10 [−0.19, −0.01] | 0% | 0.315 [0.296, 0.333] | 0.232 | +0.065 to +0.100 | no |
+| scale5-value | 0.05 [0.00, 0.07] | 0% | 0.240 [0.235, 0.245] | 0.232 | +0.002 to +0.013 | no |
+| **scale5-position** | **0.64 [0.57, 0.74]** | 68% | **0.181 [0.168, 0.194]** | 0.232 | −0.062 to −0.040 | **yes** |
+| patch-position | 0.94 [0.93, 0.96] | 100% | 0.101 [0.096, 0.107] | 0.240 | −0.144 to −0.133 | yes |
+
+All answers were valid numbers. On-tick answers: full-value 1,320/1,479, scale5-value 1,435/1,479, scale5-position 496/1,479.
+
+![Dev2 position MAE](analysis/hpc-continuous-value-dev2-v1/dev2_position_mae.png)
+
+![Dev2 median answer by true colorbar fifth](analysis/hpc-continuous-value-dev2-v1/dev2_answer_by_fifth.png)
+
+Median answered position by true colorbar fifth (MAE in parentheses):
+
+| Condition | 0–0.2 | 0.2–0.4 | 0.4–0.6 | 0.6–0.8 | 0.8–1 |
+|---|---|---|---|---|---|
+| scale5-position | 0.25 (0.153) | 0.35 (0.126) | 0.45 (0.110) | 0.45 (0.226) | 0.50 (0.350) |
+| full-position | 0.69 (0.471) | 0.45 (0.281) | 0.45 (0.211) | 0.45 (0.250) | 0.50 (0.363) |
+| patch-position | 0.05 (0.078) | 0.45 (0.156) | 0.50 (0.080) | 0.60 (0.120) | 0.85 (0.071) |
+
+**What this shows.**
+- The two-map diagnostic's pattern holds on 163 maps. Plain colors are read along the whole colorbar. On the full map, neither prompt tracks the marked pixel. The value prompt mostly returns a tick label, and on the 5× crop it returns the middle tick almost every time.
+- The 5× crop with the position prompt passes the pre-set rule on its own row: median ρ 0.64, and its MAE beats the best constant across the whole bootstrap interval.
+- Its answers rise with the true position but are compressed: the median answer never goes above 0.5, so the brightest fifth is underestimated by 0.35 on average. The patch control reaches 0.85 there, so the compression is not in reading the colorbar alone.
+- Six groups have ρ below 0.35 on scale5-position. The weakest are surface net longwave radiation (GEWEX.SRB), evaporative fraction (FLUXCOM) and albedo (CERES).
+
+**Reading against the decision table.** "scale5-position tracks" → freeze the 5× crop with the position prompt, write a held-out protocol, and run it once on the 380 v1 held-out points, converting position to value with the colorbar limits. No held-out run has been prepared or submitted yet.
+
+**Not decided by this run.** Whether the compression toward the middle can be fixed without tuning on held-out data. How values convert under v1's uniformly sampled points: they cluster at the dark end, where scale5-position is most accurate. Nothing about internal mechanisms.
+
+[Protocol](docs/continuous-value-dev2-protocol.md) · [Script](scripts/continuous_value_dev2.py) · [Map download](scripts/fetch_dev2_maps.py) · [Launcher](slurm/run_continuous_value_dev2.sbatch) · [Submission record](analysis/hpc-continuous-value-dev2-v1/submission.json) · [Run outputs](analysis/hpc-continuous-value-dev2-v1/continuous-value-dev2-41624999) · [Plot script](scripts/plot_continuous_value_dev2.py)
+

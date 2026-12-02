@@ -1,0 +1,36 @@
+{
+  "job_id": "41624999",
+  "submitted": "2026-11-20",
+  "submitted_by": "Claude Code (user-approved)",
+  "status": "completed",
+  "last_observed_state": "COMPLETED 2026-11-20T10:00:29 (elapsed 00:50:20)",
+  "protocol": "docs/continuous-value-dev2-protocol.md",
+  "expected_calls": 6731,
+  "selection": "development only: 163 maps from 41 ILAMB source groups not used in continuous-value-v1; up to 2 points per colorbar fifth per map (1,479 points); 5 plain-color patches per map (815); no held-out points",
+  "conditions": [
+    "full-value",
+    "full-position",
+    "scale5-value",
+    "scale5-position",
+    "patch-position"
+  ],
+  "snapshot": "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/continuous-value-dev2-v1",
+  "output": "runs/continuous-value-dev2-41624999",
+  "log": "logs/continuous-value-dev2-41624999.out",
+  "launcher": "slurm/run_continuous_value_dev2.sbatch",
+  "resources": "fc_keenan, savio3_gpu, a40_gpu3_normal, gpu:A40:1, 8 CPUs, 3 hours",
+  "sha256": {
+    "scripts/continuous_value_dev2.py": "cb9f34aebd63928891691b86211d96ddf04e139f998654d94a870497c960122f",
+    "scripts/continuous_value_diagnostic.py": "2c85cf19f237d16484d2dedf34183c80367259dd376987a36e801685871d57a9",
+    "scripts/continuous_value.py": "ba46aa00a8970a64819498765d60dc9b95d7e02a6ceaa0b0853da516899282eb",
+    "scripts/color_matching.py": "ce1ff86491cf949c4ada33eeb46ddc2c0e8e936219aac7693cdffbaf2c11aec1",
+    "scripts/resolution_color_matching.py": "7e42ef660e3c33669ec9be68f3a9f0150dac10d6e9cdf3bdafabdd24d1376f32",
+    "scripts/plain_patch_matching.py": "eb01dbace89ec4ac48f1fc2a0b67575038c6e27ba8196b33a7e1cfa7b626bead",
+    "slurm/run_continuous_value_dev2.sbatch": "9419554702a48e8ca698e06a4ba12062b4cde6a683637c336362e3ed50112b46",
+    "data/ilamb-dev2/manifest.json": "72808d9ac487a6bbc202fcdef7b46d07dacc43ac3287ed8bd46144f9bc5643af",
+    "experiments/continuous-value-dev2/manifest.json": "eca02384702019f7bf67e203284f30ba5c93cd82f078ac66607d6a08fadab39b"
+  },
+  "snapshot_checks": "All 9 hashes above match local copies (sha256sum -c on HPC); all 6731 manifest image hashes verified on HPC before submission.",
+  "local_copy": "analysis/hpc-continuous-value-dev2-v1/continuous-value-dev2-41624999",
+  "validation": "6731/6731 unique manifest IDs, all status ok, 616 visual tokens; script/manifest hashes match run.json; 5 files match HPC sha256; local rescore byte-identical to HPC summary.json and answers.csv"
+}

@@ -1,0 +1,1777 @@
+{
+  "full-value": {
+    "n": 1479,
+    "valid": 1479,
+    "groups_n": 41,
+    "median_group_spearman": -0.006603678273737947,
+    "median_group_spearman_ci": [
+      -0.06863477780363963,
+      0.09712171427134585
+    ],
+    "share_groups_spearman_ge_05": 0.0,
+    "groups_spearman_undefined": 0,
+    "position_mae": 0.2722876000602996,
+    "position_mae_ci": [
+      0.260458513779213,
+      0.28458032125503196
+    ],
+    "midpoint_constant_mae": 0.2427455258537681,
+    "best_constant_mae": 0.23243336099338238,
+    "mae_minus_best_constant_ci": [
+      0.028186711389381693,
+      0.05201431120624925
+    ],
+    "tracks_target": false,
+    "on_tick": 1320,
+    "groups": {
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/ESACCI/ESACCI.html": {
+        "n": 39,
+        "valid": 39,
+        "spearman": -0.12883935006161384,
+        "position_mae": 0.3043830785084921,
+        "midpoint_constant_mae": 0.25285367865178904,
+        "best_constant_mae": 0.24909003071108698
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/NBCD2000/NBCD2000.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.1667324247983637,
+        "position_mae": 0.3043615594934165,
+        "midpoint_constant_mae": 0.26567073191413826,
+        "best_constant_mae": 0.26567073191413826
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Thurner/Thurner.html": {
+        "n": 38,
+        "valid": 38,
+        "spearman": 0.1810809183988453,
+        "position_mae": 0.2643148637246928,
+        "midpoint_constant_mae": 0.24358634509691088,
+        "best_constant_mae": 0.23576912272953823
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.09121489624727049,
+        "position_mae": 0.30008707565007436,
+        "midpoint_constant_mae": 0.266589039983004,
+        "best_constant_mae": 0.266589039983004
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/BurnedArea/GFED4.1S/GFED4.1S.html": {
+        "n": 26,
+        "valid": 26,
+        "spearman": 0.09712171427134585,
+        "position_mae": 0.25064818438829994,
+        "midpoint_constant_mae": 0.24129742889689287,
+        "best_constant_mae": 0.22873131752967887
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/EcosystemRespiration/FLUXCOM/FLUXCOM.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.07930277789342255,
+        "position_mae": 0.2885858645512872,
+        "midpoint_constant_mae": 0.2722811864683122,
+        "best_constant_mae": 0.27059794002550996
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html": {
+        "n": 39,
+        "valid": 39,
+        "spearman": -0.08563712643664596,
+        "position_mae": 0.2797062753347423,
+        "midpoint_constant_mae": 0.2549812832798625,
+        "best_constant_mae": 0.2526478182513644
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/WECANN/WECANN.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.06978019468397052,
+        "position_mae": 0.2483800417812825,
+        "midpoint_constant_mae": 0.24359778274954055,
+        "best_constant_mae": 0.24359778274954055
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/LeafAreaIndex/AVH15C1/AVH15C1.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.12745160496552807,
+        "position_mae": 0.2753112125302695,
+        "midpoint_constant_mae": 0.2503858388196484,
+        "best_constant_mae": 0.2503858388196484
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/LeafAreaIndex/AVHRR/AVHRR.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.018660714805506396,
+        "position_mae": 0.25114030636544804,
+        "midpoint_constant_mae": 0.2424375549028672,
+        "best_constant_mae": 0.24215109466435256
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/LeafAreaIndex/MODIS/MODIS.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.0009515717053206024,
+        "position_mae": 0.26919650574378984,
+        "midpoint_constant_mae": 0.26276475923838,
+        "best_constant_mae": 0.25762458807026045
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/NitrogenFixation/Davies-Barnard/Davies-Barnard.html": {
+        "n": 38,
+        "valid": 38,
+        "spearman": 0.2256347430074068,
+        "position_mae": 0.22875324696883237,
+        "midpoint_constant_mae": 0.2445430430243136,
+        "best_constant_mae": 0.24113687885838422
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/SoilCarbon/HWSD/HWSD.html": {
+        "n": 25,
+        "valid": 25,
+        "spearman": -0.1263682972144537,
+        "position_mae": 0.3725760447622849,
+        "midpoint_constant_mae": 0.2849899434175503,
+        "best_constant_mae": 0.25911521175570207
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/SoilCarbon/NCSCDV22/NCSCDV22.html": {
+        "n": 25,
+        "valid": 25,
+        "spearman": -0.1649791504206732,
+        "position_mae": 0.3059022109154097,
+        "midpoint_constant_mae": 0.25228698265813804,
+        "best_constant_mae": 0.21421152378275826
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalMaxTemperature/CRU4.02/CRU4.02.html": {
+        "n": 38,
+        "valid": 38,
+        "spearman": -0.006603678273737947,
+        "position_mae": 0.2623835853876868,
+        "midpoint_constant_mae": 0.23761313139529708,
+        "best_constant_mae": 0.23076516587914242
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalMinTemperature/CRU4.02/CRU4.02.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.250242275111131,
+        "position_mae": 0.259052858406052,
+        "midpoint_constant_mae": 0.22834590583746806,
+        "best_constant_mae": 0.21823233123248625
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/CLASS/CLASS.html": {
+        "n": 26,
+        "valid": 26,
+        "spearman": -0.33993639680727683,
+        "position_mae": 0.3047679058176546,
+        "midpoint_constant_mae": 0.239829183371885,
+        "best_constant_mae": 0.18500685546370074
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/GPCPv2.3/GPCPv2.3.html": {
+        "n": 30,
+        "valid": 30,
+        "spearman": 0.10335096309879688,
+        "position_mae": 0.2564394646795406,
+        "midpoint_constant_mae": 0.24052331776871677,
+        "best_constant_mae": 0.21972848606065853
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceAirTemperature/CRU4.02/CRU4.02.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.10396777590439074,
+        "position_mae": 0.2652462953493728,
+        "midpoint_constant_mae": 0.24300426588109492,
+        "best_constant_mae": 0.24054301228732827
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.06863477780363963,
+        "position_mae": 0.28095479883735414,
+        "midpoint_constant_mae": 0.2401156544206172,
+        "best_constant_mae": 0.24011196320144815
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/FLUXCOM/FLUXCOM.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.09860383245163447,
+        "position_mae": 0.3153052871666109,
+        "midpoint_constant_mae": 0.23842962769776457,
+        "best_constant_mae": 0.23842962769776457
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/GLEAMv3.3a/GLEAMv3.3a.html": {
+        "n": 29,
+        "valid": 29,
+        "spearman": 0.09687577591647532,
+        "position_mae": 0.21035908277461876,
+        "midpoint_constant_mae": 0.21869423176146174,
+        "best_constant_mae": 0.1897308981452048
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/MODIS/MODIS.html": {
+        "n": 33,
+        "valid": 33,
+        "spearman": 0.08254364388778386,
+        "position_mae": 0.23488586760913904,
+        "midpoint_constant_mae": 0.22233625958670566,
+        "best_constant_mae": 0.199896477298476
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html": {
+        "n": 32,
+        "valid": 32,
+        "spearman": 0.07305077547314728,
+        "position_mae": 0.23537193526350955,
+        "midpoint_constant_mae": 0.21739726627446435,
+        "best_constant_mae": 0.20051330703200684
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/FLUXCOM/FLUXCOM.html": {
+        "n": 34,
+        "valid": 34,
+        "spearman": -0.503799512629651,
+        "position_mae": 0.3332416970894552,
+        "midpoint_constant_mae": 0.2234672360396107,
+        "best_constant_mae": 0.21058042901836468
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/WECANN/WECANN.html": {
+        "n": 30,
+        "valid": 30,
+        "spearman": -0.05927507540314418,
+        "position_mae": 0.23044321248018193,
+        "midpoint_constant_mae": 0.20511873668680075,
+        "best_constant_mae": 0.18430167934570998
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/Dai/Dai.html": {
+        "n": 37,
+        "valid": 37,
+        "spearman": -0.015742491290846605,
+        "position_mae": 0.2758394544149264,
+        "midpoint_constant_mae": 0.24591605932227023,
+        "best_constant_mae": 0.24419857593407876
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/LORA/LORA.html": {
+        "n": 26,
+        "valid": 26,
+        "spearman": 0.1409397284719648,
+        "position_mae": 0.2754439002638437,
+        "midpoint_constant_mae": 0.24851050352922768,
+        "best_constant_mae": 0.20497035475494046
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/CLASS/CLASS.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.2700233385174753,
+        "position_mae": 0.20530791821161992,
+        "midpoint_constant_mae": 0.22301732927872403,
+        "best_constant_mae": 0.22301732927872403
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXCOM/FLUXCOM.html": {
+        "n": 39,
+        "valid": 39,
+        "spearman": 0.2917933362018596,
+        "position_mae": 0.21454538308430965,
+        "midpoint_constant_mae": 0.2182212298379365,
+        "best_constant_mae": 0.2159990990334695
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SnowWaterEquivalent/CanSISE/CanSISE.html": {
+        "n": 21,
+        "valid": 21,
+        "spearman": -0.090831406541888,
+        "position_mae": 0.35089943476046653,
+        "midpoint_constant_mae": 0.27256244649778444,
+        "best_constant_mae": 0.21194660130206816
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.15296701427766268,
+        "position_mae": 0.2599555725615133,
+        "midpoint_constant_mae": 0.24230454540314017,
+        "best_constant_mae": 0.24138256778083073
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/TerrestrialWaterStorageAnomaly/GRACE/GRACE.html": {
+        "n": 37,
+        "valid": 37,
+        "spearman": 0.12003609864246027,
+        "position_mae": 0.2622282631167227,
+        "midpoint_constant_mae": 0.26683213762534197,
+        "best_constant_mae": 0.26540152650647864
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/Albedo/CERESed4.1/CERESed4.1.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.19880518942040457,
+        "position_mae": 0.24267053356611354,
+        "midpoint_constant_mae": 0.23877998558071747,
+        "best_constant_mae": 0.23374755621211366
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetLWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.012388697553623687,
+        "position_mae": 0.3571747106196899,
+        "midpoint_constant_mae": 0.23723312423247944,
+        "best_constant_mae": 0.23679413994759185
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/CLASS/CLASS.html": {
+        "n": 38,
+        "valid": 38,
+        "spearman": -0.018816963306732368,
+        "position_mae": 0.2795787720319728,
+        "midpoint_constant_mae": 0.22675504487987685,
+        "best_constant_mae": 0.22476665127978818
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetSWRadiation/CERESed4.1/CERESed4.1.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.2901063900719627,
+        "position_mae": 0.24553012282496645,
+        "midpoint_constant_mae": 0.24721720113407594,
+        "best_constant_mae": 0.24721720113407594
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetSWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.1772738486132531,
+        "position_mae": 0.3009486786619856,
+        "midpoint_constant_mae": 0.24396387959494964,
+        "best_constant_mae": 0.24266829404011414
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.2583543429090264,
+        "position_mae": 0.2860449199642958,
+        "midpoint_constant_mae": 0.22253441778946947,
+        "best_constant_mae": 0.21787821571724986
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/CERESed4.1/CERESed4.1.html": {
+        "n": 39,
+        "valid": 39,
+        "spearman": 0.1311449008076666,
+        "position_mae": 0.25351221744050995,
+        "midpoint_constant_mae": 0.24008482422287444,
+        "best_constant_mae": 0.2393091903959113
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.4470973268459511,
+        "position_mae": 0.22231325936984722,
+        "midpoint_constant_mae": 0.24549341525238777,
+        "best_constant_mae": 0.24531134490398626
+      }
+    }
+  },
+  "full-position": {
+    "n": 1479,
+    "valid": 1479,
+    "groups_n": 41,
+    "median_group_spearman": -0.09967383019452665,
+    "median_group_spearman_ci": [
+      -0.1903865459536464,
+      -0.013202323813504764
+    ],
+    "share_groups_spearman_ge_05": 0.0,
+    "groups_spearman_undefined": 0,
+    "position_mae": 0.314518158858438,
+    "position_mae_ci": [
+      0.29643945571829605,
+      0.3332644040042868
+    ],
+    "midpoint_constant_mae": 0.2427455258537681,
+    "best_constant_mae": 0.23243336099338238,
+    "mae_minus_best_constant_ci": [
+      0.06451848951540978,
+      0.09989843884617176
+    ],
+    "tracks_target": false,
+    "on_tick": 691,
+    "groups": {
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/ESACCI/ESACCI.html": {
+        "n": 39,
+        "valid": 39,
+        "spearman": -0.28838309045803595,
+        "position_mae": 0.37444075880765826,
+        "midpoint_constant_mae": 0.25285367865178904,
+        "best_constant_mae": 0.24909003071108698
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/NBCD2000/NBCD2000.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.19774935167637214,
+        "position_mae": 0.4246620248809634,
+        "midpoint_constant_mae": 0.26567073191413826,
+        "best_constant_mae": 0.26567073191413826
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Thurner/Thurner.html": {
+        "n": 38,
+        "valid": 38,
+        "spearman": -0.061549882069008764,
+        "position_mae": 0.34626761546621987,
+        "midpoint_constant_mae": 0.24358634509691088,
+        "best_constant_mae": 0.23576912272953823
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.21996335422381155,
+        "position_mae": 0.43861434951745354,
+        "midpoint_constant_mae": 0.266589039983004,
+        "best_constant_mae": 0.266589039983004
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/BurnedArea/GFED4.1S/GFED4.1S.html": {
+        "n": 26,
+        "valid": 26,
+        "spearman": -0.037356318691480796,
+        "position_mae": 0.25275820139925087,
+        "midpoint_constant_mae": 0.24129742889689287,
+        "best_constant_mae": 0.22873131752967887
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/EcosystemRespiration/FLUXCOM/FLUXCOM.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.13355431116918684,
+        "position_mae": 0.27780695512275305,
+        "midpoint_constant_mae": 0.2722811864683122,
+        "best_constant_mae": 0.27059794002550996
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html": {
+        "n": 39,
+        "valid": 39,
+        "spearman": 0.005398448355956958,
+        "position_mae": 0.31460412626741413,
+        "midpoint_constant_mae": 0.2549812832798625,
+        "best_constant_mae": 0.2526478182513644
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/WECANN/WECANN.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.06800128543962672,
+        "position_mae": 0.27432979220296866,
+        "midpoint_constant_mae": 0.24359778274954055,
+        "best_constant_mae": 0.24359778274954055
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/LeafAreaIndex/AVH15C1/AVH15C1.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.30883224438901,
+        "position_mae": 0.3365650915468976,
+        "midpoint_constant_mae": 0.2503858388196484,
+        "best_constant_mae": 0.2503858388196484
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/LeafAreaIndex/AVHRR/AVHRR.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.05766112300687063,
+        "position_mae": 0.2553912850764159,
+        "midpoint_constant_mae": 0.2424375549028672,
+        "best_constant_mae": 0.24215109466435256
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/LeafAreaIndex/MODIS/MODIS.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.20025283964962684,
+        "position_mae": 0.2564120780813583,
+        "midpoint_constant_mae": 0.26276475923838,
+        "best_constant_mae": 0.25762458807026045
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/NitrogenFixation/Davies-Barnard/Davies-Barnard.html": {
+        "n": 38,
+        "valid": 38,
+        "spearman": 0.23826312631972876,
+        "position_mae": 0.2564080883409167,
+        "midpoint_constant_mae": 0.2445430430243136,
+        "best_constant_mae": 0.24113687885838422
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/SoilCarbon/HWSD/HWSD.html": {
+        "n": 25,
+        "valid": 25,
+        "spearman": -0.09967383019452665,
+        "position_mae": 0.3496601249292907,
+        "midpoint_constant_mae": 0.2849899434175503,
+        "best_constant_mae": 0.25911521175570207
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/SoilCarbon/NCSCDV22/NCSCDV22.html": {
+        "n": 25,
+        "valid": 25,
+        "spearman": -0.013202323813504764,
+        "position_mae": 0.34266006693213824,
+        "midpoint_constant_mae": 0.25228698265813804,
+        "best_constant_mae": 0.21421152378275826
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalMaxTemperature/CRU4.02/CRU4.02.html": {
+        "n": 38,
+        "valid": 38,
+        "spearman": -0.7801490780917157,
+        "position_mae": 0.4148514829777271,
+        "midpoint_constant_mae": 0.23761313139529708,
+        "best_constant_mae": 0.23076516587914242
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalMinTemperature/CRU4.02/CRU4.02.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.47306917790775843,
+        "position_mae": 0.3863308118332429,
+        "midpoint_constant_mae": 0.22834590583746806,
+        "best_constant_mae": 0.21823233123248625
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/CLASS/CLASS.html": {
+        "n": 26,
+        "valid": 26,
+        "spearman": -0.29688989348982076,
+        "position_mae": 0.3694151854324045,
+        "midpoint_constant_mae": 0.239829183371885,
+        "best_constant_mae": 0.18500685546370074
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/GPCPv2.3/GPCPv2.3.html": {
+        "n": 30,
+        "valid": 30,
+        "spearman": 0.2242092426323391,
+        "position_mae": 0.266496439201535,
+        "midpoint_constant_mae": 0.24052331776871677,
+        "best_constant_mae": 0.21972848606065853
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceAirTemperature/CRU4.02/CRU4.02.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.45254328520734316,
+        "position_mae": 0.36862231820253055,
+        "midpoint_constant_mae": 0.24300426588109492,
+        "best_constant_mae": 0.24054301228732827
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.5579256172603313,
+        "position_mae": 0.369489859895584,
+        "midpoint_constant_mae": 0.2401156544206172,
+        "best_constant_mae": 0.24011196320144815
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/FLUXCOM/FLUXCOM.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.17217632080938278,
+        "position_mae": 0.32070146207155675,
+        "midpoint_constant_mae": 0.23842962769776457,
+        "best_constant_mae": 0.23842962769776457
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/GLEAMv3.3a/GLEAMv3.3a.html": {
+        "n": 29,
+        "valid": 29,
+        "spearman": -0.09981285354075371,
+        "position_mae": 0.20571065647744058,
+        "midpoint_constant_mae": 0.21869423176146174,
+        "best_constant_mae": 0.1897308981452048
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/MODIS/MODIS.html": {
+        "n": 33,
+        "valid": 33,
+        "spearman": -0.2702321852847993,
+        "position_mae": 0.23828276853226574,
+        "midpoint_constant_mae": 0.22233625958670566,
+        "best_constant_mae": 0.199896477298476
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html": {
+        "n": 32,
+        "valid": 32,
+        "spearman": -0.05852075951075388,
+        "position_mae": 0.27095587309796576,
+        "midpoint_constant_mae": 0.21739726627446435,
+        "best_constant_mae": 0.20051330703200684
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/FLUXCOM/FLUXCOM.html": {
+        "n": 34,
+        "valid": 34,
+        "spearman": -0.6184778682116164,
+        "position_mae": 0.37469616096694286,
+        "midpoint_constant_mae": 0.2234672360396107,
+        "best_constant_mae": 0.21058042901836468
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/WECANN/WECANN.html": {
+        "n": 30,
+        "valid": 30,
+        "spearman": -0.1903865459536464,
+        "position_mae": 0.25786211939579706,
+        "midpoint_constant_mae": 0.20511873668680075,
+        "best_constant_mae": 0.18430167934570998
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/Dai/Dai.html": {
+        "n": 37,
+        "valid": 37,
+        "spearman": -0.12103909388972343,
+        "position_mae": 0.4083244080305969,
+        "midpoint_constant_mae": 0.24591605932227023,
+        "best_constant_mae": 0.24419857593407876
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/LORA/LORA.html": {
+        "n": 26,
+        "valid": 26,
+        "spearman": -0.11978599461831108,
+        "position_mae": 0.277747366611215,
+        "midpoint_constant_mae": 0.24851050352922768,
+        "best_constant_mae": 0.20497035475494046
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/CLASS/CLASS.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.021211715788239615,
+        "position_mae": 0.2650486165306912,
+        "midpoint_constant_mae": 0.22301732927872403,
+        "best_constant_mae": 0.22301732927872403
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXCOM/FLUXCOM.html": {
+        "n": 39,
+        "valid": 39,
+        "spearman": 0.2195983888557339,
+        "position_mae": 0.23335491320858076,
+        "midpoint_constant_mae": 0.2182212298379365,
+        "best_constant_mae": 0.2159990990334695
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SnowWaterEquivalent/CanSISE/CanSISE.html": {
+        "n": 21,
+        "valid": 21,
+        "spearman": -0.13063905797077785,
+        "position_mae": 0.3808215828829314,
+        "midpoint_constant_mae": 0.27256244649778444,
+        "best_constant_mae": 0.21194660130206816
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.2588204841300905,
+        "position_mae": 0.26095218561618355,
+        "midpoint_constant_mae": 0.24230454540314017,
+        "best_constant_mae": 0.24138256778083073
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/TerrestrialWaterStorageAnomaly/GRACE/GRACE.html": {
+        "n": 37,
+        "valid": 37,
+        "spearman": -0.3050534741523298,
+        "position_mae": 0.3852824240193,
+        "midpoint_constant_mae": 0.26683213762534197,
+        "best_constant_mae": 0.26540152650647864
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/Albedo/CERESed4.1/CERESed4.1.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.24798781074194656,
+        "position_mae": 0.2169055807789033,
+        "midpoint_constant_mae": 0.23877998558071747,
+        "best_constant_mae": 0.23374755621211366
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetLWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.07019517802591481,
+        "position_mae": 0.36314033009219526,
+        "midpoint_constant_mae": 0.23723312423247944,
+        "best_constant_mae": 0.23679413994759185
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/CLASS/CLASS.html": {
+        "n": 38,
+        "valid": 38,
+        "spearman": -0.2761481813372131,
+        "position_mae": 0.3013408574213935,
+        "midpoint_constant_mae": 0.22675504487987685,
+        "best_constant_mae": 0.22476665127978818
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetSWRadiation/CERESed4.1/CERESed4.1.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.08082378391056953,
+        "position_mae": 0.2601307243367705,
+        "midpoint_constant_mae": 0.24721720113407594,
+        "best_constant_mae": 0.24721720113407594
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetSWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.04074048632479086,
+        "position_mae": 0.2948828268103627,
+        "midpoint_constant_mae": 0.24396387959494964,
+        "best_constant_mae": 0.24266829404011414
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.5857745307607464,
+        "position_mae": 0.3596049465807334,
+        "midpoint_constant_mae": 0.22253441778946947,
+        "best_constant_mae": 0.21787821571724986
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/CERESed4.1/CERESed4.1.html": {
+        "n": 39,
+        "valid": 39,
+        "spearman": 0.1389727275681831,
+        "position_mae": 0.2819135241074689,
+        "midpoint_constant_mae": 0.24008482422287444,
+        "best_constant_mae": 0.2393091903959113
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.42034232520650683,
+        "position_mae": 0.261798529511937,
+        "midpoint_constant_mae": 0.24549341525238777,
+        "best_constant_mae": 0.24531134490398626
+      }
+    }
+  },
+  "scale5-value": {
+    "n": 1479,
+    "valid": 1479,
+    "groups_n": 41,
+    "median_group_spearman": 0.04773900643471484,
+    "median_group_spearman_ci": [
+      0.0,
+      0.07203463983698385
+    ],
+    "share_groups_spearman_ge_05": 0.0,
+    "groups_spearman_undefined": 0,
+    "position_mae": 0.23983426338427216,
+    "position_mae_ci": [
+      0.2350276537064872,
+      0.24480511970658164
+    ],
+    "midpoint_constant_mae": 0.2427455258537681,
+    "best_constant_mae": 0.23243336099338238,
+    "mae_minus_best_constant_ci": [
+      0.0024571616402920588,
+      0.013079035584289044
+    ],
+    "tracks_target": false,
+    "on_tick": 1435,
+    "groups": {
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/ESACCI/ESACCI.html": {
+        "n": 39,
+        "valid": 39,
+        "spearman": 0.07203463983698385,
+        "position_mae": 0.24418537727829193,
+        "midpoint_constant_mae": 0.25285367865178904,
+        "best_constant_mae": 0.24909003071108698
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/NBCD2000/NBCD2000.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.3590282226922381,
+        "position_mae": 0.25723521639466795,
+        "midpoint_constant_mae": 0.26567073191413826,
+        "best_constant_mae": 0.26567073191413826
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Thurner/Thurner.html": {
+        "n": 38,
+        "valid": 38,
+        "spearman": 0.38824937498018924,
+        "position_mae": 0.2311369655470187,
+        "midpoint_constant_mae": 0.24358634509691088,
+        "best_constant_mae": 0.23576912272953823
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.3393414621465377,
+        "position_mae": 0.25893160449800023,
+        "midpoint_constant_mae": 0.266589039983004,
+        "best_constant_mae": 0.266589039983004
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/BurnedArea/GFED4.1S/GFED4.1S.html": {
+        "n": 26,
+        "valid": 26,
+        "spearman": 0.0,
+        "position_mae": 0.24122995743809858,
+        "midpoint_constant_mae": 0.24129742889689287,
+        "best_constant_mae": 0.22873131752967887
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/EcosystemRespiration/FLUXCOM/FLUXCOM.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.19626356739923428,
+        "position_mae": 0.25908427106760057,
+        "midpoint_constant_mae": 0.2722811864683122,
+        "best_constant_mae": 0.27059794002550996
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html": {
+        "n": 39,
+        "valid": 39,
+        "spearman": -0.051219837659137644,
+        "position_mae": 0.24862074250826097,
+        "midpoint_constant_mae": 0.2549812832798625,
+        "best_constant_mae": 0.2526478182513644
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/WECANN/WECANN.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.12620879029096677,
+        "position_mae": 0.23735361127538757,
+        "midpoint_constant_mae": 0.24359778274954055,
+        "best_constant_mae": 0.24359778274954055
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/LeafAreaIndex/AVH15C1/AVH15C1.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.02908375253735555,
+        "position_mae": 0.2503584384889301,
+        "midpoint_constant_mae": 0.2503858388196484,
+        "best_constant_mae": 0.2503858388196484
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/LeafAreaIndex/AVHRR/AVHRR.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.001937097110565149,
+        "position_mae": 0.2424761679095737,
+        "midpoint_constant_mae": 0.2424375549028672,
+        "best_constant_mae": 0.24215109466435256
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/LeafAreaIndex/MODIS/MODIS.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.13133058652788962,
+        "position_mae": 0.25859423567359274,
+        "midpoint_constant_mae": 0.26276475923838,
+        "best_constant_mae": 0.25762458807026045
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/NitrogenFixation/Davies-Barnard/Davies-Barnard.html": {
+        "n": 38,
+        "valid": 38,
+        "spearman": 0.10738341904768678,
+        "position_mae": 0.2439735124807334,
+        "midpoint_constant_mae": 0.2445430430243136,
+        "best_constant_mae": 0.24113687885838422
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/SoilCarbon/HWSD/HWSD.html": {
+        "n": 25,
+        "valid": 25,
+        "spearman": 0.32695138272734314,
+        "position_mae": 0.28372839871590766,
+        "midpoint_constant_mae": 0.2849899434175503,
+        "best_constant_mae": 0.25911521175570207
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/SoilCarbon/NCSCDV22/NCSCDV22.html": {
+        "n": 25,
+        "valid": 25,
+        "spearman": -0.06951108268487105,
+        "position_mae": 0.25006443121826133,
+        "midpoint_constant_mae": 0.25228698265813804,
+        "best_constant_mae": 0.21421152378275826
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalMaxTemperature/CRU4.02/CRU4.02.html": {
+        "n": 38,
+        "valid": 38,
+        "spearman": 0.31391112739725363,
+        "position_mae": 0.23083227930519673,
+        "midpoint_constant_mae": 0.23761313139529708,
+        "best_constant_mae": 0.23076516587914242
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalMinTemperature/CRU4.02/CRU4.02.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.21559943268999554,
+        "position_mae": 0.22375006614309745,
+        "midpoint_constant_mae": 0.22834590583746806,
+        "best_constant_mae": 0.21823233123248625
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/CLASS/CLASS.html": {
+        "n": 26,
+        "valid": 26,
+        "spearman": -0.26841947197244964,
+        "position_mae": 0.24025703051751746,
+        "midpoint_constant_mae": 0.239829183371885,
+        "best_constant_mae": 0.18500685546370074
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/GPCPv2.3/GPCPv2.3.html": {
+        "n": 30,
+        "valid": 30,
+        "spearman": -0.23193922467752132,
+        "position_mae": 0.24046974999290735,
+        "midpoint_constant_mae": 0.24052331776871677,
+        "best_constant_mae": 0.21972848606065853
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceAirTemperature/CRU4.02/CRU4.02.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.22339411936324607,
+        "position_mae": 0.23900527732361235,
+        "midpoint_constant_mae": 0.24300426588109492,
+        "best_constant_mae": 0.24054301228732827
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.04637894772982462,
+        "position_mae": 0.23642536898382432,
+        "midpoint_constant_mae": 0.2401156544206172,
+        "best_constant_mae": 0.24011196320144815
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/FLUXCOM/FLUXCOM.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.030993553769042385,
+        "position_mae": 0.23842962769776457,
+        "midpoint_constant_mae": 0.23842962769776457,
+        "best_constant_mae": 0.23842962769776457
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/GLEAMv3.3a/GLEAMv3.3a.html": {
+        "n": 29,
+        "valid": 29,
+        "spearman": 0.06109410262875879,
+        "position_mae": 0.21886339648779,
+        "midpoint_constant_mae": 0.21869423176146174,
+        "best_constant_mae": 0.1897308981452048
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/MODIS/MODIS.html": {
+        "n": 33,
+        "valid": 33,
+        "spearman": 0.04987044220414805,
+        "position_mae": 0.22227930110171043,
+        "midpoint_constant_mae": 0.22233625958670566,
+        "best_constant_mae": 0.199896477298476
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html": {
+        "n": 32,
+        "valid": 32,
+        "spearman": -0.15104294423989745,
+        "position_mae": 0.21738988952910293,
+        "midpoint_constant_mae": 0.21739726627446435,
+        "best_constant_mae": 0.20051330703200684
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/FLUXCOM/FLUXCOM.html": {
+        "n": 34,
+        "valid": 34,
+        "spearman": -0.04294916256758911,
+        "position_mae": 0.22351767678542067,
+        "midpoint_constant_mae": 0.2234672360396107,
+        "best_constant_mae": 0.21058042901836468
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/WECANN/WECANN.html": {
+        "n": 30,
+        "valid": 30,
+        "spearman": 0.10806750984835883,
+        "position_mae": 0.20498630925394273,
+        "midpoint_constant_mae": 0.20511873668680075,
+        "best_constant_mae": 0.18430167934570998
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/Dai/Dai.html": {
+        "n": 37,
+        "valid": 37,
+        "spearman": 0.01899830047184618,
+        "position_mae": 0.24590588039104153,
+        "midpoint_constant_mae": 0.24591605932227023,
+        "best_constant_mae": 0.24419857593407876
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/LORA/LORA.html": {
+        "n": 26,
+        "valid": 26,
+        "spearman": 0.07030033789754633,
+        "position_mae": 0.24856232658081107,
+        "midpoint_constant_mae": 0.24851050352922768,
+        "best_constant_mae": 0.20497035475494046
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/CLASS/CLASS.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.015496776884521193,
+        "position_mae": 0.22301241758577395,
+        "midpoint_constant_mae": 0.22301732927872403,
+        "best_constant_mae": 0.22301732927872403
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXCOM/FLUXCOM.html": {
+        "n": 39,
+        "valid": 39,
+        "spearman": -0.05685880338732636,
+        "position_mae": 0.21825204459764738,
+        "midpoint_constant_mae": 0.2182212298379365,
+        "best_constant_mae": 0.2159990990334695
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SnowWaterEquivalent/CanSISE/CanSISE.html": {
+        "n": 21,
+        "valid": 21,
+        "spearman": -0.219026997382685,
+        "position_mae": 0.2726654772746169,
+        "midpoint_constant_mae": 0.27256244649778444,
+        "best_constant_mae": 0.21194660130206816
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.19935819856429787,
+        "position_mae": 0.2408683582401194,
+        "midpoint_constant_mae": 0.24230454540314017,
+        "best_constant_mae": 0.24138256778083073
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/TerrestrialWaterStorageAnomaly/GRACE/GRACE.html": {
+        "n": 37,
+        "valid": 37,
+        "spearman": 0.05569667680720926,
+        "position_mae": 0.2636133181011778,
+        "midpoint_constant_mae": 0.26683213762534197,
+        "best_constant_mae": 0.26540152650647864
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/Albedo/CERESed4.1/CERESed4.1.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.019370971105651492,
+        "position_mae": 0.23878376920457778,
+        "midpoint_constant_mae": 0.23877998558071747,
+        "best_constant_mae": 0.23374755621211366
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetLWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.27026201740797656,
+        "position_mae": 0.2153272406181079,
+        "midpoint_constant_mae": 0.23723312423247944,
+        "best_constant_mae": 0.23679413994759185
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/CLASS/CLASS.html": {
+        "n": 38,
+        "valid": 38,
+        "spearman": -0.026456332275063846,
+        "position_mae": 0.2267659702153262,
+        "midpoint_constant_mae": 0.22675504487987685,
+        "best_constant_mae": 0.22476665127978818
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetSWRadiation/CERESed4.1/CERESed4.1.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.03293065087960754,
+        "position_mae": 0.24704058386074695,
+        "midpoint_constant_mae": 0.24721720113407594,
+        "best_constant_mae": 0.24721720113407594
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetSWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.04067903932186813,
+        "position_mae": 0.24400033516887473,
+        "midpoint_constant_mae": 0.24396387959494964,
+        "best_constant_mae": 0.24266829404011414
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.001937097110565149,
+        "position_mae": 0.22259182230516336,
+        "midpoint_constant_mae": 0.22253441778946947,
+        "best_constant_mae": 0.21787821571724986
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/CERESed4.1/CERESed4.1.html": {
+        "n": 39,
+        "valid": 39,
+        "spearman": 0.06302547507823124,
+        "position_mae": 0.2399099556380579,
+        "midpoint_constant_mae": 0.24008482422287444,
+        "best_constant_mae": 0.2393091903959113
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.04773900643471484,
+        "position_mae": 0.24272639535690385,
+        "midpoint_constant_mae": 0.24549341525238777,
+        "best_constant_mae": 0.24531134490398626
+      }
+    }
+  },
+  "scale5-position": {
+    "n": 1479,
+    "valid": 1479,
+    "groups_n": 41,
+    "median_group_spearman": 0.64107410403087,
+    "median_group_spearman_ci": [
+      0.5666594265712173,
+      0.737113827408724
+    ],
+    "share_groups_spearman_ge_05": 0.6829268292682927,
+    "groups_spearman_undefined": 0,
+    "position_mae": 0.18096885174167712,
+    "position_mae_ci": [
+      0.16802621629967487,
+      0.19377257843877696
+    ],
+    "midpoint_constant_mae": 0.2427455258537681,
+    "best_constant_mae": 0.23243336099338238,
+    "mae_minus_best_constant_ci": [
+      -0.062335632233484685,
+      -0.04035700993060911
+    ],
+    "tracks_target": true,
+    "on_tick": 496,
+    "groups": {
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/ESACCI/ESACCI.html": {
+        "n": 39,
+        "valid": 39,
+        "spearman": 0.5666594265712173,
+        "position_mae": 0.20877793638300343,
+        "midpoint_constant_mae": 0.25285367865178904,
+        "best_constant_mae": 0.24909003071108698
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/NBCD2000/NBCD2000.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.7820702151389348,
+        "position_mae": 0.16420319659807894,
+        "midpoint_constant_mae": 0.26567073191413826,
+        "best_constant_mae": 0.26567073191413826
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Thurner/Thurner.html": {
+        "n": 38,
+        "valid": 38,
+        "spearman": 0.6077899472380797,
+        "position_mae": 0.2213488820840207,
+        "midpoint_constant_mae": 0.24358634509691088,
+        "best_constant_mae": 0.23576912272953823
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.7392461489796435,
+        "position_mae": 0.17175178150432957,
+        "midpoint_constant_mae": 0.266589039983004,
+        "best_constant_mae": 0.266589039983004
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/BurnedArea/GFED4.1S/GFED4.1S.html": {
+        "n": 26,
+        "valid": 26,
+        "spearman": 0.6136665599880088,
+        "position_mae": 0.1858848541091294,
+        "midpoint_constant_mae": 0.24129742889689287,
+        "best_constant_mae": 0.22873131752967887
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/EcosystemRespiration/FLUXCOM/FLUXCOM.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.751194223298682,
+        "position_mae": 0.20635979497781487,
+        "midpoint_constant_mae": 0.2722811864683122,
+        "best_constant_mae": 0.27059794002550996
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html": {
+        "n": 39,
+        "valid": 39,
+        "spearman": 0.737113827408724,
+        "position_mae": 0.16800816194726978,
+        "midpoint_constant_mae": 0.2549812832798625,
+        "best_constant_mae": 0.2526478182513644
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/WECANN/WECANN.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.7374590092170712,
+        "position_mae": 0.18202921329717664,
+        "midpoint_constant_mae": 0.24359778274954055,
+        "best_constant_mae": 0.24359778274954055
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/LeafAreaIndex/AVH15C1/AVH15C1.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.37546481897131917,
+        "position_mae": 0.23498947960762012,
+        "midpoint_constant_mae": 0.2503858388196484,
+        "best_constant_mae": 0.2503858388196484
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/LeafAreaIndex/AVHRR/AVHRR.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.31536736992065734,
+        "position_mae": 0.256677753911022,
+        "midpoint_constant_mae": 0.2424375549028672,
+        "best_constant_mae": 0.24215109466435256
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/LeafAreaIndex/MODIS/MODIS.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.30340645897443624,
+        "position_mae": 0.2414040735616762,
+        "midpoint_constant_mae": 0.26276475923838,
+        "best_constant_mae": 0.25762458807026045
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/NitrogenFixation/Davies-Barnard/Davies-Barnard.html": {
+        "n": 38,
+        "valid": 38,
+        "spearman": 0.6172940743600316,
+        "position_mae": 0.18390200351901514,
+        "midpoint_constant_mae": 0.2445430430243136,
+        "best_constant_mae": 0.24113687885838422
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/SoilCarbon/HWSD/HWSD.html": {
+        "n": 25,
+        "valid": 25,
+        "spearman": 0.753754748108124,
+        "position_mae": 0.15998417631877063,
+        "midpoint_constant_mae": 0.2849899434175503,
+        "best_constant_mae": 0.25911521175570207
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/SoilCarbon/NCSCDV22/NCSCDV22.html": {
+        "n": 25,
+        "valid": 25,
+        "spearman": 0.7774289390957592,
+        "position_mae": 0.11278595365924488,
+        "midpoint_constant_mae": 0.25228698265813804,
+        "best_constant_mae": 0.21421152378275826
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalMaxTemperature/CRU4.02/CRU4.02.html": {
+        "n": 38,
+        "valid": 38,
+        "spearman": 0.46199274559570763,
+        "position_mae": 0.2055169300316258,
+        "midpoint_constant_mae": 0.23761313139529708,
+        "best_constant_mae": 0.23076516587914242
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalMinTemperature/CRU4.02/CRU4.02.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.30903841488972733,
+        "position_mae": 0.22459590583746805,
+        "midpoint_constant_mae": 0.22834590583746806,
+        "best_constant_mae": 0.21823233123248625
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/CLASS/CLASS.html": {
+        "n": 26,
+        "valid": 26,
+        "spearman": 0.8250359758992009,
+        "position_mae": 0.09906095768012257,
+        "midpoint_constant_mae": 0.239829183371885,
+        "best_constant_mae": 0.18500685546370074
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/GPCPv2.3/GPCPv2.3.html": {
+        "n": 30,
+        "valid": 30,
+        "spearman": 0.8192971918666038,
+        "position_mae": 0.11847816443184957,
+        "midpoint_constant_mae": 0.24052331776871677,
+        "best_constant_mae": 0.21972848606065853
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceAirTemperature/CRU4.02/CRU4.02.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.7905662862191015,
+        "position_mae": 0.17560014385749964,
+        "midpoint_constant_mae": 0.24300426588109492,
+        "best_constant_mae": 0.24054301228732827
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.8065286332687092,
+        "position_mae": 0.16286604285700615,
+        "midpoint_constant_mae": 0.2401156544206172,
+        "best_constant_mae": 0.24011196320144815
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/FLUXCOM/FLUXCOM.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.0489847672581178,
+        "position_mae": 0.23842962769776457,
+        "midpoint_constant_mae": 0.23842962769776457,
+        "best_constant_mae": 0.23842962769776457
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/GLEAMv3.3a/GLEAMv3.3a.html": {
+        "n": 29,
+        "valid": 29,
+        "spearman": 0.7256214859854426,
+        "position_mae": 0.11937332990788466,
+        "midpoint_constant_mae": 0.21869423176146174,
+        "best_constant_mae": 0.1897308981452048
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/MODIS/MODIS.html": {
+        "n": 33,
+        "valid": 33,
+        "spearman": 0.7597611979999207,
+        "position_mae": 0.14160107945984143,
+        "midpoint_constant_mae": 0.22233625958670566,
+        "best_constant_mae": 0.199896477298476
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html": {
+        "n": 32,
+        "valid": 32,
+        "spearman": 0.6590899996974238,
+        "position_mae": 0.1498528408933773,
+        "midpoint_constant_mae": 0.21739726627446435,
+        "best_constant_mae": 0.20051330703200684
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/FLUXCOM/FLUXCOM.html": {
+        "n": 34,
+        "valid": 34,
+        "spearman": 0.8671136414470375,
+        "position_mae": 0.12461106752512219,
+        "midpoint_constant_mae": 0.2234672360396107,
+        "best_constant_mae": 0.21058042901836468
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/WECANN/WECANN.html": {
+        "n": 30,
+        "valid": 30,
+        "spearman": 0.4398044049380924,
+        "position_mae": 0.16019523397377983,
+        "midpoint_constant_mae": 0.20511873668680075,
+        "best_constant_mae": 0.18430167934570998
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/Dai/Dai.html": {
+        "n": 37,
+        "valid": 37,
+        "spearman": 0.5187634542615018,
+        "position_mae": 0.2046954174055965,
+        "midpoint_constant_mae": 0.24591605932227023,
+        "best_constant_mae": 0.24419857593407876
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/LORA/LORA.html": {
+        "n": 26,
+        "valid": 26,
+        "spearman": 0.4035733582283208,
+        "position_mae": 0.16408446344038805,
+        "midpoint_constant_mae": 0.24851050352922768,
+        "best_constant_mae": 0.20497035475494046
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/CLASS/CLASS.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.7169922569919324,
+        "position_mae": 0.1546458814717672,
+        "midpoint_constant_mae": 0.22301732927872403,
+        "best_constant_mae": 0.22301732927872403
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXCOM/FLUXCOM.html": {
+        "n": 39,
+        "valid": 39,
+        "spearman": 0.6090619124748817,
+        "position_mae": 0.169749630107973,
+        "midpoint_constant_mae": 0.2182212298379365,
+        "best_constant_mae": 0.2159990990334695
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SnowWaterEquivalent/CanSISE/CanSISE.html": {
+        "n": 21,
+        "valid": 21,
+        "spearman": 0.32817804774989257,
+        "position_mae": 0.20007243557269971,
+        "midpoint_constant_mae": 0.27256244649778444,
+        "best_constant_mae": 0.21194660130206816
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.39807153795392947,
+        "position_mae": 0.21189940674076102,
+        "midpoint_constant_mae": 0.24230454540314017,
+        "best_constant_mae": 0.24138256778083073
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/TerrestrialWaterStorageAnomaly/GRACE/GRACE.html": {
+        "n": 37,
+        "valid": 37,
+        "spearman": 0.39993411654955907,
+        "position_mae": 0.23138196933602467,
+        "midpoint_constant_mae": 0.26683213762534197,
+        "best_constant_mae": 0.26540152650647864
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/Albedo/CERESed4.1/CERESed4.1.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.16344120954166858,
+        "position_mae": 0.22833306854404056,
+        "midpoint_constant_mae": 0.23877998558071747,
+        "best_constant_mae": 0.23374755621211366
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetLWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": -0.036124330153885255,
+        "position_mae": 0.27590066075762526,
+        "midpoint_constant_mae": 0.23723312423247944,
+        "best_constant_mae": 0.23679413994759185
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/CLASS/CLASS.html": {
+        "n": 38,
+        "valid": 38,
+        "spearman": 0.8598414366235977,
+        "position_mae": 0.10840887762640868,
+        "midpoint_constant_mae": 0.22675504487987685,
+        "best_constant_mae": 0.22476665127978818
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetSWRadiation/CERESed4.1/CERESed4.1.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.6235240748374657,
+        "position_mae": 0.19610546967036477,
+        "midpoint_constant_mae": 0.24721720113407594,
+        "best_constant_mae": 0.24721720113407594
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetSWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.662349441050794,
+        "position_mae": 0.17168867877437813,
+        "midpoint_constant_mae": 0.24396387959494964,
+        "best_constant_mae": 0.24266829404011414
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.7179004073291594,
+        "position_mae": 0.15956376488216564,
+        "midpoint_constant_mae": 0.22253441778946947,
+        "best_constant_mae": 0.21787821571724986
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/CERESed4.1/CERESed4.1.html": {
+        "n": 39,
+        "valid": 39,
+        "spearman": 0.7436216164259009,
+        "position_mae": 0.14754596633498243,
+        "midpoint_constant_mae": 0.24008482422287444,
+        "best_constant_mae": 0.2393091903959113
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 40,
+        "valid": 40,
+        "spearman": 0.64107410403087,
+        "position_mae": 0.17735864511207106,
+        "midpoint_constant_mae": 0.24549341525238777,
+        "best_constant_mae": 0.24531134490398626
+      }
+    }
+  },
+  "patch-position": {
+    "n": 815,
+    "valid": 815,
+    "groups_n": 41,
+    "median_group_spearman": 0.9420981802292278,
+    "median_group_spearman_ci": [
+      0.9344402007728234,
+      0.9609996093761869
+    ],
+    "share_groups_spearman_ge_05": 1.0,
+    "groups_spearman_undefined": 0,
+    "position_mae": 0.10115647811596563,
+    "position_mae_ci": [
+      0.09555966475935501,
+      0.10663270464600552
+    ],
+    "midpoint_constant_mae": 0.23989983305509177,
+    "best_constant_mae": 0.23973288814691152,
+    "mae_minus_best_constant_ci": [
+      -0.14417322338755653,
+      -0.133100183500906
+    ],
+    "tracks_target": true,
+    "on_tick": 250,
+    "groups": {
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/ESACCI/ESACCI.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.8888905777113225,
+        "position_mae": 0.1168330550918197,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/NBCD2000/NBCD2000.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9344402007728234,
+        "position_mae": 0.0998330550918197,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Thurner/Thurner.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.913002079370505,
+        "position_mae": 0.11134974958263773,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9344402007728234,
+        "position_mae": 0.0998330550918197,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/BurnedArea/GFED4.1S/GFED4.1S.html": {
+        "n": 15,
+        "valid": 15,
+        "spearman": 0.9329754530559706,
+        "position_mae": 0.12003338898163604,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/EcosystemRespiration/FLUXCOM/FLUXCOM.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9327084973698002,
+        "position_mae": 0.09229966611018363,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9398909967668762,
+        "position_mae": 0.08741652754590984,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/WECANN/WECANN.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9420981802292278,
+        "position_mae": 0.08498330550918196,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/LeafAreaIndex/AVH15C1/AVH15C1.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9201739297666071,
+        "position_mae": 0.11499999999999999,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/LeafAreaIndex/AVHRR/AVHRR.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9625208362177189,
+        "position_mae": 0.1128999165275459,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/LeafAreaIndex/MODIS/MODIS.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.935161497831806,
+        "position_mae": 0.1278998330550918,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/NitrogenFixation/Davies-Barnard/Davies-Barnard.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9776770005275595,
+        "position_mae": 0.1098330550918197,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/SoilCarbon/HWSD/HWSD.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.8522416262267904,
+        "position_mae": 0.11484974958263772,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/SoilCarbon/NCSCDV22/NCSCDV22.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.8934062313357807,
+        "position_mae": 0.1247328881469115,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalMaxTemperature/CRU4.02/CRU4.02.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9784459168874896,
+        "position_mae": 0.1223998330550918,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalMinTemperature/CRU4.02/CRU4.02.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9722836600232884,
+        "position_mae": 0.13489983305509182,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/CLASS/CLASS.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9563909336732666,
+        "position_mae": 0.08143766101836393,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/GPCPv2.3/GPCPv2.3.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.8948293900090536,
+        "position_mae": 0.1020718165275459,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceAirTemperature/CRU4.02/CRU4.02.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9811514805819238,
+        "position_mae": 0.1148998330550918,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9484483617866019,
+        "position_mae": 0.10216611018363939,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/FLUXCOM/FLUXCOM.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.8813777296777154,
+        "position_mae": 0.11785008347245408,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/GLEAMv3.3a/GLEAMv3.3a.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9675446375272716,
+        "position_mae": 0.09246661101836393,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/MODIS/MODIS.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9467916046467049,
+        "position_mae": 0.09996661101836393,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9321265065864989,
+        "position_mae": 0.08743322203672788,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/FLUXCOM/FLUXCOM.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9677256990800407,
+        "position_mae": 0.09121636060100166,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/WECANN/WECANN.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.993424798163799,
+        "position_mae": 0.06249999999999999,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/Dai/Dai.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9389937185109062,
+        "position_mae": 0.07511686143572621,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/LORA/LORA.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9269582405798176,
+        "position_mae": 0.09738313856427377,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/CLASS/CLASS.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9699054656912962,
+        "position_mae": 0.08498330550918196,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXCOM/FLUXCOM.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.934541292411769,
+        "position_mae": 0.08484761101836392,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SnowWaterEquivalent/CanSISE/CanSISE.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.902031590750609,
+        "position_mae": 0.12473288814691151,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9609996093761869,
+        "position_mae": 0.07981636060100167,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/TerrestrialWaterStorageAnomaly/GRACE/GRACE.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9423016288446548,
+        "position_mae": 0.12956594323873122,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/Albedo/CERESed4.1/CERESed4.1.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.8712023620973679,
+        "position_mae": 0.1400328881469115,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetLWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9700862257463667,
+        "position_mae": 0.0951669449081803,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/CLASS/CLASS.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9688834087551279,
+        "position_mae": 0.08496661101836393,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetSWRadiation/CERESed4.1/CERESed4.1.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9769098940928331,
+        "position_mae": 0.06983305509181968,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetSWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9519665879721749,
+        "position_mae": 0.07223288814691152,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9746794344808964,
+        "position_mae": 0.08956594323873121,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/CERESed4.1/CERESed4.1.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.938968285942752,
+        "position_mae": 0.09968280467445742,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      },
+      "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+        "n": 20,
+        "valid": 20,
+        "spearman": 0.9855769212518524,
+        "position_mae": 0.0923831385642738,
+        "midpoint_constant_mae": 0.2398998330550918,
+        "best_constant_mae": 0.23973288814691152
+      }
+    }
+  }
+}
