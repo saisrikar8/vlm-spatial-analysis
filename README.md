@@ -689,3 +689,42 @@ Source: [analysis/hpc-presentation-factors-v1/presentation-factors-41351229/resp
 
 <!-- END SAVED EXAMPLES -->
 
+## Fixed-zoom validation on new source groups (completed)
+
+Job **41352264** evaluates the unchanged base and saved joint adapter on full maps and fixed 5x nearest-neighbor crops. Same original prompt, six swatches and baseline processor settings. Eight source groups / 64 points / 256 calls; no training or tuning on these outputs. Groups are new benchmark-source pages excluded from every earlier local manifest/alignment (27 groups audited); product names may recur across different variables. Exact original-map hashes are also checked. This is not a claim about pretrained-model exposure.
+
+Collection v1 exact-height admission failed; v2 padding-only admission still could not obtain eight groups with sixteen widely separated points. Before any inference, v3 fixed eight points/group with sixteen-pixel separation, retaining stability and grid-boundary checks. All failed collection logs remain preserved. Compatible 750-wide maps of height 300..375 are padded without resampling. Crop scale, prompt, model and choice construction stay fixed; report this source/layout eligibility restriction with results.
+
+Verified eight unique map hashes, no earlier source-group overlap, all 64 center RGB targets and paired swatch panels. Earlier collection attempts generated no model outputs. Primary contrast is within-model zoom versus full-map accuracy, with eight source-level results and paired point changes. Results are reported below.
+
+[Protocol](docs/fresh-zoom-validation-protocol.md) · [Collection plan](experiments/fresh-zoom-v3/collection_plan.json) · [Input manifest](experiments/fresh-zoom-v3/manifest.json) · [Frozen model/zoom settings](experiments/fresh-zoom-v3/frozen_protocol.json) · [Submission](analysis/hpc-fresh-zoom-v3/submission.json).
+
+### Fresh-source results — job 41352264
+
+All 256 successful responses downloaded and scores reproduced locally. Same 64 points from eight new source groups; unchanged weights, choices and prompt. No training or response-based tuning on this set.
+
+| Model | Full map | Fixed 5x zoom |
+|---|---:|---:|
+| Base | 7/64 — 10.94% | 23/64 — 35.94% |
+| Saved joint adapter | 28/64 — 43.75% | 49/64 — 76.56% |
+
+Zoom gains persisted on the new-source sample: +25 percentage points for base and +32.81 points for joint. The joint+zoom configuration still missed 15/64. Source/layout eligibility, stable colored-patch sampling and pre-inference admission revisions limit the claim; this is color-choice matching, not numerical legend reading or geolocation.
+
+[Raw responses](analysis/hpc-fresh-zoom-v3/fresh-zoom-41352264/responses.jsonl) · [Scored answers](analysis/hpc-fresh-zoom-v3/fresh-zoom-41352264/answers.csv) · [Paired view comparison](analysis/hpc-fresh-zoom-v3/fresh-zoom-41352264/paired_answers.csv) · [Source-level summary](analysis/hpc-fresh-zoom-v3/fresh-zoom-41352264/summary.json).
+
+<!-- BEGIN SAVED EXAMPLES -->
+### Representative saved inputs and outputs
+
+**Saved example — `candidate-74efca802731-point00` (test).** Illustrative input and raw output, not an aggregate result or a selected success.
+
+> Which numbered color swatch at the bottom best matches the target color in the upper part of the image? If a circular marker is present, the target is the underlying map color at its CENTER, not the marker outline or grid lines. Otherwise, the target is the large plain colored square. Return only one digit from 1 to 6. Do not read numerical map values or report the grid cell.
+
+| Condition | Actual input image(s) | Raw model output | Reference |
+|---|---|---|---|
+| full | <img src="experiments/fresh-zoom-v3/images/candidate-74efca802731-point00-full.png" width="260" alt="Actual model input"> | base: <code>4</code><br>joint: <code>1</code> | 1 |
+| crop | <img src="experiments/fresh-zoom-v3/images/candidate-74efca802731-point00-crop.png" width="260" alt="Actual model input"> | base: <code>4</code><br>joint: <code>1</code> | 1 |
+
+Source: [analysis/hpc-fresh-zoom-v3/fresh-zoom-41352264/responses.jsonl](analysis/hpc-fresh-zoom-v3/fresh-zoom-41352264/responses.jsonl)
+
+<!-- END SAVED EXAMPLES -->
+

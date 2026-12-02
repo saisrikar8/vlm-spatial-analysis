@@ -1,0 +1,29 @@
+{
+  "status": "finished",
+  "manifest_sha256": "8d2e05e8507d80b99c9d3b0715218eaff8165cf1d0bb85c0896b85cf575b2299",
+  "protocol_sha256": "da00d576777e65a5e067c7f2ab918ba9966dc1c9480babe886e4b89040e131d0",
+  "script_sha256": "808d9a6e47b7b01dee4c5af851c89988ee566a601c5530dd6c464eeb2530d6a3",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "prompt": "Which numbered color swatch at the bottom best matches the target color in the upper part of the image? If a circular marker is present, the target is the underlying map color at its CENTER, not the marker outline or grid lines. Otherwise, the target is the large plain colored square. Return only one digit from 1 to 6. Do not read numerical map values or report the grid cell.",
+  "generation": {
+    "do_sample": false,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 16,
+    "use_cache": true
+  },
+  "processor": {
+    "min_pixels": 3136,
+    "max_pixels": 1003520
+  },
+  "gpu": "NVIDIA A40",
+  "job_id": "41352264",
+  "packages": {
+    "torch": "2.14.1",
+    "transformers": "4.57.1",
+    "peft": "0.17.1",
+    "pillow": "12.3.0",
+    "accelerate": "1.15.0"
+  }
+}

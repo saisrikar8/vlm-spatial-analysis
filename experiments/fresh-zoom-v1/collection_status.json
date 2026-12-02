@@ -1,0 +1,234 @@
+{
+  "accepted": [
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html",
+      "map_url": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/Benchmark_global_timeint.png",
+      "legend_url": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/legend_timeint.png",
+      "map_sha256": "ce2abd1575c6583e1e60df1100fbb880d22bc9e06f80663f62d9d4ee58139bc7",
+      "legend_sha256": "368de37ccdea97dd1ef6ead3938b0647301dac4ed35305cb2a0df80cd67b1c57",
+      "clean_image": "sources/source00-clean.png"
+    }
+  ],
+  "failures": [
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/SoilCarbon/NCSCDV22/NCSCDV22.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardLWRadiation/WRMC.BSRN/WRMC.BSRN.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalMinTemperature/CRU4.02/CRU4.02.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetSWRadiation/WRMC.BSRN/WRMC.BSRN.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetSWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/Albedo/CERESed4.1/CERESed4.1.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/CLASS/CLASS.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/CLASS/CLASS.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/ESACCI/ESACCI.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/NetEcosystemExchange/FLUXNET2015/FLUXNET2015.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/WRMC.BSRN/WRMC.BSRN.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalMaxTemperature/CRU4.02/CRU4.02.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/LORA/LORA.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/GPCPv2.3/GPCPv2.3.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/FLUXCOM/FLUXCOM.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/NitrogenFixation/Davies-Barnard/Davies-Barnard.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXCOM/FLUXCOM.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/BurnedArea/GFED4.1S/GFED4.1S.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/WRMC.BSRN/WRMC.BSRN.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/GLEAMv3.3a/GLEAMv3.3a.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/WECANN/WECANN.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceAirTemperature/CRU4.02/CRU4.02.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetSWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/FLUXNET2015/FLUXNET2015.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/EcosystemRespiration/FLUXCOM/FLUXCOM.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/WECANN/WECANN.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/Dai/Dai.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/SoilCarbon/HWSD/HWSD.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Thurner/Thurner.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/EcosystemRespiration/FLUXNET2015/FLUXNET2015.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/LeafAreaIndex/MODIS/MODIS.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/TerrestrialWaterStorageAnomaly/GRACE/GRACE.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/MODIS/MODIS.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/CERESed4.1/CERESed4.1.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/LeafAreaIndex/AVHRR/AVHRR.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/LeafAreaIndex/AVH15C1/AVH15C1.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SnowWaterEquivalent/CanSISE/CanSISE.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetLWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetSWRadiation/CERESed4.1/CERESed4.1.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardLWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/FLUXNET2015/FLUXNET2015.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/FLUXCOM/FLUXCOM.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/NBCD2000/NBCD2000.html",
+      "error": "Outside frozen layout limits"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/CLASS/CLASS.html",
+      "error": "Outside frozen layout limits"
+    }
+  ]
+}

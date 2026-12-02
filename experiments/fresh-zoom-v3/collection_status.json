@@ -1,0 +1,74 @@
+{
+  "accepted": [
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html",
+      "map_url": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/Benchmark_global_timeint.png",
+      "legend_url": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/legend_timeint.png",
+      "map_sha256": "ce2abd1575c6583e1e60df1100fbb880d22bc9e06f80663f62d9d4ee58139bc7",
+      "legend_sha256": "368de37ccdea97dd1ef6ead3938b0647301dac4ed35305cb2a0df80cd67b1c57",
+      "clean_image": "sources/candidate-74efca802731-clean.png"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html",
+      "map_url": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/Benchmark_global_timeint.png",
+      "legend_url": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/legend_timeint.png",
+      "map_sha256": "a520574ea0dc4825c522fe65ea3988588c93d859e4c2297c625fcc1a94410cd3",
+      "legend_sha256": "23bbc0aec4a061af3a424e7d4ad05f6d23a9a8f1d88d2b3660f5241109b684e5",
+      "clean_image": "sources/candidate-622a85836779-clean.png"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html",
+      "map_url": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/Benchmark_global_timeint.png",
+      "legend_url": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/legend_timeint.png",
+      "map_sha256": "631fa45abc8af5541c79c30645d68d5ce09ec63e3c19a0e5e9a8bfb00e6ada01",
+      "legend_sha256": "3c61bf388479d38dde9272c6d31fbe5d75eaef9a9af2eccd6c20ebf74b2f4151",
+      "clean_image": "sources/candidate-52f614296b98-clean.png"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html",
+      "map_url": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/Benchmark_global_timeint.png",
+      "legend_url": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/legend_timeint.png",
+      "map_sha256": "6ce1fce86962dc01bb73c2d50ac02a7417b98888f9ef1b807aefd572af81053c",
+      "legend_sha256": "fb3efe28c5e7eb670fe05bab3a700ed905445ba92b67dbd74bd536caa9fb6965",
+      "clean_image": "sources/candidate-6f6d26645448-clean.png"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html",
+      "map_url": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/Benchmark_global_timeint.png",
+      "legend_url": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/legend_timeint.png",
+      "map_sha256": "df3c975f5d151ed1da25395bdc962465fc29b80bece3d8abda4ccad17061b5b1",
+      "legend_sha256": "051b53b4a69e78ee00be42f2dbaf348989b01f3d6b2962e4ed4af96ebd3de0e8",
+      "clean_image": "sources/candidate-92e4d7a4cf0f-clean.png"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html",
+      "map_url": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/Benchmark_global_timeint.png",
+      "legend_url": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/legend_timeint.png",
+      "map_sha256": "2693054dead3fefcae426641dd4957c2c692903004b5eeeedd788a587365b4ab",
+      "legend_sha256": "a52e595bc812b922e314100e4dd04753e85dcd28ab90e07fadd127915943e806",
+      "clean_image": "sources/candidate-39dbf1eabfb5-clean.png"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "map_url": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/Benchmark_global_timeint.png",
+      "legend_url": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/legend_timeint.png",
+      "map_sha256": "78756f624332bab60d9e1696ed9d0c173e2c404d93aa58946191ae6344880bc0",
+      "legend_sha256": "410508f52eb4ab4bb71381f5dd4bb3f5c6a1433892b88c77aab10acd82a695c6",
+      "clean_image": "sources/candidate-bf735eb8f1f0-clean.png"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "map_url": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/Benchmark_global_timeint.png",
+      "legend_url": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/legend_timeint.png",
+      "map_sha256": "2738588325284c34c37db1a535766309e5176bc2d729de8979bc0f4cb9758098",
+      "legend_sha256": "016625ee306afa79314fe135500af87c53bfd4500615295ddaf43fea4fd4330d",
+      "clean_image": "sources/candidate-a71d9b5b266d-clean.png"
+    }
+  ],
+  "failures": [
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/SoilCarbon/NCSCDV22/NCSCDV22.html",
+      "error": "Outside frozen layout limits"
+    }
+  ]
+}

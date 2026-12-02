@@ -1,0 +1,11 @@
+{
+  "job_id": 41352264,
+  "status": "completed_verified_locally",
+  "snapshot": "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/fresh-zoom-28613814687c",
+  "remote_output": "runs/fresh-zoom-41352264",
+  "bundle_sha256": "28613814687c49bdc2b75b980fb9fd567367f04f3d6fddd89a60c921016116e0",
+  "manifest_sha256": "8d2e05e8507d80b99c9d3b0715218eaff8165cf1d0bb85c0896b85cf575b2299",
+  "sources": 8,
+  "points": 64,
+  "calls": 256
+}

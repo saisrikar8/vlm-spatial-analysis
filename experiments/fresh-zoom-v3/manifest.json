@@ -1,0 +1,6607 @@
+{
+  "experiment": "fresh_zoom_v1",
+  "prompt": "Which numbered color swatch at the bottom best matches the target color in the upper part of the image? If a circular marker is present, the target is the underlying map color at its CENTER, not the marker outline or grid lines. Otherwise, the target is the large plain colored square. Return only one digit from 1 to 6. Do not read numerical map values or report the grid cell.",
+  "collection_plan_sha256": "8c7fdbf7512a5ac4b82da2224907399c705fc48963300ecfb6a8e48407a9abb9",
+  "sources": [
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html",
+      "map_url": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/Benchmark_global_timeint.png",
+      "legend_url": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/legend_timeint.png",
+      "map_sha256": "ce2abd1575c6583e1e60df1100fbb880d22bc9e06f80663f62d9d4ee58139bc7",
+      "legend_sha256": "368de37ccdea97dd1ef6ead3938b0647301dac4ed35305cb2a0df80cd67b1c57",
+      "clean_image": "sources/candidate-74efca802731-clean.png"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html",
+      "map_url": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/Benchmark_global_timeint.png",
+      "legend_url": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/legend_timeint.png",
+      "map_sha256": "a520574ea0dc4825c522fe65ea3988588c93d859e4c2297c625fcc1a94410cd3",
+      "legend_sha256": "23bbc0aec4a061af3a424e7d4ad05f6d23a9a8f1d88d2b3660f5241109b684e5",
+      "clean_image": "sources/candidate-622a85836779-clean.png"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html",
+      "map_url": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/Benchmark_global_timeint.png",
+      "legend_url": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/legend_timeint.png",
+      "map_sha256": "631fa45abc8af5541c79c30645d68d5ce09ec63e3c19a0e5e9a8bfb00e6ada01",
+      "legend_sha256": "3c61bf388479d38dde9272c6d31fbe5d75eaef9a9af2eccd6c20ebf74b2f4151",
+      "clean_image": "sources/candidate-52f614296b98-clean.png"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html",
+      "map_url": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/Benchmark_global_timeint.png",
+      "legend_url": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/legend_timeint.png",
+      "map_sha256": "6ce1fce86962dc01bb73c2d50ac02a7417b98888f9ef1b807aefd572af81053c",
+      "legend_sha256": "fb3efe28c5e7eb670fe05bab3a700ed905445ba92b67dbd74bd536caa9fb6965",
+      "clean_image": "sources/candidate-6f6d26645448-clean.png"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html",
+      "map_url": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/Benchmark_global_timeint.png",
+      "legend_url": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/legend_timeint.png",
+      "map_sha256": "df3c975f5d151ed1da25395bdc962465fc29b80bece3d8abda4ccad17061b5b1",
+      "legend_sha256": "051b53b4a69e78ee00be42f2dbaf348989b01f3d6b2962e4ed4af96ebd3de0e8",
+      "clean_image": "sources/candidate-92e4d7a4cf0f-clean.png"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html",
+      "map_url": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/Benchmark_global_timeint.png",
+      "legend_url": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/legend_timeint.png",
+      "map_sha256": "2693054dead3fefcae426641dd4957c2c692903004b5eeeedd788a587365b4ab",
+      "legend_sha256": "a52e595bc812b922e314100e4dd04753e85dcd28ab90e07fadd127915943e806",
+      "clean_image": "sources/candidate-39dbf1eabfb5-clean.png"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "map_url": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/Benchmark_global_timeint.png",
+      "legend_url": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/legend_timeint.png",
+      "map_sha256": "78756f624332bab60d9e1696ed9d0c173e2c404d93aa58946191ae6344880bc0",
+      "legend_sha256": "410508f52eb4ab4bb71381f5dd4bb3f5c6a1433892b88c77aab10acd82a695c6",
+      "clean_image": "sources/candidate-bf735eb8f1f0-clean.png"
+    },
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "map_url": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/Benchmark_global_timeint.png",
+      "legend_url": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/legend_timeint.png",
+      "map_sha256": "2738588325284c34c37db1a535766309e5176bc2d729de8979bc0f4cb9758098",
+      "legend_sha256": "016625ee306afa79314fe135500af87c53bfd4500615295ddaf43fea4fd4330d",
+      "clean_image": "sources/candidate-a71d9b5b266d-clean.png"
+    }
+  ],
+  "failures": [
+    {
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/SoilCarbon/NCSCDV22/NCSCDV22.html",
+      "error": "Outside frozen layout limits"
+    }
+  ],
+  "entries": [
+    {
+      "point_id": "candidate-74efca802731-point00",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html",
+      "split": "test",
+      "x": 394,
+      "y": 166,
+      "answer": "1",
+      "reference_rgb": [
+        199,
+        220,
+        239
+      ],
+      "swatches": [
+        [
+          199,
+          220,
+          239
+        ],
+        [
+          67,
+          80,
+          89
+        ],
+        [
+          61,
+          107,
+          135
+        ],
+        [
+          116,
+          179,
+          216
+        ],
+        [
+          44,
+          124,
+          186
+        ],
+        [
+          17,
+          24,
+          28
+        ]
+      ],
+      "source_image": "sources/candidate-74efca802731-clean.png",
+      "source_sha256": "4ccfc491b91626971b88415c9cf03d96c28e875a21d2b2b7509c51898805f27e",
+      "id": "candidate-74efca802731-point00-full",
+      "condition": "full",
+      "image": "images/candidate-74efca802731-point00-full.png",
+      "image_sha256": "bdc60e7512f8fe0ca35baa553fbdc38ccd6e7846b94b06b3520b7b66ded41cdd"
+    },
+    {
+      "point_id": "candidate-74efca802731-point00",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html",
+      "split": "test",
+      "x": 394,
+      "y": 166,
+      "answer": "1",
+      "reference_rgb": [
+        199,
+        220,
+        239
+      ],
+      "swatches": [
+        [
+          199,
+          220,
+          239
+        ],
+        [
+          67,
+          80,
+          89
+        ],
+        [
+          61,
+          107,
+          135
+        ],
+        [
+          116,
+          179,
+          216
+        ],
+        [
+          44,
+          124,
+          186
+        ],
+        [
+          17,
+          24,
+          28
+        ]
+      ],
+      "source_image": "sources/candidate-74efca802731-clean.png",
+      "source_sha256": "4ccfc491b91626971b88415c9cf03d96c28e875a21d2b2b7509c51898805f27e",
+      "id": "candidate-74efca802731-point00-crop",
+      "condition": "crop",
+      "image": "images/candidate-74efca802731-point00-crop.png",
+      "image_sha256": "065de49ba6486ca51ed744092029bd8cd73ceee0db5e18ba311020c73f3a2b60"
+    },
+    {
+      "point_id": "candidate-74efca802731-point01",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html",
+      "split": "test",
+      "x": 398,
+      "y": 142,
+      "answer": "2",
+      "reference_rgb": [
+        224,
+        236,
+        248
+      ],
+      "swatches": [
+        [
+          137,
+          190,
+          220
+        ],
+        [
+          224,
+          236,
+          248
+        ],
+        [
+          49,
+          82,
+          103
+        ],
+        [
+          56,
+          136,
+          193
+        ],
+        [
+          17,
+          24,
+          28
+        ],
+        [
+          18,
+          94,
+          166
+        ]
+      ],
+      "source_image": "sources/candidate-74efca802731-clean.png",
+      "source_sha256": "4ccfc491b91626971b88415c9cf03d96c28e875a21d2b2b7509c51898805f27e",
+      "id": "candidate-74efca802731-point01-full",
+      "condition": "full",
+      "image": "images/candidate-74efca802731-point01-full.png",
+      "image_sha256": "1e5fe0b1eab63607f06051ff39793b556a4b5581a9be4fa5ae0dbe211bfb3a58"
+    },
+    {
+      "point_id": "candidate-74efca802731-point01",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html",
+      "split": "test",
+      "x": 398,
+      "y": 142,
+      "answer": "2",
+      "reference_rgb": [
+        224,
+        236,
+        248
+      ],
+      "swatches": [
+        [
+          137,
+          190,
+          220
+        ],
+        [
+          224,
+          236,
+          248
+        ],
+        [
+          49,
+          82,
+          103
+        ],
+        [
+          56,
+          136,
+          193
+        ],
+        [
+          17,
+          24,
+          28
+        ],
+        [
+          18,
+          94,
+          166
+        ]
+      ],
+      "source_image": "sources/candidate-74efca802731-clean.png",
+      "source_sha256": "4ccfc491b91626971b88415c9cf03d96c28e875a21d2b2b7509c51898805f27e",
+      "id": "candidate-74efca802731-point01-crop",
+      "condition": "crop",
+      "image": "images/candidate-74efca802731-point01-crop.png",
+      "image_sha256": "d30ad84d3fba02df9ac0f2fa388f3c9ad1474e2c68718304c9880fec29ec275a"
+    },
+    {
+      "point_id": "candidate-74efca802731-point02",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html",
+      "split": "test",
+      "x": 554,
+      "y": 142,
+      "answer": "5",
+      "reference_rgb": [
+        102,
+        171,
+        212
+      ],
+      "swatches": [
+        [
+          240,
+          246,
+          253
+        ],
+        [
+          67,
+          80,
+          89
+        ],
+        [
+          173,
+          208,
+          230
+        ],
+        [
+          18,
+          94,
+          166
+        ],
+        [
+          102,
+          171,
+          212
+        ],
+        [
+          17,
+          24,
+          28
+        ]
+      ],
+      "source_image": "sources/candidate-74efca802731-clean.png",
+      "source_sha256": "4ccfc491b91626971b88415c9cf03d96c28e875a21d2b2b7509c51898805f27e",
+      "id": "candidate-74efca802731-point02-full",
+      "condition": "full",
+      "image": "images/candidate-74efca802731-point02-full.png",
+      "image_sha256": "c66db5a3ee9699ab39c0ac778e5dca38babc7c9d503dbaac77d9631ac3307d19"
+    },
+    {
+      "point_id": "candidate-74efca802731-point02",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html",
+      "split": "test",
+      "x": 554,
+      "y": 142,
+      "answer": "5",
+      "reference_rgb": [
+        102,
+        171,
+        212
+      ],
+      "swatches": [
+        [
+          240,
+          246,
+          253
+        ],
+        [
+          67,
+          80,
+          89
+        ],
+        [
+          173,
+          208,
+          230
+        ],
+        [
+          18,
+          94,
+          166
+        ],
+        [
+          102,
+          171,
+          212
+        ],
+        [
+          17,
+          24,
+          28
+        ]
+      ],
+      "source_image": "sources/candidate-74efca802731-clean.png",
+      "source_sha256": "4ccfc491b91626971b88415c9cf03d96c28e875a21d2b2b7509c51898805f27e",
+      "id": "candidate-74efca802731-point02-crop",
+      "condition": "crop",
+      "image": "images/candidate-74efca802731-point02-crop.png",
+      "image_sha256": "0bd0e33b29b4eb49f3d4d4444acc55c70c91dbef0178856c8523120d727c53aa"
+    },
+    {
+      "point_id": "candidate-74efca802731-point03",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html",
+      "split": "test",
+      "x": 554,
+      "y": 70,
+      "answer": "3",
+      "reference_rgb": [
+        143,
+        194,
+        222
+      ],
+      "swatches": [
+        [
+          25,
+          102,
+          173
+        ],
+        [
+          17,
+          24,
+          28
+        ],
+        [
+          143,
+          194,
+          222
+        ],
+        [
+          240,
+          246,
+          253
+        ],
+        [
+          67,
+          80,
+          89
+        ],
+        [
+          78,
+          154,
+          203
+        ]
+      ],
+      "source_image": "sources/candidate-74efca802731-clean.png",
+      "source_sha256": "4ccfc491b91626971b88415c9cf03d96c28e875a21d2b2b7509c51898805f27e",
+      "id": "candidate-74efca802731-point03-full",
+      "condition": "full",
+      "image": "images/candidate-74efca802731-point03-full.png",
+      "image_sha256": "3d7eb5158100ee0b4beb90ec4af65a8908782e6ae0ad3f661822f7826f88a236"
+    },
+    {
+      "point_id": "candidate-74efca802731-point03",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html",
+      "split": "test",
+      "x": 554,
+      "y": 70,
+      "answer": "3",
+      "reference_rgb": [
+        143,
+        194,
+        222
+      ],
+      "swatches": [
+        [
+          25,
+          102,
+          173
+        ],
+        [
+          17,
+          24,
+          28
+        ],
+        [
+          143,
+          194,
+          222
+        ],
+        [
+          240,
+          246,
+          253
+        ],
+        [
+          67,
+          80,
+          89
+        ],
+        [
+          78,
+          154,
+          203
+        ]
+      ],
+      "source_image": "sources/candidate-74efca802731-clean.png",
+      "source_sha256": "4ccfc491b91626971b88415c9cf03d96c28e875a21d2b2b7509c51898805f27e",
+      "id": "candidate-74efca802731-point03-crop",
+      "condition": "crop",
+      "image": "images/candidate-74efca802731-point03-crop.png",
+      "image_sha256": "471e31ecc53c33c663cf7d100de895cd03f3c61a37054d62d3c62719423da9a7"
+    },
+    {
+      "point_id": "candidate-74efca802731-point04",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html",
+      "split": "test",
+      "x": 418,
+      "y": 146,
+      "answer": "4",
+      "reference_rgb": [
+        236,
+        244,
+        251
+      ],
+      "swatches": [
+        [
+          61,
+          141,
+          196
+        ],
+        [
+          49,
+          82,
+          103
+        ],
+        [
+          146,
+          196,
+          222
+        ],
+        [
+          236,
+          244,
+          251
+        ],
+        [
+          18,
+          94,
+          166
+        ],
+        [
+          17,
+          24,
+          28
+        ]
+      ],
+      "source_image": "sources/candidate-74efca802731-clean.png",
+      "source_sha256": "4ccfc491b91626971b88415c9cf03d96c28e875a21d2b2b7509c51898805f27e",
+      "id": "candidate-74efca802731-point04-full",
+      "condition": "full",
+      "image": "images/candidate-74efca802731-point04-full.png",
+      "image_sha256": "2650646d8cb7b1c07396ef7f38b12d1a605f4346b6a3f108357eb1bb87c085c9"
+    },
+    {
+      "point_id": "candidate-74efca802731-point04",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html",
+      "split": "test",
+      "x": 418,
+      "y": 146,
+      "answer": "4",
+      "reference_rgb": [
+        236,
+        244,
+        251
+      ],
+      "swatches": [
+        [
+          61,
+          141,
+          196
+        ],
+        [
+          49,
+          82,
+          103
+        ],
+        [
+          146,
+          196,
+          222
+        ],
+        [
+          236,
+          244,
+          251
+        ],
+        [
+          18,
+          94,
+          166
+        ],
+        [
+          17,
+          24,
+          28
+        ]
+      ],
+      "source_image": "sources/candidate-74efca802731-clean.png",
+      "source_sha256": "4ccfc491b91626971b88415c9cf03d96c28e875a21d2b2b7509c51898805f27e",
+      "id": "candidate-74efca802731-point04-crop",
+      "condition": "crop",
+      "image": "images/candidate-74efca802731-point04-crop.png",
+      "image_sha256": "53d89250999277aae6bcb25f7ae2fbce7d395aef66c6018ed4f495338cf3673b"
+    },
+    {
+      "point_id": "candidate-74efca802731-point05",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html",
+      "split": "test",
+      "x": 414,
+      "y": 206,
+      "answer": "6",
+      "reference_rgb": [
+        181,
+        212,
+        233
+      ],
+      "swatches": [
+        [
+          17,
+          24,
+          28
+        ],
+        [
+          240,
+          246,
+          253
+        ],
+        [
+          102,
+          171,
+          212
+        ],
+        [
+          36,
+          116,
+          183
+        ],
+        [
+          67,
+          80,
+          89
+        ],
+        [
+          181,
+          212,
+          233
+        ]
+      ],
+      "source_image": "sources/candidate-74efca802731-clean.png",
+      "source_sha256": "4ccfc491b91626971b88415c9cf03d96c28e875a21d2b2b7509c51898805f27e",
+      "id": "candidate-74efca802731-point05-full",
+      "condition": "full",
+      "image": "images/candidate-74efca802731-point05-full.png",
+      "image_sha256": "b268acf2c2568a2cbde408e632667a7554973185cfcb46e2abd69f15a99ff4fd"
+    },
+    {
+      "point_id": "candidate-74efca802731-point05",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html",
+      "split": "test",
+      "x": 414,
+      "y": 206,
+      "answer": "6",
+      "reference_rgb": [
+        181,
+        212,
+        233
+      ],
+      "swatches": [
+        [
+          17,
+          24,
+          28
+        ],
+        [
+          240,
+          246,
+          253
+        ],
+        [
+          102,
+          171,
+          212
+        ],
+        [
+          36,
+          116,
+          183
+        ],
+        [
+          67,
+          80,
+          89
+        ],
+        [
+          181,
+          212,
+          233
+        ]
+      ],
+      "source_image": "sources/candidate-74efca802731-clean.png",
+      "source_sha256": "4ccfc491b91626971b88415c9cf03d96c28e875a21d2b2b7509c51898805f27e",
+      "id": "candidate-74efca802731-point05-crop",
+      "condition": "crop",
+      "image": "images/candidate-74efca802731-point05-crop.png",
+      "image_sha256": "a7bde7fb9d5972ecce0d88c299bbeabda2af04bcdd232f05af91a1e99275dbe9"
+    },
+    {
+      "point_id": "candidate-74efca802731-point06",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html",
+      "split": "test",
+      "x": 294,
+      "y": 214,
+      "answer": "2",
+      "reference_rgb": [
+        129,
+        186,
+        219
+      ],
+      "swatches": [
+        [
+          66,
+          146,
+          198
+        ],
+        [
+          129,
+          186,
+          219
+        ],
+        [
+          67,
+          80,
+          89
+        ],
+        [
+          17,
+          24,
+          28
+        ],
+        [
+          18,
+          94,
+          166
+        ],
+        [
+          240,
+          246,
+          253
+        ]
+      ],
+      "source_image": "sources/candidate-74efca802731-clean.png",
+      "source_sha256": "4ccfc491b91626971b88415c9cf03d96c28e875a21d2b2b7509c51898805f27e",
+      "id": "candidate-74efca802731-point06-full",
+      "condition": "full",
+      "image": "images/candidate-74efca802731-point06-full.png",
+      "image_sha256": "267dd417ac620d5997630ece6e37823080df5991cf14e11c70d0c8049bbbc4e9"
+    },
+    {
+      "point_id": "candidate-74efca802731-point06",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html",
+      "split": "test",
+      "x": 294,
+      "y": 214,
+      "answer": "2",
+      "reference_rgb": [
+        129,
+        186,
+        219
+      ],
+      "swatches": [
+        [
+          66,
+          146,
+          198
+        ],
+        [
+          129,
+          186,
+          219
+        ],
+        [
+          67,
+          80,
+          89
+        ],
+        [
+          17,
+          24,
+          28
+        ],
+        [
+          18,
+          94,
+          166
+        ],
+        [
+          240,
+          246,
+          253
+        ]
+      ],
+      "source_image": "sources/candidate-74efca802731-clean.png",
+      "source_sha256": "4ccfc491b91626971b88415c9cf03d96c28e875a21d2b2b7509c51898805f27e",
+      "id": "candidate-74efca802731-point06-crop",
+      "condition": "crop",
+      "image": "images/candidate-74efca802731-point06-crop.png",
+      "image_sha256": "81b5832e16113ef5524c240a52cba97d188dd96c279a4b1c5499697c63294347"
+    },
+    {
+      "point_id": "candidate-74efca802731-point07",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html",
+      "split": "test",
+      "x": 454,
+      "y": 230,
+      "answer": "1",
+      "reference_rgb": [
+        174,
+        209,
+        231
+      ],
+      "swatches": [
+        [
+          174,
+          209,
+          231
+        ],
+        [
+          97,
+          167,
+          210
+        ],
+        [
+          240,
+          246,
+          253
+        ],
+        [
+          17,
+          24,
+          28
+        ],
+        [
+          67,
+          80,
+          89
+        ],
+        [
+          33,
+          113,
+          181
+        ]
+      ],
+      "source_image": "sources/candidate-74efca802731-clean.png",
+      "source_sha256": "4ccfc491b91626971b88415c9cf03d96c28e875a21d2b2b7509c51898805f27e",
+      "id": "candidate-74efca802731-point07-full",
+      "condition": "full",
+      "image": "images/candidate-74efca802731-point07-full.png",
+      "image_sha256": "78309025658fff332a1ea39fbacd158651eb9034303c2317797c519225f6553b"
+    },
+    {
+      "point_id": "candidate-74efca802731-point07",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html",
+      "split": "test",
+      "x": 454,
+      "y": 230,
+      "answer": "1",
+      "reference_rgb": [
+        174,
+        209,
+        231
+      ],
+      "swatches": [
+        [
+          174,
+          209,
+          231
+        ],
+        [
+          97,
+          167,
+          210
+        ],
+        [
+          240,
+          246,
+          253
+        ],
+        [
+          17,
+          24,
+          28
+        ],
+        [
+          67,
+          80,
+          89
+        ],
+        [
+          33,
+          113,
+          181
+        ]
+      ],
+      "source_image": "sources/candidate-74efca802731-clean.png",
+      "source_sha256": "4ccfc491b91626971b88415c9cf03d96c28e875a21d2b2b7509c51898805f27e",
+      "id": "candidate-74efca802731-point07-crop",
+      "condition": "crop",
+      "image": "images/candidate-74efca802731-point07-crop.png",
+      "image_sha256": "0e5fa50540072b38dae4ca66c82f62eda8518da7f8c4eb9b6a31e57fd48ce849"
+    },
+    {
+      "point_id": "candidate-622a85836779-point00",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html",
+      "split": "test",
+      "x": 194,
+      "y": 114,
+      "answer": "1",
+      "reference_rgb": [
+        0,
+        0,
+        255
+      ],
+      "swatches": [
+        [
+          0,
+          0,
+          255
+        ],
+        [
+          128,
+          0,
+          0
+        ],
+        [
+          255,
+          89,
+          0
+        ],
+        [
+          57,
+          255,
+          190
+        ],
+        [
+          0,
+          141,
+          255
+        ],
+        [
+          248,
+          245,
+          0
+        ]
+      ],
+      "source_image": "sources/candidate-622a85836779-clean.png",
+      "source_sha256": "4cd140e766cd2997c98b8cc17a0348ccb672a9b4e9c0df51eae9bbe6fb500a17",
+      "id": "candidate-622a85836779-point00-full",
+      "condition": "full",
+      "image": "images/candidate-622a85836779-point00-full.png",
+      "image_sha256": "686a34c7543adfbed04c04f6197c814d450eb20aa6e71aaaefcbad95f2339099"
+    },
+    {
+      "point_id": "candidate-622a85836779-point00",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html",
+      "split": "test",
+      "x": 194,
+      "y": 114,
+      "answer": "1",
+      "reference_rgb": [
+        0,
+        0,
+        255
+      ],
+      "swatches": [
+        [
+          0,
+          0,
+          255
+        ],
+        [
+          128,
+          0,
+          0
+        ],
+        [
+          255,
+          89,
+          0
+        ],
+        [
+          57,
+          255,
+          190
+        ],
+        [
+          0,
+          141,
+          255
+        ],
+        [
+          248,
+          245,
+          0
+        ]
+      ],
+      "source_image": "sources/candidate-622a85836779-clean.png",
+      "source_sha256": "4cd140e766cd2997c98b8cc17a0348ccb672a9b4e9c0df51eae9bbe6fb500a17",
+      "id": "candidate-622a85836779-point00-crop",
+      "condition": "crop",
+      "image": "images/candidate-622a85836779-point00-crop.png",
+      "image_sha256": "4dd98bb5330cedcfab45807a369151cd142803e91a218514f2b9a1f5d7bd7215"
+    },
+    {
+      "point_id": "candidate-622a85836779-point01",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html",
+      "split": "test",
+      "x": 434,
+      "y": 222,
+      "answer": "3",
+      "reference_rgb": [
+        0,
+        0,
+        128
+      ],
+      "swatches": [
+        [
+          218,
+          0,
+          0
+        ],
+        [
+          0,
+          97,
+          255
+        ],
+        [
+          0,
+          0,
+          128
+        ],
+        [
+          248,
+          245,
+          0
+        ],
+        [
+          135,
+          255,
+          112
+        ],
+        [
+          22,
+          255,
+          225
+        ]
+      ],
+      "source_image": "sources/candidate-622a85836779-clean.png",
+      "source_sha256": "4cd140e766cd2997c98b8cc17a0348ccb672a9b4e9c0df51eae9bbe6fb500a17",
+      "id": "candidate-622a85836779-point01-full",
+      "condition": "full",
+      "image": "images/candidate-622a85836779-point01-full.png",
+      "image_sha256": "8a0d07ff27656d17644a88b912a5e11038f91186037ec7d6015ab0ef3b08f269"
+    },
+    {
+      "point_id": "candidate-622a85836779-point01",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html",
+      "split": "test",
+      "x": 434,
+      "y": 222,
+      "answer": "3",
+      "reference_rgb": [
+        0,
+        0,
+        128
+      ],
+      "swatches": [
+        [
+          218,
+          0,
+          0
+        ],
+        [
+          0,
+          97,
+          255
+        ],
+        [
+          0,
+          0,
+          128
+        ],
+        [
+          248,
+          245,
+          0
+        ],
+        [
+          135,
+          255,
+          112
+        ],
+        [
+          22,
+          255,
+          225
+        ]
+      ],
+      "source_image": "sources/candidate-622a85836779-clean.png",
+      "source_sha256": "4cd140e766cd2997c98b8cc17a0348ccb672a9b4e9c0df51eae9bbe6fb500a17",
+      "id": "candidate-622a85836779-point01-crop",
+      "condition": "crop",
+      "image": "images/candidate-622a85836779-point01-crop.png",
+      "image_sha256": "d03db256b3f07d259d38864318bab76f9271349a3c747ef144e73cd71074ccfb"
+    },
+    {
+      "point_id": "candidate-622a85836779-point02",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html",
+      "split": "test",
+      "x": 442,
+      "y": 206,
+      "answer": "2",
+      "reference_rgb": [
+        0,
+        0,
+        128
+      ],
+      "swatches": [
+        [
+          135,
+          255,
+          112
+        ],
+        [
+          0,
+          0,
+          128
+        ],
+        [
+          248,
+          245,
+          0
+        ],
+        [
+          218,
+          0,
+          0
+        ],
+        [
+          22,
+          255,
+          225
+        ],
+        [
+          0,
+          97,
+          255
+        ]
+      ],
+      "source_image": "sources/candidate-622a85836779-clean.png",
+      "source_sha256": "4cd140e766cd2997c98b8cc17a0348ccb672a9b4e9c0df51eae9bbe6fb500a17",
+      "id": "candidate-622a85836779-point02-full",
+      "condition": "full",
+      "image": "images/candidate-622a85836779-point02-full.png",
+      "image_sha256": "d47eacb009a96fd93babc89b4fe0d1c5828a7174a3e7f2a344ce98f37dafc5c8"
+    },
+    {
+      "point_id": "candidate-622a85836779-point02",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html",
+      "split": "test",
+      "x": 442,
+      "y": 206,
+      "answer": "2",
+      "reference_rgb": [
+        0,
+        0,
+        128
+      ],
+      "swatches": [
+        [
+          135,
+          255,
+          112
+        ],
+        [
+          0,
+          0,
+          128
+        ],
+        [
+          248,
+          245,
+          0
+        ],
+        [
+          218,
+          0,
+          0
+        ],
+        [
+          22,
+          255,
+          225
+        ],
+        [
+          0,
+          97,
+          255
+        ]
+      ],
+      "source_image": "sources/candidate-622a85836779-clean.png",
+      "source_sha256": "4cd140e766cd2997c98b8cc17a0348ccb672a9b4e9c0df51eae9bbe6fb500a17",
+      "id": "candidate-622a85836779-point02-crop",
+      "condition": "crop",
+      "image": "images/candidate-622a85836779-point02-crop.png",
+      "image_sha256": "2d92f466dae052cf9a0529e9da8727bb1e5583a129c1d9118dd0fccbd8418d18"
+    },
+    {
+      "point_id": "candidate-622a85836779-point03",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html",
+      "split": "test",
+      "x": 230,
+      "y": 114,
+      "answer": "4",
+      "reference_rgb": [
+        0,
+        0,
+        168
+      ],
+      "swatches": [
+        [
+          154,
+          255,
+          93
+        ],
+        [
+          191,
+          0,
+          0
+        ],
+        [
+          0,
+          129,
+          255
+        ],
+        [
+          0,
+          0,
+          168
+        ],
+        [
+          60,
+          255,
+          186
+        ],
+        [
+          248,
+          245,
+          0
+        ]
+      ],
+      "source_image": "sources/candidate-622a85836779-clean.png",
+      "source_sha256": "4cd140e766cd2997c98b8cc17a0348ccb672a9b4e9c0df51eae9bbe6fb500a17",
+      "id": "candidate-622a85836779-point03-full",
+      "condition": "full",
+      "image": "images/candidate-622a85836779-point03-full.png",
+      "image_sha256": "bf7c7d883baf50f0cf327577e7bcedcd647a0437fe10ad170ee599757615f149"
+    },
+    {
+      "point_id": "candidate-622a85836779-point03",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html",
+      "split": "test",
+      "x": 230,
+      "y": 114,
+      "answer": "4",
+      "reference_rgb": [
+        0,
+        0,
+        168
+      ],
+      "swatches": [
+        [
+          154,
+          255,
+          93
+        ],
+        [
+          191,
+          0,
+          0
+        ],
+        [
+          0,
+          129,
+          255
+        ],
+        [
+          0,
+          0,
+          168
+        ],
+        [
+          60,
+          255,
+          186
+        ],
+        [
+          248,
+          245,
+          0
+        ]
+      ],
+      "source_image": "sources/candidate-622a85836779-clean.png",
+      "source_sha256": "4cd140e766cd2997c98b8cc17a0348ccb672a9b4e9c0df51eae9bbe6fb500a17",
+      "id": "candidate-622a85836779-point03-crop",
+      "condition": "crop",
+      "image": "images/candidate-622a85836779-point03-crop.png",
+      "image_sha256": "1e13a05cce8e7450d581ca8d4c2ddc09a01c1966976315e042334ed98133a8ff"
+    },
+    {
+      "point_id": "candidate-622a85836779-point04",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html",
+      "split": "test",
+      "x": 462,
+      "y": 206,
+      "answer": "6",
+      "reference_rgb": [
+        0,
+        0,
+        128
+      ],
+      "swatches": [
+        [
+          248,
+          245,
+          0
+        ],
+        [
+          135,
+          255,
+          112
+        ],
+        [
+          22,
+          255,
+          225
+        ],
+        [
+          0,
+          97,
+          255
+        ],
+        [
+          218,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          128
+        ]
+      ],
+      "source_image": "sources/candidate-622a85836779-clean.png",
+      "source_sha256": "4cd140e766cd2997c98b8cc17a0348ccb672a9b4e9c0df51eae9bbe6fb500a17",
+      "id": "candidate-622a85836779-point04-full",
+      "condition": "full",
+      "image": "images/candidate-622a85836779-point04-full.png",
+      "image_sha256": "a93656e2238d10c143f66e91d0ef904442190c27341eb2512939c368a06dd092"
+    },
+    {
+      "point_id": "candidate-622a85836779-point04",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html",
+      "split": "test",
+      "x": 462,
+      "y": 206,
+      "answer": "6",
+      "reference_rgb": [
+        0,
+        0,
+        128
+      ],
+      "swatches": [
+        [
+          248,
+          245,
+          0
+        ],
+        [
+          135,
+          255,
+          112
+        ],
+        [
+          22,
+          255,
+          225
+        ],
+        [
+          0,
+          97,
+          255
+        ],
+        [
+          218,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          128
+        ]
+      ],
+      "source_image": "sources/candidate-622a85836779-clean.png",
+      "source_sha256": "4cd140e766cd2997c98b8cc17a0348ccb672a9b4e9c0df51eae9bbe6fb500a17",
+      "id": "candidate-622a85836779-point04-crop",
+      "condition": "crop",
+      "image": "images/candidate-622a85836779-point04-crop.png",
+      "image_sha256": "6f7dc520810ebc749b5faa696c3f3a33a8e3f769cda5d505a11db7cdf0b44c94"
+    },
+    {
+      "point_id": "candidate-622a85836779-point05",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html",
+      "split": "test",
+      "x": 186,
+      "y": 142,
+      "answer": "1",
+      "reference_rgb": [
+        0,
+        0,
+        128
+      ],
+      "swatches": [
+        [
+          0,
+          0,
+          128
+        ],
+        [
+          135,
+          255,
+          112
+        ],
+        [
+          0,
+          97,
+          255
+        ],
+        [
+          22,
+          255,
+          225
+        ],
+        [
+          248,
+          245,
+          0
+        ],
+        [
+          218,
+          0,
+          0
+        ]
+      ],
+      "source_image": "sources/candidate-622a85836779-clean.png",
+      "source_sha256": "4cd140e766cd2997c98b8cc17a0348ccb672a9b4e9c0df51eae9bbe6fb500a17",
+      "id": "candidate-622a85836779-point05-full",
+      "condition": "full",
+      "image": "images/candidate-622a85836779-point05-full.png",
+      "image_sha256": "8bb365ca7d886c30a4a31723fbd21204742d20b3471c26fd34e0fedb5439922e"
+    },
+    {
+      "point_id": "candidate-622a85836779-point05",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html",
+      "split": "test",
+      "x": 186,
+      "y": 142,
+      "answer": "1",
+      "reference_rgb": [
+        0,
+        0,
+        128
+      ],
+      "swatches": [
+        [
+          0,
+          0,
+          128
+        ],
+        [
+          135,
+          255,
+          112
+        ],
+        [
+          0,
+          97,
+          255
+        ],
+        [
+          22,
+          255,
+          225
+        ],
+        [
+          248,
+          245,
+          0
+        ],
+        [
+          218,
+          0,
+          0
+        ]
+      ],
+      "source_image": "sources/candidate-622a85836779-clean.png",
+      "source_sha256": "4cd140e766cd2997c98b8cc17a0348ccb672a9b4e9c0df51eae9bbe6fb500a17",
+      "id": "candidate-622a85836779-point05-crop",
+      "condition": "crop",
+      "image": "images/candidate-622a85836779-point05-crop.png",
+      "image_sha256": "0a9a2da3704e2fd3a33fd9db2091f75264557f6909e7854e1a3dd5dfe2c82bf5"
+    },
+    {
+      "point_id": "candidate-622a85836779-point06",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html",
+      "split": "test",
+      "x": 178,
+      "y": 126,
+      "answer": "2",
+      "reference_rgb": [
+        0,
+        0,
+        141
+      ],
+      "swatches": [
+        [
+          209,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          141
+        ],
+        [
+          248,
+          245,
+          0
+        ],
+        [
+          0,
+          105,
+          255
+        ],
+        [
+          135,
+          255,
+          112
+        ],
+        [
+          22,
+          255,
+          225
+        ]
+      ],
+      "source_image": "sources/candidate-622a85836779-clean.png",
+      "source_sha256": "4cd140e766cd2997c98b8cc17a0348ccb672a9b4e9c0df51eae9bbe6fb500a17",
+      "id": "candidate-622a85836779-point06-full",
+      "condition": "full",
+      "image": "images/candidate-622a85836779-point06-full.png",
+      "image_sha256": "02748206adc9b342c4461fcc8906eda2dc2baf354fe27a7f09fa30b3cb7e7e25"
+    },
+    {
+      "point_id": "candidate-622a85836779-point06",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html",
+      "split": "test",
+      "x": 178,
+      "y": 126,
+      "answer": "2",
+      "reference_rgb": [
+        0,
+        0,
+        141
+      ],
+      "swatches": [
+        [
+          209,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          141
+        ],
+        [
+          248,
+          245,
+          0
+        ],
+        [
+          0,
+          105,
+          255
+        ],
+        [
+          135,
+          255,
+          112
+        ],
+        [
+          22,
+          255,
+          225
+        ]
+      ],
+      "source_image": "sources/candidate-622a85836779-clean.png",
+      "source_sha256": "4cd140e766cd2997c98b8cc17a0348ccb672a9b4e9c0df51eae9bbe6fb500a17",
+      "id": "candidate-622a85836779-point06-crop",
+      "condition": "crop",
+      "image": "images/candidate-622a85836779-point06-crop.png",
+      "image_sha256": "17033d925a1b2e8c7a2813dc19a92029b0a0f97fab5a49abb60366177ff2f3a7"
+    },
+    {
+      "point_id": "candidate-622a85836779-point07",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html",
+      "split": "test",
+      "x": 446,
+      "y": 238,
+      "answer": "5",
+      "reference_rgb": [
+        0,
+        0,
+        132
+      ],
+      "swatches": [
+        [
+          22,
+          255,
+          225
+        ],
+        [
+          209,
+          0,
+          0
+        ],
+        [
+          135,
+          255,
+          112
+        ],
+        [
+          248,
+          245,
+          0
+        ],
+        [
+          0,
+          0,
+          132
+        ],
+        [
+          0,
+          100,
+          255
+        ]
+      ],
+      "source_image": "sources/candidate-622a85836779-clean.png",
+      "source_sha256": "4cd140e766cd2997c98b8cc17a0348ccb672a9b4e9c0df51eae9bbe6fb500a17",
+      "id": "candidate-622a85836779-point07-full",
+      "condition": "full",
+      "image": "images/candidate-622a85836779-point07-full.png",
+      "image_sha256": "8e1b56c8bf2f18b9fa119f54d61cb89cca1c4f28bff82bce34d642431e4b56a4"
+    },
+    {
+      "point_id": "candidate-622a85836779-point07",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html",
+      "split": "test",
+      "x": 446,
+      "y": 238,
+      "answer": "5",
+      "reference_rgb": [
+        0,
+        0,
+        132
+      ],
+      "swatches": [
+        [
+          22,
+          255,
+          225
+        ],
+        [
+          209,
+          0,
+          0
+        ],
+        [
+          135,
+          255,
+          112
+        ],
+        [
+          248,
+          245,
+          0
+        ],
+        [
+          0,
+          0,
+          132
+        ],
+        [
+          0,
+          100,
+          255
+        ]
+      ],
+      "source_image": "sources/candidate-622a85836779-clean.png",
+      "source_sha256": "4cd140e766cd2997c98b8cc17a0348ccb672a9b4e9c0df51eae9bbe6fb500a17",
+      "id": "candidate-622a85836779-point07-crop",
+      "condition": "crop",
+      "image": "images/candidate-622a85836779-point07-crop.png",
+      "image_sha256": "3a002295ee96206045fa9cda0d8b3b734555f109ddc68d4ef24842061bcd4a14"
+    },
+    {
+      "point_id": "candidate-52f614296b98-point00",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html",
+      "split": "test",
+      "x": 414,
+      "y": 242,
+      "answer": "4",
+      "reference_rgb": [
+        255,
+        242,
+        230
+      ],
+      "swatches": [
+        [
+          202,
+          189,
+          176
+        ],
+        [
+          253,
+          175,
+          108
+        ],
+        [
+          250,
+          133,
+          50
+        ],
+        [
+          255,
+          242,
+          230
+        ],
+        [
+          97,
+          92,
+          86
+        ],
+        [
+          225,
+          84,
+          7
+        ]
+      ],
+      "source_image": "sources/candidate-52f614296b98-clean.png",
+      "source_sha256": "c7a29dc3871bccdb5dcc3a53fa214d5ff106bebcc8a33685c328232791b874f8",
+      "id": "candidate-52f614296b98-point00-full",
+      "condition": "full",
+      "image": "images/candidate-52f614296b98-point00-full.png",
+      "image_sha256": "bd9d33d831415321583ac63544ee5a49fea9a9d24633d370d9176b11a6141c71"
+    },
+    {
+      "point_id": "candidate-52f614296b98-point00",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html",
+      "split": "test",
+      "x": 414,
+      "y": 242,
+      "answer": "4",
+      "reference_rgb": [
+        255,
+        242,
+        230
+      ],
+      "swatches": [
+        [
+          202,
+          189,
+          176
+        ],
+        [
+          253,
+          175,
+          108
+        ],
+        [
+          250,
+          133,
+          50
+        ],
+        [
+          255,
+          242,
+          230
+        ],
+        [
+          97,
+          92,
+          86
+        ],
+        [
+          225,
+          84,
+          7
+        ]
+      ],
+      "source_image": "sources/candidate-52f614296b98-clean.png",
+      "source_sha256": "c7a29dc3871bccdb5dcc3a53fa214d5ff106bebcc8a33685c328232791b874f8",
+      "id": "candidate-52f614296b98-point00-crop",
+      "condition": "crop",
+      "image": "images/candidate-52f614296b98-point00-crop.png",
+      "image_sha256": "b18831f85813123c31f865c152b4f9337566e069da4b05d31778ca284fad6fab"
+    },
+    {
+      "point_id": "candidate-52f614296b98-point01",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html",
+      "split": "test",
+      "x": 542,
+      "y": 154,
+      "answer": "2",
+      "reference_rgb": [
+        253,
+        153,
+        77
+      ],
+      "swatches": [
+        [
+          191,
+          179,
+          167
+        ],
+        [
+          253,
+          153,
+          77
+        ],
+        [
+          255,
+          245,
+          235
+        ],
+        [
+          97,
+          92,
+          86
+        ],
+        [
+          253,
+          213,
+          171
+        ],
+        [
+          225,
+          84,
+          7
+        ]
+      ],
+      "source_image": "sources/candidate-52f614296b98-clean.png",
+      "source_sha256": "c7a29dc3871bccdb5dcc3a53fa214d5ff106bebcc8a33685c328232791b874f8",
+      "id": "candidate-52f614296b98-point01-full",
+      "condition": "full",
+      "image": "images/candidate-52f614296b98-point01-full.png",
+      "image_sha256": "1e24b77c9a9a02061dbfa9cc543b754106137ae16c1635597765fbcbf69e479e"
+    },
+    {
+      "point_id": "candidate-52f614296b98-point01",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html",
+      "split": "test",
+      "x": 542,
+      "y": 154,
+      "answer": "2",
+      "reference_rgb": [
+        253,
+        153,
+        77
+      ],
+      "swatches": [
+        [
+          191,
+          179,
+          167
+        ],
+        [
+          253,
+          153,
+          77
+        ],
+        [
+          255,
+          245,
+          235
+        ],
+        [
+          97,
+          92,
+          86
+        ],
+        [
+          253,
+          213,
+          171
+        ],
+        [
+          225,
+          84,
+          7
+        ]
+      ],
+      "source_image": "sources/candidate-52f614296b98-clean.png",
+      "source_sha256": "c7a29dc3871bccdb5dcc3a53fa214d5ff106bebcc8a33685c328232791b874f8",
+      "id": "candidate-52f614296b98-point01-crop",
+      "condition": "crop",
+      "image": "images/candidate-52f614296b98-point01-crop.png",
+      "image_sha256": "2df52a97cc114ba6656225f28d2947c9ef5de26b8765d25654752e9b5fbd28ee"
+    },
+    {
+      "point_id": "candidate-52f614296b98-point02",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html",
+      "split": "test",
+      "x": 546,
+      "y": 138,
+      "answer": "3",
+      "reference_rgb": [
+        253,
+        197,
+        144
+      ],
+      "swatches": [
+        [
+          255,
+          245,
+          235
+        ],
+        [
+          239,
+          102,
+          18
+        ],
+        [
+          253,
+          197,
+          144
+        ],
+        [
+          97,
+          92,
+          86
+        ],
+        [
+          253,
+          153,
+          77
+        ],
+        [
+          191,
+          179,
+          167
+        ]
+      ],
+      "source_image": "sources/candidate-52f614296b98-clean.png",
+      "source_sha256": "c7a29dc3871bccdb5dcc3a53fa214d5ff106bebcc8a33685c328232791b874f8",
+      "id": "candidate-52f614296b98-point02-full",
+      "condition": "full",
+      "image": "images/candidate-52f614296b98-point02-full.png",
+      "image_sha256": "44e4bd5933e94ec99b23fdcee43c979c96b2fd0ea6858671e023c984c5473126"
+    },
+    {
+      "point_id": "candidate-52f614296b98-point02",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html",
+      "split": "test",
+      "x": 546,
+      "y": 138,
+      "answer": "3",
+      "reference_rgb": [
+        253,
+        197,
+        144
+      ],
+      "swatches": [
+        [
+          255,
+          245,
+          235
+        ],
+        [
+          239,
+          102,
+          18
+        ],
+        [
+          253,
+          197,
+          144
+        ],
+        [
+          97,
+          92,
+          86
+        ],
+        [
+          253,
+          153,
+          77
+        ],
+        [
+          191,
+          179,
+          167
+        ]
+      ],
+      "source_image": "sources/candidate-52f614296b98-clean.png",
+      "source_sha256": "c7a29dc3871bccdb5dcc3a53fa214d5ff106bebcc8a33685c328232791b874f8",
+      "id": "candidate-52f614296b98-point02-crop",
+      "condition": "crop",
+      "image": "images/candidate-52f614296b98-point02-crop.png",
+      "image_sha256": "930fc48f6dccbaa4bc23eecf389b787415163d21e34f52408f625d58811b7b71"
+    },
+    {
+      "point_id": "candidate-52f614296b98-point03",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html",
+      "split": "test",
+      "x": 538,
+      "y": 114,
+      "answer": "1",
+      "reference_rgb": [
+        255,
+        238,
+        222
+      ],
+      "swatches": [
+        [
+          255,
+          238,
+          222
+        ],
+        [
+          225,
+          84,
+          7
+        ],
+        [
+          191,
+          179,
+          167
+        ],
+        [
+          250,
+          133,
+          50
+        ],
+        [
+          253,
+          173,
+          105
+        ],
+        [
+          97,
+          92,
+          86
+        ]
+      ],
+      "source_image": "sources/candidate-52f614296b98-clean.png",
+      "source_sha256": "c7a29dc3871bccdb5dcc3a53fa214d5ff106bebcc8a33685c328232791b874f8",
+      "id": "candidate-52f614296b98-point03-full",
+      "condition": "full",
+      "image": "images/candidate-52f614296b98-point03-full.png",
+      "image_sha256": "ad5b31230558518d720866bed14c10fb6a9f397f8c1a534d5cd2105b59528bef"
+    },
+    {
+      "point_id": "candidate-52f614296b98-point03",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html",
+      "split": "test",
+      "x": 538,
+      "y": 114,
+      "answer": "1",
+      "reference_rgb": [
+        255,
+        238,
+        222
+      ],
+      "swatches": [
+        [
+          255,
+          238,
+          222
+        ],
+        [
+          225,
+          84,
+          7
+        ],
+        [
+          191,
+          179,
+          167
+        ],
+        [
+          250,
+          133,
+          50
+        ],
+        [
+          253,
+          173,
+          105
+        ],
+        [
+          97,
+          92,
+          86
+        ]
+      ],
+      "source_image": "sources/candidate-52f614296b98-clean.png",
+      "source_sha256": "c7a29dc3871bccdb5dcc3a53fa214d5ff106bebcc8a33685c328232791b874f8",
+      "id": "candidate-52f614296b98-point03-crop",
+      "condition": "crop",
+      "image": "images/candidate-52f614296b98-point03-crop.png",
+      "image_sha256": "7bca25506a45e5440f900c339b96d030d985afde683b783cb839ece009dd807b"
+    },
+    {
+      "point_id": "candidate-52f614296b98-point04",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html",
+      "split": "test",
+      "x": 406,
+      "y": 158,
+      "answer": "1",
+      "reference_rgb": [
+        255,
+        244,
+        232
+      ],
+      "swatches": [
+        [
+          255,
+          244,
+          232
+        ],
+        [
+          97,
+          92,
+          86
+        ],
+        [
+          202,
+          189,
+          176
+        ],
+        [
+          253,
+          176,
+          110
+        ],
+        [
+          225,
+          84,
+          7
+        ],
+        [
+          251,
+          134,
+          52
+        ]
+      ],
+      "source_image": "sources/candidate-52f614296b98-clean.png",
+      "source_sha256": "c7a29dc3871bccdb5dcc3a53fa214d5ff106bebcc8a33685c328232791b874f8",
+      "id": "candidate-52f614296b98-point04-full",
+      "condition": "full",
+      "image": "images/candidate-52f614296b98-point04-full.png",
+      "image_sha256": "8e8f2cec0cfb46fbb35ce02dd6253569c47d79c5d66bfff97338c28bd8558f3d"
+    },
+    {
+      "point_id": "candidate-52f614296b98-point04",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html",
+      "split": "test",
+      "x": 406,
+      "y": 158,
+      "answer": "1",
+      "reference_rgb": [
+        255,
+        244,
+        232
+      ],
+      "swatches": [
+        [
+          255,
+          244,
+          232
+        ],
+        [
+          97,
+          92,
+          86
+        ],
+        [
+          202,
+          189,
+          176
+        ],
+        [
+          253,
+          176,
+          110
+        ],
+        [
+          225,
+          84,
+          7
+        ],
+        [
+          251,
+          134,
+          52
+        ]
+      ],
+      "source_image": "sources/candidate-52f614296b98-clean.png",
+      "source_sha256": "c7a29dc3871bccdb5dcc3a53fa214d5ff106bebcc8a33685c328232791b874f8",
+      "id": "candidate-52f614296b98-point04-crop",
+      "condition": "crop",
+      "image": "images/candidate-52f614296b98-point04-crop.png",
+      "image_sha256": "4ba1196e3f3006fbb9e8325d7bf4dcd393629522f9d1159603415efbe523c374"
+    },
+    {
+      "point_id": "candidate-52f614296b98-point05",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html",
+      "split": "test",
+      "x": 434,
+      "y": 158,
+      "answer": "5",
+      "reference_rgb": [
+        255,
+        244,
+        232
+      ],
+      "swatches": [
+        [
+          202,
+          189,
+          176
+        ],
+        [
+          225,
+          84,
+          7
+        ],
+        [
+          251,
+          134,
+          52
+        ],
+        [
+          97,
+          92,
+          86
+        ],
+        [
+          255,
+          244,
+          232
+        ],
+        [
+          253,
+          176,
+          110
+        ]
+      ],
+      "source_image": "sources/candidate-52f614296b98-clean.png",
+      "source_sha256": "c7a29dc3871bccdb5dcc3a53fa214d5ff106bebcc8a33685c328232791b874f8",
+      "id": "candidate-52f614296b98-point05-full",
+      "condition": "full",
+      "image": "images/candidate-52f614296b98-point05-full.png",
+      "image_sha256": "8620902694779efead2597a3974e061277cf9980cb86fa9fd3f644e79138395a"
+    },
+    {
+      "point_id": "candidate-52f614296b98-point05",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html",
+      "split": "test",
+      "x": 434,
+      "y": 158,
+      "answer": "5",
+      "reference_rgb": [
+        255,
+        244,
+        232
+      ],
+      "swatches": [
+        [
+          202,
+          189,
+          176
+        ],
+        [
+          225,
+          84,
+          7
+        ],
+        [
+          251,
+          134,
+          52
+        ],
+        [
+          97,
+          92,
+          86
+        ],
+        [
+          255,
+          244,
+          232
+        ],
+        [
+          253,
+          176,
+          110
+        ]
+      ],
+      "source_image": "sources/candidate-52f614296b98-clean.png",
+      "source_sha256": "c7a29dc3871bccdb5dcc3a53fa214d5ff106bebcc8a33685c328232791b874f8",
+      "id": "candidate-52f614296b98-point05-crop",
+      "condition": "crop",
+      "image": "images/candidate-52f614296b98-point05-crop.png",
+      "image_sha256": "fea13b680c0e120549560a448b4dec98324112ed5dbba4f14bf0a36d6b602e57"
+    },
+    {
+      "point_id": "candidate-52f614296b98-point06",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html",
+      "split": "test",
+      "x": 582,
+      "y": 226,
+      "answer": "6",
+      "reference_rgb": [
+        254,
+        229,
+        204
+      ],
+      "swatches": [
+        [
+          253,
+          166,
+          96
+        ],
+        [
+          97,
+          92,
+          86
+        ],
+        [
+          225,
+          84,
+          7
+        ],
+        [
+          191,
+          179,
+          167
+        ],
+        [
+          249,
+          128,
+          45
+        ],
+        [
+          254,
+          229,
+          204
+        ]
+      ],
+      "source_image": "sources/candidate-52f614296b98-clean.png",
+      "source_sha256": "c7a29dc3871bccdb5dcc3a53fa214d5ff106bebcc8a33685c328232791b874f8",
+      "id": "candidate-52f614296b98-point06-full",
+      "condition": "full",
+      "image": "images/candidate-52f614296b98-point06-full.png",
+      "image_sha256": "62b33f82cc3d027b1262705f21f4e5a043b118892f74c252f8b704f2cb84d0c1"
+    },
+    {
+      "point_id": "candidate-52f614296b98-point06",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html",
+      "split": "test",
+      "x": 582,
+      "y": 226,
+      "answer": "6",
+      "reference_rgb": [
+        254,
+        229,
+        204
+      ],
+      "swatches": [
+        [
+          253,
+          166,
+          96
+        ],
+        [
+          97,
+          92,
+          86
+        ],
+        [
+          225,
+          84,
+          7
+        ],
+        [
+          191,
+          179,
+          167
+        ],
+        [
+          249,
+          128,
+          45
+        ],
+        [
+          254,
+          229,
+          204
+        ]
+      ],
+      "source_image": "sources/candidate-52f614296b98-clean.png",
+      "source_sha256": "c7a29dc3871bccdb5dcc3a53fa214d5ff106bebcc8a33685c328232791b874f8",
+      "id": "candidate-52f614296b98-point06-crop",
+      "condition": "crop",
+      "image": "images/candidate-52f614296b98-point06-crop.png",
+      "image_sha256": "d7c85ffa0660122d98391a5f54e4bfc5a226bc7bbbc37d5c49d8d57f28a2f61e"
+    },
+    {
+      "point_id": "candidate-52f614296b98-point07",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html",
+      "split": "test",
+      "x": 222,
+      "y": 126,
+      "answer": "2",
+      "reference_rgb": [
+        254,
+        231,
+        209
+      ],
+      "swatches": [
+        [
+          225,
+          84,
+          7
+        ],
+        [
+          254,
+          231,
+          209
+        ],
+        [
+          191,
+          179,
+          167
+        ],
+        [
+          253,
+          168,
+          99
+        ],
+        [
+          249,
+          129,
+          46
+        ],
+        [
+          97,
+          92,
+          86
+        ]
+      ],
+      "source_image": "sources/candidate-52f614296b98-clean.png",
+      "source_sha256": "c7a29dc3871bccdb5dcc3a53fa214d5ff106bebcc8a33685c328232791b874f8",
+      "id": "candidate-52f614296b98-point07-full",
+      "condition": "full",
+      "image": "images/candidate-52f614296b98-point07-full.png",
+      "image_sha256": "feceda90de260e40df03d86c58334f45f979fe4caae750cfb2f314af11dee002"
+    },
+    {
+      "point_id": "candidate-52f614296b98-point07",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html",
+      "split": "test",
+      "x": 222,
+      "y": 126,
+      "answer": "2",
+      "reference_rgb": [
+        254,
+        231,
+        209
+      ],
+      "swatches": [
+        [
+          225,
+          84,
+          7
+        ],
+        [
+          254,
+          231,
+          209
+        ],
+        [
+          191,
+          179,
+          167
+        ],
+        [
+          253,
+          168,
+          99
+        ],
+        [
+          249,
+          129,
+          46
+        ],
+        [
+          97,
+          92,
+          86
+        ]
+      ],
+      "source_image": "sources/candidate-52f614296b98-clean.png",
+      "source_sha256": "c7a29dc3871bccdb5dcc3a53fa214d5ff106bebcc8a33685c328232791b874f8",
+      "id": "candidate-52f614296b98-point07-crop",
+      "condition": "crop",
+      "image": "images/candidate-52f614296b98-point07-crop.png",
+      "image_sha256": "0518029f65ead4f9b75f60308436ab868fc33c099684fefb664beae92f01972c"
+    },
+    {
+      "point_id": "candidate-6f6d26645448-point00",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 206,
+      "y": 74,
+      "answer": "4",
+      "reference_rgb": [
+        0,
+        100,
+        255
+      ],
+      "swatches": [
+        [
+          197,
+          222,
+          226
+        ],
+        [
+          174,
+          110,
+          110
+        ],
+        [
+          36,
+          255,
+          210
+        ],
+        [
+          0,
+          100,
+          255
+        ],
+        [
+          128,
+          0,
+          0
+        ],
+        [
+          255,
+          234,
+          0
+        ]
+      ],
+      "source_image": "sources/candidate-6f6d26645448-clean.png",
+      "source_sha256": "d3a3e2b46ff62dbf539ac8e2ee4b43576c53c66526df41584a93644a0edff2dd",
+      "id": "candidate-6f6d26645448-point00-full",
+      "condition": "full",
+      "image": "images/candidate-6f6d26645448-point00-full.png",
+      "image_sha256": "259e20e86122b095d166f89f888f22f3c59db39aedc30fc7c8d7246f88df50fd"
+    },
+    {
+      "point_id": "candidate-6f6d26645448-point00",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 206,
+      "y": 74,
+      "answer": "4",
+      "reference_rgb": [
+        0,
+        100,
+        255
+      ],
+      "swatches": [
+        [
+          197,
+          222,
+          226
+        ],
+        [
+          174,
+          110,
+          110
+        ],
+        [
+          36,
+          255,
+          210
+        ],
+        [
+          0,
+          100,
+          255
+        ],
+        [
+          128,
+          0,
+          0
+        ],
+        [
+          255,
+          234,
+          0
+        ]
+      ],
+      "source_image": "sources/candidate-6f6d26645448-clean.png",
+      "source_sha256": "d3a3e2b46ff62dbf539ac8e2ee4b43576c53c66526df41584a93644a0edff2dd",
+      "id": "candidate-6f6d26645448-point00-crop",
+      "condition": "crop",
+      "image": "images/candidate-6f6d26645448-point00-crop.png",
+      "image_sha256": "1b63ead8a4e9b87302de2d1b3dc3d707de3f62c08abf892ebd7fc9f85148e9b7"
+    },
+    {
+      "point_id": "candidate-6f6d26645448-point01",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 558,
+      "y": 246,
+      "answer": "5",
+      "reference_rgb": [
+        182,
+        0,
+        0
+      ],
+      "swatches": [
+        [
+          125,
+          125,
+          181
+        ],
+        [
+          222,
+          243,
+          97
+        ],
+        [
+          255,
+          130,
+          0
+        ],
+        [
+          0,
+          229,
+          248
+        ],
+        [
+          182,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          164
+        ]
+      ],
+      "source_image": "sources/candidate-6f6d26645448-clean.png",
+      "source_sha256": "d3a3e2b46ff62dbf539ac8e2ee4b43576c53c66526df41584a93644a0edff2dd",
+      "id": "candidate-6f6d26645448-point01-full",
+      "condition": "full",
+      "image": "images/candidate-6f6d26645448-point01-full.png",
+      "image_sha256": "8ddf6ead17db989445dedc3bb66d9769c66db1bec79c29c98d134846c0488f82"
+    },
+    {
+      "point_id": "candidate-6f6d26645448-point01",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 558,
+      "y": 246,
+      "answer": "5",
+      "reference_rgb": [
+        182,
+        0,
+        0
+      ],
+      "swatches": [
+        [
+          125,
+          125,
+          181
+        ],
+        [
+          222,
+          243,
+          97
+        ],
+        [
+          255,
+          130,
+          0
+        ],
+        [
+          0,
+          229,
+          248
+        ],
+        [
+          182,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          164
+        ]
+      ],
+      "source_image": "sources/candidate-6f6d26645448-clean.png",
+      "source_sha256": "d3a3e2b46ff62dbf539ac8e2ee4b43576c53c66526df41584a93644a0edff2dd",
+      "id": "candidate-6f6d26645448-point01-crop",
+      "condition": "crop",
+      "image": "images/candidate-6f6d26645448-point01-crop.png",
+      "image_sha256": "26fde29ac524052d2046ea0d743d1abccb5a4757f008577ea94ad99734e498c7"
+    },
+    {
+      "point_id": "candidate-6f6d26645448-point02",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 550,
+      "y": 66,
+      "answer": "6",
+      "reference_rgb": [
+        0,
+        81,
+        255
+      ],
+      "swatches": [
+        [
+          12,
+          245,
+          235
+        ],
+        [
+          128,
+          0,
+          0
+        ],
+        [
+          174,
+          110,
+          110
+        ],
+        [
+          192,
+          221,
+          227
+        ],
+        [
+          255,
+          234,
+          0
+        ],
+        [
+          0,
+          81,
+          255
+        ]
+      ],
+      "source_image": "sources/candidate-6f6d26645448-clean.png",
+      "source_sha256": "d3a3e2b46ff62dbf539ac8e2ee4b43576c53c66526df41584a93644a0edff2dd",
+      "id": "candidate-6f6d26645448-point02-full",
+      "condition": "full",
+      "image": "images/candidate-6f6d26645448-point02-full.png",
+      "image_sha256": "1a6b46a8c1f39cdd7c25dd236d102607dc7332d23d3ccb8613e46e4360839754"
+    },
+    {
+      "point_id": "candidate-6f6d26645448-point02",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 550,
+      "y": 66,
+      "answer": "6",
+      "reference_rgb": [
+        0,
+        81,
+        255
+      ],
+      "swatches": [
+        [
+          12,
+          245,
+          235
+        ],
+        [
+          128,
+          0,
+          0
+        ],
+        [
+          174,
+          110,
+          110
+        ],
+        [
+          192,
+          221,
+          227
+        ],
+        [
+          255,
+          234,
+          0
+        ],
+        [
+          0,
+          81,
+          255
+        ]
+      ],
+      "source_image": "sources/candidate-6f6d26645448-clean.png",
+      "source_sha256": "d3a3e2b46ff62dbf539ac8e2ee4b43576c53c66526df41584a93644a0edff2dd",
+      "id": "candidate-6f6d26645448-point02-crop",
+      "condition": "crop",
+      "image": "images/candidate-6f6d26645448-point02-crop.png",
+      "image_sha256": "9a8925453b23ba5e7bb78330c5b3bf555608ce5c545eb57c22448f64b0fc1525"
+    },
+    {
+      "point_id": "candidate-6f6d26645448-point03",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 522,
+      "y": 134,
+      "answer": "2",
+      "reference_rgb": [
+        57,
+        255,
+        190
+      ],
+      "swatches": [
+        [
+          226,
+          174,
+          173
+        ],
+        [
+          57,
+          255,
+          190
+        ],
+        [
+          91,
+          91,
+          158
+        ],
+        [
+          255,
+          234,
+          0
+        ],
+        [
+          223,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          255
+        ]
+      ],
+      "source_image": "sources/candidate-6f6d26645448-clean.png",
+      "source_sha256": "d3a3e2b46ff62dbf539ac8e2ee4b43576c53c66526df41584a93644a0edff2dd",
+      "id": "candidate-6f6d26645448-point03-full",
+      "condition": "full",
+      "image": "images/candidate-6f6d26645448-point03-full.png",
+      "image_sha256": "b65c2c4b3e4a2e88e63cc084ac3171311b09687f27e3128ff3fdb6a787e5e3b9"
+    },
+    {
+      "point_id": "candidate-6f6d26645448-point03",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 522,
+      "y": 134,
+      "answer": "2",
+      "reference_rgb": [
+        57,
+        255,
+        190
+      ],
+      "swatches": [
+        [
+          226,
+          174,
+          173
+        ],
+        [
+          57,
+          255,
+          190
+        ],
+        [
+          91,
+          91,
+          158
+        ],
+        [
+          255,
+          234,
+          0
+        ],
+        [
+          223,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          255
+        ]
+      ],
+      "source_image": "sources/candidate-6f6d26645448-clean.png",
+      "source_sha256": "d3a3e2b46ff62dbf539ac8e2ee4b43576c53c66526df41584a93644a0edff2dd",
+      "id": "candidate-6f6d26645448-point03-crop",
+      "condition": "crop",
+      "image": "images/candidate-6f6d26645448-point03-crop.png",
+      "image_sha256": "c5758ba2d9916337c86d6d23a126f3bd78622988d7e774ae22cb39edf7592149"
+    },
+    {
+      "point_id": "candidate-6f6d26645448-point04",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 230,
+      "y": 114,
+      "answer": "1",
+      "reference_rgb": [
+        0,
+        0,
+        255
+      ],
+      "swatches": [
+        [
+          0,
+          0,
+          255
+        ],
+        [
+          59,
+          255,
+          187
+        ],
+        [
+          128,
+          0,
+          0
+        ],
+        [
+          91,
+          91,
+          158
+        ],
+        [
+          226,
+          174,
+          173
+        ],
+        [
+          255,
+          234,
+          0
+        ]
+      ],
+      "source_image": "sources/candidate-6f6d26645448-clean.png",
+      "source_sha256": "d3a3e2b46ff62dbf539ac8e2ee4b43576c53c66526df41584a93644a0edff2dd",
+      "id": "candidate-6f6d26645448-point04-full",
+      "condition": "full",
+      "image": "images/candidate-6f6d26645448-point04-full.png",
+      "image_sha256": "44868081c2267cb09d22183f676ddd776cc800bc15c8a09c3df0d4ec6285ec53"
+    },
+    {
+      "point_id": "candidate-6f6d26645448-point04",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 230,
+      "y": 114,
+      "answer": "1",
+      "reference_rgb": [
+        0,
+        0,
+        255
+      ],
+      "swatches": [
+        [
+          0,
+          0,
+          255
+        ],
+        [
+          59,
+          255,
+          187
+        ],
+        [
+          128,
+          0,
+          0
+        ],
+        [
+          91,
+          91,
+          158
+        ],
+        [
+          226,
+          174,
+          173
+        ],
+        [
+          255,
+          234,
+          0
+        ]
+      ],
+      "source_image": "sources/candidate-6f6d26645448-clean.png",
+      "source_sha256": "d3a3e2b46ff62dbf539ac8e2ee4b43576c53c66526df41584a93644a0edff2dd",
+      "id": "candidate-6f6d26645448-point04-crop",
+      "condition": "crop",
+      "image": "images/candidate-6f6d26645448-point04-crop.png",
+      "image_sha256": "c86264ae8f65a7bec6d79a9ecab00a6592d6d4019764b3e69eb1f9e9be604868"
+    },
+    {
+      "point_id": "candidate-6f6d26645448-point05",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 402,
+      "y": 114,
+      "answer": "3",
+      "reference_rgb": [
+        44,
+        255,
+        202
+      ],
+      "swatches": [
+        [
+          103,
+          103,
+          172
+        ],
+        [
+          223,
+          0,
+          0
+        ],
+        [
+          44,
+          255,
+          202
+        ],
+        [
+          222,
+          255,
+          25
+        ],
+        [
+          0,
+          0,
+          255
+        ],
+        [
+          225,
+          213,
+          207
+        ]
+      ],
+      "source_image": "sources/candidate-6f6d26645448-clean.png",
+      "source_sha256": "d3a3e2b46ff62dbf539ac8e2ee4b43576c53c66526df41584a93644a0edff2dd",
+      "id": "candidate-6f6d26645448-point05-full",
+      "condition": "full",
+      "image": "images/candidate-6f6d26645448-point05-full.png",
+      "image_sha256": "6edea999d0f6a0a0f8a15afe7a0532a99eac51c1735a4b45e1d900be1700bfb1"
+    },
+    {
+      "point_id": "candidate-6f6d26645448-point05",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 402,
+      "y": 114,
+      "answer": "3",
+      "reference_rgb": [
+        44,
+        255,
+        202
+      ],
+      "swatches": [
+        [
+          103,
+          103,
+          172
+        ],
+        [
+          223,
+          0,
+          0
+        ],
+        [
+          44,
+          255,
+          202
+        ],
+        [
+          222,
+          255,
+          25
+        ],
+        [
+          0,
+          0,
+          255
+        ],
+        [
+          225,
+          213,
+          207
+        ]
+      ],
+      "source_image": "sources/candidate-6f6d26645448-clean.png",
+      "source_sha256": "d3a3e2b46ff62dbf539ac8e2ee4b43576c53c66526df41584a93644a0edff2dd",
+      "id": "candidate-6f6d26645448-point05-crop",
+      "condition": "crop",
+      "image": "images/candidate-6f6d26645448-point05-crop.png",
+      "image_sha256": "e3f3de249bd3463cec2ca0d918d4bca167946a81f253662a1a33de7d7e6ef476"
+    },
+    {
+      "point_id": "candidate-6f6d26645448-point06",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 590,
+      "y": 230,
+      "answer": "2",
+      "reference_rgb": [
+        128,
+        0,
+        0
+      ],
+      "swatches": [
+        [
+          204,
+          206,
+          225
+        ],
+        [
+          128,
+          0,
+          0
+        ],
+        [
+          0,
+          229,
+          248
+        ],
+        [
+          222,
+          255,
+          25
+        ],
+        [
+          0,
+          0,
+          195
+        ],
+        [
+          86,
+          128,
+          135
+        ]
+      ],
+      "source_image": "sources/candidate-6f6d26645448-clean.png",
+      "source_sha256": "d3a3e2b46ff62dbf539ac8e2ee4b43576c53c66526df41584a93644a0edff2dd",
+      "id": "candidate-6f6d26645448-point06-full",
+      "condition": "full",
+      "image": "images/candidate-6f6d26645448-point06-full.png",
+      "image_sha256": "217ceee88473d490c9905f85f36516182ad029c3d8bfc0ba75d16add9af0e6f5"
+    },
+    {
+      "point_id": "candidate-6f6d26645448-point06",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 590,
+      "y": 230,
+      "answer": "2",
+      "reference_rgb": [
+        128,
+        0,
+        0
+      ],
+      "swatches": [
+        [
+          204,
+          206,
+          225
+        ],
+        [
+          128,
+          0,
+          0
+        ],
+        [
+          0,
+          229,
+          248
+        ],
+        [
+          222,
+          255,
+          25
+        ],
+        [
+          0,
+          0,
+          195
+        ],
+        [
+          86,
+          128,
+          135
+        ]
+      ],
+      "source_image": "sources/candidate-6f6d26645448-clean.png",
+      "source_sha256": "d3a3e2b46ff62dbf539ac8e2ee4b43576c53c66526df41584a93644a0edff2dd",
+      "id": "candidate-6f6d26645448-point06-crop",
+      "condition": "crop",
+      "image": "images/candidate-6f6d26645448-point06-crop.png",
+      "image_sha256": "4de3111e4f359a7e014ece093321afcdfb115505aa1fd6eab0ff41c766a258c3"
+    },
+    {
+      "point_id": "candidate-6f6d26645448-point07",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 558,
+      "y": 146,
+      "answer": "1",
+      "reference_rgb": [
+        0,
+        153,
+        255
+      ],
+      "swatches": [
+        [
+          0,
+          153,
+          255
+        ],
+        [
+          173,
+          255,
+          73
+        ],
+        [
+          223,
+          0,
+          0
+        ],
+        [
+          136,
+          77,
+          109
+        ],
+        [
+          171,
+          182,
+          230
+        ],
+        [
+          0,
+          0,
+          128
+        ]
+      ],
+      "source_image": "sources/candidate-6f6d26645448-clean.png",
+      "source_sha256": "d3a3e2b46ff62dbf539ac8e2ee4b43576c53c66526df41584a93644a0edff2dd",
+      "id": "candidate-6f6d26645448-point07-full",
+      "condition": "full",
+      "image": "images/candidate-6f6d26645448-point07-full.png",
+      "image_sha256": "a197805fef315aa84d86ee9009ce2f332fdce3761c21d01541a2b3e08eb3eb72"
+    },
+    {
+      "point_id": "candidate-6f6d26645448-point07",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 558,
+      "y": 146,
+      "answer": "1",
+      "reference_rgb": [
+        0,
+        153,
+        255
+      ],
+      "swatches": [
+        [
+          0,
+          153,
+          255
+        ],
+        [
+          173,
+          255,
+          73
+        ],
+        [
+          223,
+          0,
+          0
+        ],
+        [
+          136,
+          77,
+          109
+        ],
+        [
+          171,
+          182,
+          230
+        ],
+        [
+          0,
+          0,
+          128
+        ]
+      ],
+      "source_image": "sources/candidate-6f6d26645448-clean.png",
+      "source_sha256": "d3a3e2b46ff62dbf539ac8e2ee4b43576c53c66526df41584a93644a0edff2dd",
+      "id": "candidate-6f6d26645448-point07-crop",
+      "condition": "crop",
+      "image": "images/candidate-6f6d26645448-point07-crop.png",
+      "image_sha256": "81f86951243c154d45891ffef7710bc973459448a7e9f9e69fa474fa8b350356"
+    },
+    {
+      "point_id": "candidate-92e4d7a4cf0f-point00",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html",
+      "split": "test",
+      "x": 222,
+      "y": 114,
+      "answer": "1",
+      "reference_rgb": [
+        221,
+        242,
+        216
+      ],
+      "swatches": [
+        [
+          221,
+          242,
+          216
+        ],
+        [
+          197,
+          204,
+          195
+        ],
+        [
+          96,
+          186,
+          108
+        ],
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          34,
+          138,
+          68
+        ],
+        [
+          162,
+          217,
+          156
+        ]
+      ],
+      "source_image": "sources/candidate-92e4d7a4cf0f-clean.png",
+      "source_sha256": "051b8c8f1d6a2a15a11179871874b0438ddd8ba248fc6260692897ed29b9d233",
+      "id": "candidate-92e4d7a4cf0f-point00-full",
+      "condition": "full",
+      "image": "images/candidate-92e4d7a4cf0f-point00-full.png",
+      "image_sha256": "d6a36d483fa0400e245d24aa273f7cb00f16a6e5cf4634a4c1601d3dffa54051"
+    },
+    {
+      "point_id": "candidate-92e4d7a4cf0f-point00",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html",
+      "split": "test",
+      "x": 222,
+      "y": 114,
+      "answer": "1",
+      "reference_rgb": [
+        221,
+        242,
+        216
+      ],
+      "swatches": [
+        [
+          221,
+          242,
+          216
+        ],
+        [
+          197,
+          204,
+          195
+        ],
+        [
+          96,
+          186,
+          108
+        ],
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          34,
+          138,
+          68
+        ],
+        [
+          162,
+          217,
+          156
+        ]
+      ],
+      "source_image": "sources/candidate-92e4d7a4cf0f-clean.png",
+      "source_sha256": "051b8c8f1d6a2a15a11179871874b0438ddd8ba248fc6260692897ed29b9d233",
+      "id": "candidate-92e4d7a4cf0f-point00-crop",
+      "condition": "crop",
+      "image": "images/candidate-92e4d7a4cf0f-point00-crop.png",
+      "image_sha256": "2a600b6bd85bf62d67292cb79bfe85866726650a6779c1e684a69444ee3fe0b7"
+    },
+    {
+      "point_id": "candidate-92e4d7a4cf0f-point01",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html",
+      "split": "test",
+      "x": 458,
+      "y": 126,
+      "answer": "6",
+      "reference_rgb": [
+        226,
+        244,
+        221
+      ],
+      "swatches": [
+        [
+          35,
+          139,
+          69
+        ],
+        [
+          197,
+          204,
+          195
+        ],
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          99,
+          188,
+          110
+        ],
+        [
+          167,
+          219,
+          160
+        ],
+        [
+          226,
+          244,
+          221
+        ]
+      ],
+      "source_image": "sources/candidate-92e4d7a4cf0f-clean.png",
+      "source_sha256": "051b8c8f1d6a2a15a11179871874b0438ddd8ba248fc6260692897ed29b9d233",
+      "id": "candidate-92e4d7a4cf0f-point01-full",
+      "condition": "full",
+      "image": "images/candidate-92e4d7a4cf0f-point01-full.png",
+      "image_sha256": "7041ff9314ca42bf0de4a3c191689971f263c0b51dd9b05e262f88a3851af996"
+    },
+    {
+      "point_id": "candidate-92e4d7a4cf0f-point01",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html",
+      "split": "test",
+      "x": 458,
+      "y": 126,
+      "answer": "6",
+      "reference_rgb": [
+        226,
+        244,
+        221
+      ],
+      "swatches": [
+        [
+          35,
+          139,
+          69
+        ],
+        [
+          197,
+          204,
+          195
+        ],
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          99,
+          188,
+          110
+        ],
+        [
+          167,
+          219,
+          160
+        ],
+        [
+          226,
+          244,
+          221
+        ]
+      ],
+      "source_image": "sources/candidate-92e4d7a4cf0f-clean.png",
+      "source_sha256": "051b8c8f1d6a2a15a11179871874b0438ddd8ba248fc6260692897ed29b9d233",
+      "id": "candidate-92e4d7a4cf0f-point01-crop",
+      "condition": "crop",
+      "image": "images/candidate-92e4d7a4cf0f-point01-crop.png",
+      "image_sha256": "c4e3bd17326ea2fdc056403b05ab270e1cede320155e607289ff2f1e61bfaf8c"
+    },
+    {
+      "point_id": "candidate-92e4d7a4cf0f-point02",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html",
+      "split": "test",
+      "x": 270,
+      "y": 118,
+      "answer": "2",
+      "reference_rgb": [
+        142,
+        208,
+        139
+      ],
+      "swatches": [
+        [
+          197,
+          204,
+          195
+        ],
+        [
+          142,
+          208,
+          139
+        ],
+        [
+          13,
+          120,
+          54
+        ],
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          245,
+          251,
+          242
+        ],
+        [
+          52,
+          157,
+          83
+        ]
+      ],
+      "source_image": "sources/candidate-92e4d7a4cf0f-clean.png",
+      "source_sha256": "051b8c8f1d6a2a15a11179871874b0438ddd8ba248fc6260692897ed29b9d233",
+      "id": "candidate-92e4d7a4cf0f-point02-full",
+      "condition": "full",
+      "image": "images/candidate-92e4d7a4cf0f-point02-full.png",
+      "image_sha256": "c6c3880ed59c392a681a14a360f32c35186d0797762cedc26f8b2ba264de0ae9"
+    },
+    {
+      "point_id": "candidate-92e4d7a4cf0f-point02",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html",
+      "split": "test",
+      "x": 270,
+      "y": 118,
+      "answer": "2",
+      "reference_rgb": [
+        142,
+        208,
+        139
+      ],
+      "swatches": [
+        [
+          197,
+          204,
+          195
+        ],
+        [
+          142,
+          208,
+          139
+        ],
+        [
+          13,
+          120,
+          54
+        ],
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          245,
+          251,
+          242
+        ],
+        [
+          52,
+          157,
+          83
+        ]
+      ],
+      "source_image": "sources/candidate-92e4d7a4cf0f-clean.png",
+      "source_sha256": "051b8c8f1d6a2a15a11179871874b0438ddd8ba248fc6260692897ed29b9d233",
+      "id": "candidate-92e4d7a4cf0f-point02-crop",
+      "condition": "crop",
+      "image": "images/candidate-92e4d7a4cf0f-point02-crop.png",
+      "image_sha256": "7e67381eba3ecde88371e5a988fbac22665fb659b192bdc60fbac75a8d48d14b"
+    },
+    {
+      "point_id": "candidate-92e4d7a4cf0f-point03",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html",
+      "split": "test",
+      "x": 414,
+      "y": 218,
+      "answer": "5",
+      "reference_rgb": [
+        186,
+        227,
+        179
+      ],
+      "swatches": [
+        [
+          245,
+          251,
+          242
+        ],
+        [
+          24,
+          130,
+          61
+        ],
+        [
+          132,
+          204,
+          131
+        ],
+        [
+          74,
+          175,
+          97
+        ],
+        [
+          186,
+          227,
+          179
+        ],
+        [
+          0,
+          68,
+          27
+        ]
+      ],
+      "source_image": "sources/candidate-92e4d7a4cf0f-clean.png",
+      "source_sha256": "051b8c8f1d6a2a15a11179871874b0438ddd8ba248fc6260692897ed29b9d233",
+      "id": "candidate-92e4d7a4cf0f-point03-full",
+      "condition": "full",
+      "image": "images/candidate-92e4d7a4cf0f-point03-full.png",
+      "image_sha256": "e517b86516c86efdad7aea98933dd0ec60cdd3cd2c2f38cc3c552db60b9f93e6"
+    },
+    {
+      "point_id": "candidate-92e4d7a4cf0f-point03",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html",
+      "split": "test",
+      "x": 414,
+      "y": 218,
+      "answer": "5",
+      "reference_rgb": [
+        186,
+        227,
+        179
+      ],
+      "swatches": [
+        [
+          245,
+          251,
+          242
+        ],
+        [
+          24,
+          130,
+          61
+        ],
+        [
+          132,
+          204,
+          131
+        ],
+        [
+          74,
+          175,
+          97
+        ],
+        [
+          186,
+          227,
+          179
+        ],
+        [
+          0,
+          68,
+          27
+        ]
+      ],
+      "source_image": "sources/candidate-92e4d7a4cf0f-clean.png",
+      "source_sha256": "051b8c8f1d6a2a15a11179871874b0438ddd8ba248fc6260692897ed29b9d233",
+      "id": "candidate-92e4d7a4cf0f-point03-crop",
+      "condition": "crop",
+      "image": "images/candidate-92e4d7a4cf0f-point03-crop.png",
+      "image_sha256": "673143c407ede5ac9296b7d11a25c0eb397170b26c523dbd9a72a362189bc132"
+    },
+    {
+      "point_id": "candidate-92e4d7a4cf0f-point04",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html",
+      "split": "test",
+      "x": 538,
+      "y": 142,
+      "answer": "3",
+      "reference_rgb": [
+        155,
+        214,
+        150
+      ],
+      "swatches": [
+        [
+          201,
+          234,
+          194
+        ],
+        [
+          245,
+          251,
+          242
+        ],
+        [
+          155,
+          214,
+          150
+        ],
+        [
+          17,
+          123,
+          56
+        ],
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          58,
+          163,
+          87
+        ]
+      ],
+      "source_image": "sources/candidate-92e4d7a4cf0f-clean.png",
+      "source_sha256": "051b8c8f1d6a2a15a11179871874b0438ddd8ba248fc6260692897ed29b9d233",
+      "id": "candidate-92e4d7a4cf0f-point04-full",
+      "condition": "full",
+      "image": "images/candidate-92e4d7a4cf0f-point04-full.png",
+      "image_sha256": "ce20e55e7cc6b832501e68150cf486141c9b23d97b468c29faf5b449eec2ad7a"
+    },
+    {
+      "point_id": "candidate-92e4d7a4cf0f-point04",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html",
+      "split": "test",
+      "x": 538,
+      "y": 142,
+      "answer": "3",
+      "reference_rgb": [
+        155,
+        214,
+        150
+      ],
+      "swatches": [
+        [
+          201,
+          234,
+          194
+        ],
+        [
+          245,
+          251,
+          242
+        ],
+        [
+          155,
+          214,
+          150
+        ],
+        [
+          17,
+          123,
+          56
+        ],
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          58,
+          163,
+          87
+        ]
+      ],
+      "source_image": "sources/candidate-92e4d7a4cf0f-clean.png",
+      "source_sha256": "051b8c8f1d6a2a15a11179871874b0438ddd8ba248fc6260692897ed29b9d233",
+      "id": "candidate-92e4d7a4cf0f-point04-crop",
+      "condition": "crop",
+      "image": "images/candidate-92e4d7a4cf0f-point04-crop.png",
+      "image_sha256": "a92cfe62f31cdcfd152cf31dc16c42dc6d8c7129ab11d07315f8cfcf4ff61c8f"
+    },
+    {
+      "point_id": "candidate-92e4d7a4cf0f-point05",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html",
+      "split": "test",
+      "x": 606,
+      "y": 222,
+      "answer": "4",
+      "reference_rgb": [
+        212,
+        238,
+        206
+      ],
+      "swatches": [
+        [
+          245,
+          251,
+          242
+        ],
+        [
+          155,
+          214,
+          150
+        ],
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          212,
+          238,
+          206
+        ],
+        [
+          91,
+          184,
+          106
+        ],
+        [
+          32,
+          136,
+          67
+        ]
+      ],
+      "source_image": "sources/candidate-92e4d7a4cf0f-clean.png",
+      "source_sha256": "051b8c8f1d6a2a15a11179871874b0438ddd8ba248fc6260692897ed29b9d233",
+      "id": "candidate-92e4d7a4cf0f-point05-full",
+      "condition": "full",
+      "image": "images/candidate-92e4d7a4cf0f-point05-full.png",
+      "image_sha256": "e52a19a497be82163e078ede6b8755e0fb146cf8e853389135c7d07bccf76824"
+    },
+    {
+      "point_id": "candidate-92e4d7a4cf0f-point05",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html",
+      "split": "test",
+      "x": 606,
+      "y": 222,
+      "answer": "4",
+      "reference_rgb": [
+        212,
+        238,
+        206
+      ],
+      "swatches": [
+        [
+          245,
+          251,
+          242
+        ],
+        [
+          155,
+          214,
+          150
+        ],
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          212,
+          238,
+          206
+        ],
+        [
+          91,
+          184,
+          106
+        ],
+        [
+          32,
+          136,
+          67
+        ]
+      ],
+      "source_image": "sources/candidate-92e4d7a4cf0f-clean.png",
+      "source_sha256": "051b8c8f1d6a2a15a11179871874b0438ddd8ba248fc6260692897ed29b9d233",
+      "id": "candidate-92e4d7a4cf0f-point05-crop",
+      "condition": "crop",
+      "image": "images/candidate-92e4d7a4cf0f-point05-crop.png",
+      "image_sha256": "48fc747b6b21f6a76b57a6ef14195a335e73868dda571b73457636f4a6a4c5fa"
+    },
+    {
+      "point_id": "candidate-92e4d7a4cf0f-point06",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html",
+      "split": "test",
+      "x": 482,
+      "y": 66,
+      "answer": "2",
+      "reference_rgb": [
+        243,
+        250,
+        240
+      ],
+      "swatches": [
+        [
+          112,
+          194,
+          116
+        ],
+        [
+          243,
+          250,
+          240
+        ],
+        [
+          180,
+          225,
+          173
+        ],
+        [
+          6,
+          114,
+          48
+        ],
+        [
+          40,
+          144,
+          73
+        ],
+        [
+          0,
+          68,
+          27
+        ]
+      ],
+      "source_image": "sources/candidate-92e4d7a4cf0f-clean.png",
+      "source_sha256": "051b8c8f1d6a2a15a11179871874b0438ddd8ba248fc6260692897ed29b9d233",
+      "id": "candidate-92e4d7a4cf0f-point06-full",
+      "condition": "full",
+      "image": "images/candidate-92e4d7a4cf0f-point06-full.png",
+      "image_sha256": "28469047c091eb0c6455035da53f4ce81d9a3fe7c67080b7c39cb37ca20739d3"
+    },
+    {
+      "point_id": "candidate-92e4d7a4cf0f-point06",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html",
+      "split": "test",
+      "x": 482,
+      "y": 66,
+      "answer": "2",
+      "reference_rgb": [
+        243,
+        250,
+        240
+      ],
+      "swatches": [
+        [
+          112,
+          194,
+          116
+        ],
+        [
+          243,
+          250,
+          240
+        ],
+        [
+          180,
+          225,
+          173
+        ],
+        [
+          6,
+          114,
+          48
+        ],
+        [
+          40,
+          144,
+          73
+        ],
+        [
+          0,
+          68,
+          27
+        ]
+      ],
+      "source_image": "sources/candidate-92e4d7a4cf0f-clean.png",
+      "source_sha256": "051b8c8f1d6a2a15a11179871874b0438ddd8ba248fc6260692897ed29b9d233",
+      "id": "candidate-92e4d7a4cf0f-point06-crop",
+      "condition": "crop",
+      "image": "images/candidate-92e4d7a4cf0f-point06-crop.png",
+      "image_sha256": "71063ba453091bfda3d21ceb0f6273c1834a88212a8b9d31403888491257868c"
+    },
+    {
+      "point_id": "candidate-92e4d7a4cf0f-point07",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html",
+      "split": "test",
+      "x": 582,
+      "y": 70,
+      "answer": "1",
+      "reference_rgb": [
+        242,
+        250,
+        240
+      ],
+      "swatches": [
+        [
+          242,
+          250,
+          240
+        ],
+        [
+          39,
+          143,
+          72
+        ],
+        [
+          6,
+          114,
+          48
+        ],
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          180,
+          225,
+          173
+        ],
+        [
+          110,
+          193,
+          115
+        ]
+      ],
+      "source_image": "sources/candidate-92e4d7a4cf0f-clean.png",
+      "source_sha256": "051b8c8f1d6a2a15a11179871874b0438ddd8ba248fc6260692897ed29b9d233",
+      "id": "candidate-92e4d7a4cf0f-point07-full",
+      "condition": "full",
+      "image": "images/candidate-92e4d7a4cf0f-point07-full.png",
+      "image_sha256": "348bc0cd7b260a19512978691626f0fad1df1f5c8bd58f9f95f208cc007273b5"
+    },
+    {
+      "point_id": "candidate-92e4d7a4cf0f-point07",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html",
+      "split": "test",
+      "x": 582,
+      "y": 70,
+      "answer": "1",
+      "reference_rgb": [
+        242,
+        250,
+        240
+      ],
+      "swatches": [
+        [
+          242,
+          250,
+          240
+        ],
+        [
+          39,
+          143,
+          72
+        ],
+        [
+          6,
+          114,
+          48
+        ],
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          180,
+          225,
+          173
+        ],
+        [
+          110,
+          193,
+          115
+        ]
+      ],
+      "source_image": "sources/candidate-92e4d7a4cf0f-clean.png",
+      "source_sha256": "051b8c8f1d6a2a15a11179871874b0438ddd8ba248fc6260692897ed29b9d233",
+      "id": "candidate-92e4d7a4cf0f-point07-crop",
+      "condition": "crop",
+      "image": "images/candidate-92e4d7a4cf0f-point07-crop.png",
+      "image_sha256": "d8fb09b5ed040722b0c3d98135b7d9ca8ed809611bb9d01143e0e34dfee792e8"
+    },
+    {
+      "point_id": "candidate-39dbf1eabfb5-point00",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 206,
+      "y": 70,
+      "answer": "4",
+      "reference_rgb": [
+        231,
+        246,
+        227
+      ],
+      "swatches": [
+        [
+          102,
+          189,
+          114
+        ],
+        [
+          64,
+          112,
+          83
+        ],
+        [
+          17,
+          115,
+          55
+        ],
+        [
+          231,
+          246,
+          227
+        ],
+        [
+          173,
+          187,
+          177
+        ],
+        [
+          0,
+          68,
+          27
+        ]
+      ],
+      "source_image": "sources/candidate-39dbf1eabfb5-clean.png",
+      "source_sha256": "4e9aaf1e29ad2e1bb19780d3c54fdc37da9b00e0c69f7bd4363ec421ff93e621",
+      "id": "candidate-39dbf1eabfb5-point00-full",
+      "condition": "full",
+      "image": "images/candidate-39dbf1eabfb5-point00-full.png",
+      "image_sha256": "d3e0f68dfe05b5be84988e62c56ef54f10f2b303cddffea6845cfb807d9d31f4"
+    },
+    {
+      "point_id": "candidate-39dbf1eabfb5-point00",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 206,
+      "y": 70,
+      "answer": "4",
+      "reference_rgb": [
+        231,
+        246,
+        227
+      ],
+      "swatches": [
+        [
+          102,
+          189,
+          114
+        ],
+        [
+          64,
+          112,
+          83
+        ],
+        [
+          17,
+          115,
+          55
+        ],
+        [
+          231,
+          246,
+          227
+        ],
+        [
+          173,
+          187,
+          177
+        ],
+        [
+          0,
+          68,
+          27
+        ]
+      ],
+      "source_image": "sources/candidate-39dbf1eabfb5-clean.png",
+      "source_sha256": "4e9aaf1e29ad2e1bb19780d3c54fdc37da9b00e0c69f7bd4363ec421ff93e621",
+      "id": "candidate-39dbf1eabfb5-point00-crop",
+      "condition": "crop",
+      "image": "images/candidate-39dbf1eabfb5-point00-crop.png",
+      "image_sha256": "dc770642e36fb793dd930443ba8fae4032fb901bb86980d0123a2ed384541f88"
+    },
+    {
+      "point_id": "candidate-39dbf1eabfb5-point01",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 206,
+      "y": 122,
+      "answer": "5",
+      "reference_rgb": [
+        204,
+        235,
+        198
+      ],
+      "swatches": [
+        [
+          56,
+          107,
+          76
+        ],
+        [
+          152,
+          170,
+          160
+        ],
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          245,
+          251,
+          242
+        ],
+        [
+          204,
+          235,
+          198
+        ],
+        [
+          86,
+          181,
+          103
+        ]
+      ],
+      "source_image": "sources/candidate-39dbf1eabfb5-clean.png",
+      "source_sha256": "4e9aaf1e29ad2e1bb19780d3c54fdc37da9b00e0c69f7bd4363ec421ff93e621",
+      "id": "candidate-39dbf1eabfb5-point01-full",
+      "condition": "full",
+      "image": "images/candidate-39dbf1eabfb5-point01-full.png",
+      "image_sha256": "45d7b2f626a4ecbeba8f4c346dbb84151acd0921746482c0228cda6b958c0ffc"
+    },
+    {
+      "point_id": "candidate-39dbf1eabfb5-point01",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 206,
+      "y": 122,
+      "answer": "5",
+      "reference_rgb": [
+        204,
+        235,
+        198
+      ],
+      "swatches": [
+        [
+          56,
+          107,
+          76
+        ],
+        [
+          152,
+          170,
+          160
+        ],
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          245,
+          251,
+          242
+        ],
+        [
+          204,
+          235,
+          198
+        ],
+        [
+          86,
+          181,
+          103
+        ]
+      ],
+      "source_image": "sources/candidate-39dbf1eabfb5-clean.png",
+      "source_sha256": "4e9aaf1e29ad2e1bb19780d3c54fdc37da9b00e0c69f7bd4363ec421ff93e621",
+      "id": "candidate-39dbf1eabfb5-point01-crop",
+      "condition": "crop",
+      "image": "images/candidate-39dbf1eabfb5-point01-crop.png",
+      "image_sha256": "a5194704df57672a9a83f07a73f2161d992c418a1cd26cb665891eade7dd5374"
+    },
+    {
+      "point_id": "candidate-39dbf1eabfb5-point02",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 550,
+      "y": 114,
+      "answer": "2",
+      "reference_rgb": [
+        237,
+        248,
+        233
+      ],
+      "swatches": [
+        [
+          105,
+          135,
+          117
+        ],
+        [
+          237,
+          248,
+          233
+        ],
+        [
+          179,
+          189,
+          180
+        ],
+        [
+          64,
+          112,
+          83
+        ],
+        [
+          106,
+          191,
+          115
+        ],
+        [
+          0,
+          68,
+          27
+        ]
+      ],
+      "source_image": "sources/candidate-39dbf1eabfb5-clean.png",
+      "source_sha256": "4e9aaf1e29ad2e1bb19780d3c54fdc37da9b00e0c69f7bd4363ec421ff93e621",
+      "id": "candidate-39dbf1eabfb5-point02-full",
+      "condition": "full",
+      "image": "images/candidate-39dbf1eabfb5-point02-full.png",
+      "image_sha256": "c0af625ca60ab5775323db7bf1ce07645ce7ee3efef57cb1c16aca7554c499df"
+    },
+    {
+      "point_id": "candidate-39dbf1eabfb5-point02",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 550,
+      "y": 114,
+      "answer": "2",
+      "reference_rgb": [
+        237,
+        248,
+        233
+      ],
+      "swatches": [
+        [
+          105,
+          135,
+          117
+        ],
+        [
+          237,
+          248,
+          233
+        ],
+        [
+          179,
+          189,
+          180
+        ],
+        [
+          64,
+          112,
+          83
+        ],
+        [
+          106,
+          191,
+          115
+        ],
+        [
+          0,
+          68,
+          27
+        ]
+      ],
+      "source_image": "sources/candidate-39dbf1eabfb5-clean.png",
+      "source_sha256": "4e9aaf1e29ad2e1bb19780d3c54fdc37da9b00e0c69f7bd4363ec421ff93e621",
+      "id": "candidate-39dbf1eabfb5-point02-crop",
+      "condition": "crop",
+      "image": "images/candidate-39dbf1eabfb5-point02-crop.png",
+      "image_sha256": "5b7e48dbd0fb4cd5696790d1c722867dc8f2bf7c85b7f3a0d8ef4e2bbc798f8d"
+    },
+    {
+      "point_id": "candidate-39dbf1eabfb5-point03",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 590,
+      "y": 218,
+      "answer": "1",
+      "reference_rgb": [
+        226,
+        244,
+        221
+      ],
+      "swatches": [
+        [
+          226,
+          244,
+          221
+        ],
+        [
+          132,
+          160,
+          144
+        ],
+        [
+          172,
+          181,
+          175
+        ],
+        [
+          100,
+          188,
+          110
+        ],
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          60,
+          110,
+          80
+        ]
+      ],
+      "source_image": "sources/candidate-39dbf1eabfb5-clean.png",
+      "source_sha256": "4e9aaf1e29ad2e1bb19780d3c54fdc37da9b00e0c69f7bd4363ec421ff93e621",
+      "id": "candidate-39dbf1eabfb5-point03-full",
+      "condition": "full",
+      "image": "images/candidate-39dbf1eabfb5-point03-full.png",
+      "image_sha256": "e074b563b0d0f7a7ecfd2496e39d5809c7734a8f196cb64a5620984923b9adb0"
+    },
+    {
+      "point_id": "candidate-39dbf1eabfb5-point03",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 590,
+      "y": 218,
+      "answer": "1",
+      "reference_rgb": [
+        226,
+        244,
+        221
+      ],
+      "swatches": [
+        [
+          226,
+          244,
+          221
+        ],
+        [
+          132,
+          160,
+          144
+        ],
+        [
+          172,
+          181,
+          175
+        ],
+        [
+          100,
+          188,
+          110
+        ],
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          60,
+          110,
+          80
+        ]
+      ],
+      "source_image": "sources/candidate-39dbf1eabfb5-clean.png",
+      "source_sha256": "4e9aaf1e29ad2e1bb19780d3c54fdc37da9b00e0c69f7bd4363ec421ff93e621",
+      "id": "candidate-39dbf1eabfb5-point03-crop",
+      "condition": "crop",
+      "image": "images/candidate-39dbf1eabfb5-point03-crop.png",
+      "image_sha256": "381460b7ce80646fc5a86526e49392246f88f8c3340d629a36f180a2ad2bbc0b"
+    },
+    {
+      "point_id": "candidate-39dbf1eabfb5-point04",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 230,
+      "y": 114,
+      "answer": "6",
+      "reference_rgb": [
+        232,
+        246,
+        227
+      ],
+      "swatches": [
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          64,
+          112,
+          83
+        ],
+        [
+          104,
+          190,
+          112
+        ],
+        [
+          176,
+          186,
+          179
+        ],
+        [
+          105,
+          135,
+          117
+        ],
+        [
+          232,
+          246,
+          227
+        ]
+      ],
+      "source_image": "sources/candidate-39dbf1eabfb5-clean.png",
+      "source_sha256": "4e9aaf1e29ad2e1bb19780d3c54fdc37da9b00e0c69f7bd4363ec421ff93e621",
+      "id": "candidate-39dbf1eabfb5-point04-full",
+      "condition": "full",
+      "image": "images/candidate-39dbf1eabfb5-point04-full.png",
+      "image_sha256": "c220881b1015842a9a70fd0ffe6ea5bed5952cd8986a25bf67fde30ae83256a7"
+    },
+    {
+      "point_id": "candidate-39dbf1eabfb5-point04",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 230,
+      "y": 114,
+      "answer": "6",
+      "reference_rgb": [
+        232,
+        246,
+        227
+      ],
+      "swatches": [
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          64,
+          112,
+          83
+        ],
+        [
+          104,
+          190,
+          112
+        ],
+        [
+          176,
+          186,
+          179
+        ],
+        [
+          105,
+          135,
+          117
+        ],
+        [
+          232,
+          246,
+          227
+        ]
+      ],
+      "source_image": "sources/candidate-39dbf1eabfb5-clean.png",
+      "source_sha256": "4e9aaf1e29ad2e1bb19780d3c54fdc37da9b00e0c69f7bd4363ec421ff93e621",
+      "id": "candidate-39dbf1eabfb5-point04-crop",
+      "condition": "crop",
+      "image": "images/candidate-39dbf1eabfb5-point04-crop.png",
+      "image_sha256": "0cc6f0c0096d9b1f2cf5550077b4615f2bd938cfc4856d7e23d19310b119f699"
+    },
+    {
+      "point_id": "candidate-39dbf1eabfb5-point05",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 550,
+      "y": 66,
+      "answer": "3",
+      "reference_rgb": [
+        205,
+        236,
+        199
+      ],
+      "swatches": [
+        [
+          245,
+          251,
+          242
+        ],
+        [
+          87,
+          181,
+          103
+        ],
+        [
+          205,
+          236,
+          199
+        ],
+        [
+          56,
+          107,
+          76
+        ],
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          152,
+          170,
+          160
+        ]
+      ],
+      "source_image": "sources/candidate-39dbf1eabfb5-clean.png",
+      "source_sha256": "4e9aaf1e29ad2e1bb19780d3c54fdc37da9b00e0c69f7bd4363ec421ff93e621",
+      "id": "candidate-39dbf1eabfb5-point05-full",
+      "condition": "full",
+      "image": "images/candidate-39dbf1eabfb5-point05-full.png",
+      "image_sha256": "c825819f28fd1fca8a66d770bfd21fb231f9d53b2068dd18afa46a3a9b23ae24"
+    },
+    {
+      "point_id": "candidate-39dbf1eabfb5-point05",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 550,
+      "y": 66,
+      "answer": "3",
+      "reference_rgb": [
+        205,
+        236,
+        199
+      ],
+      "swatches": [
+        [
+          245,
+          251,
+          242
+        ],
+        [
+          87,
+          181,
+          103
+        ],
+        [
+          205,
+          236,
+          199
+        ],
+        [
+          56,
+          107,
+          76
+        ],
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          152,
+          170,
+          160
+        ]
+      ],
+      "source_image": "sources/candidate-39dbf1eabfb5-clean.png",
+      "source_sha256": "4e9aaf1e29ad2e1bb19780d3c54fdc37da9b00e0c69f7bd4363ec421ff93e621",
+      "id": "candidate-39dbf1eabfb5-point05-crop",
+      "condition": "crop",
+      "image": "images/candidate-39dbf1eabfb5-point05-crop.png",
+      "image_sha256": "f1b4b9669a21e1f20f78e275a5ab58d1450a45756a5d26d295db5044bcfdcc70"
+    },
+    {
+      "point_id": "candidate-39dbf1eabfb5-point06",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 558,
+      "y": 146,
+      "answer": "2",
+      "reference_rgb": [
+        104,
+        190,
+        112
+      ],
+      "swatches": [
+        [
+          182,
+          191,
+          183
+        ],
+        [
+          104,
+          190,
+          112
+        ],
+        [
+          64,
+          112,
+          83
+        ],
+        [
+          245,
+          251,
+          242
+        ],
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          140,
+          165,
+          150
+        ]
+      ],
+      "source_image": "sources/candidate-39dbf1eabfb5-clean.png",
+      "source_sha256": "4e9aaf1e29ad2e1bb19780d3c54fdc37da9b00e0c69f7bd4363ec421ff93e621",
+      "id": "candidate-39dbf1eabfb5-point06-full",
+      "condition": "full",
+      "image": "images/candidate-39dbf1eabfb5-point06-full.png",
+      "image_sha256": "615b72d4232ff7ec083973172af743121806f15f66758805ea3b37a66e149a81"
+    },
+    {
+      "point_id": "candidate-39dbf1eabfb5-point06",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 558,
+      "y": 146,
+      "answer": "2",
+      "reference_rgb": [
+        104,
+        190,
+        112
+      ],
+      "swatches": [
+        [
+          182,
+          191,
+          183
+        ],
+        [
+          104,
+          190,
+          112
+        ],
+        [
+          64,
+          112,
+          83
+        ],
+        [
+          245,
+          251,
+          242
+        ],
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          140,
+          165,
+          150
+        ]
+      ],
+      "source_image": "sources/candidate-39dbf1eabfb5-clean.png",
+      "source_sha256": "4e9aaf1e29ad2e1bb19780d3c54fdc37da9b00e0c69f7bd4363ec421ff93e621",
+      "id": "candidate-39dbf1eabfb5-point06-crop",
+      "condition": "crop",
+      "image": "images/candidate-39dbf1eabfb5-point06-crop.png",
+      "image_sha256": "360f1de2a5a826ace5852486f6e864a0d81c770af697aff128125d04f2be1fd2"
+    },
+    {
+      "point_id": "candidate-39dbf1eabfb5-point07",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 570,
+      "y": 70,
+      "answer": "1",
+      "reference_rgb": [
+        230,
+        245,
+        225
+      ],
+      "swatches": [
+        [
+          230,
+          245,
+          225
+        ],
+        [
+          64,
+          112,
+          83
+        ],
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          172,
+          183,
+          177
+        ],
+        [
+          103,
+          189,
+          111
+        ],
+        [
+          17,
+          115,
+          55
+        ]
+      ],
+      "source_image": "sources/candidate-39dbf1eabfb5-clean.png",
+      "source_sha256": "4e9aaf1e29ad2e1bb19780d3c54fdc37da9b00e0c69f7bd4363ec421ff93e621",
+      "id": "candidate-39dbf1eabfb5-point07-full",
+      "condition": "full",
+      "image": "images/candidate-39dbf1eabfb5-point07-full.png",
+      "image_sha256": "fae219be051bf8689a64ed6ddafd839be5a371912709d08f96cbaed1621698c3"
+    },
+    {
+      "point_id": "candidate-39dbf1eabfb5-point07",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 570,
+      "y": 70,
+      "answer": "1",
+      "reference_rgb": [
+        230,
+        245,
+        225
+      ],
+      "swatches": [
+        [
+          230,
+          245,
+          225
+        ],
+        [
+          64,
+          112,
+          83
+        ],
+        [
+          0,
+          68,
+          27
+        ],
+        [
+          172,
+          183,
+          177
+        ],
+        [
+          103,
+          189,
+          111
+        ],
+        [
+          17,
+          115,
+          55
+        ]
+      ],
+      "source_image": "sources/candidate-39dbf1eabfb5-clean.png",
+      "source_sha256": "4e9aaf1e29ad2e1bb19780d3c54fdc37da9b00e0c69f7bd4363ec421ff93e621",
+      "id": "candidate-39dbf1eabfb5-point07-crop",
+      "condition": "crop",
+      "image": "images/candidate-39dbf1eabfb5-point07-crop.png",
+      "image_sha256": "1f44f97cc9211e5acd75d4175a9f361f1d54ce2b3cdc6e2a136bee8071459298"
+    },
+    {
+      "point_id": "candidate-bf735eb8f1f0-point00",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "split": "test",
+      "x": 302,
+      "y": 210,
+      "answer": "1",
+      "reference_rgb": [
+        223,
+        0,
+        0
+      ],
+      "swatches": [
+        [
+          223,
+          0,
+          0
+        ],
+        [
+          186,
+          255,
+          60
+        ],
+        [
+          0,
+          77,
+          255
+        ],
+        [
+          0,
+          229,
+          248
+        ],
+        [
+          0,
+          0,
+          128
+        ],
+        [
+          67,
+          137,
+          65
+        ]
+      ],
+      "source_image": "sources/candidate-bf735eb8f1f0-clean.png",
+      "source_sha256": "657d021312974542f7b1e6222a44839ea0185749df4cc69513df8b7e5d8682fb",
+      "id": "candidate-bf735eb8f1f0-point00-full",
+      "condition": "full",
+      "image": "images/candidate-bf735eb8f1f0-point00-full.png",
+      "image_sha256": "0cad85f46db6995a951fffb6d2c1c026d079cd1824ae373cb18416e4b56f0720"
+    },
+    {
+      "point_id": "candidate-bf735eb8f1f0-point00",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "split": "test",
+      "x": 302,
+      "y": 210,
+      "answer": "1",
+      "reference_rgb": [
+        223,
+        0,
+        0
+      ],
+      "swatches": [
+        [
+          223,
+          0,
+          0
+        ],
+        [
+          186,
+          255,
+          60
+        ],
+        [
+          0,
+          77,
+          255
+        ],
+        [
+          0,
+          229,
+          248
+        ],
+        [
+          0,
+          0,
+          128
+        ],
+        [
+          67,
+          137,
+          65
+        ]
+      ],
+      "source_image": "sources/candidate-bf735eb8f1f0-clean.png",
+      "source_sha256": "657d021312974542f7b1e6222a44839ea0185749df4cc69513df8b7e5d8682fb",
+      "id": "candidate-bf735eb8f1f0-point00-crop",
+      "condition": "crop",
+      "image": "images/candidate-bf735eb8f1f0-point00-crop.png",
+      "image_sha256": "0bd0931d85b3713a65ecaaf427324fae652ae515da9cf3380e173d67137bb0a2"
+    },
+    {
+      "point_id": "candidate-bf735eb8f1f0-point01",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "split": "test",
+      "x": 474,
+      "y": 62,
+      "answer": "2",
+      "reference_rgb": [
+        73,
+        255,
+        173
+      ],
+      "swatches": [
+        [
+          0,
+          0,
+          255
+        ],
+        [
+          73,
+          255,
+          173
+        ],
+        [
+          248,
+          245,
+          0
+        ],
+        [
+          0,
+          9,
+          14
+        ],
+        [
+          0,
+          108,
+          138
+        ],
+        [
+          232,
+          0,
+          0
+        ]
+      ],
+      "source_image": "sources/candidate-bf735eb8f1f0-clean.png",
+      "source_sha256": "657d021312974542f7b1e6222a44839ea0185749df4cc69513df8b7e5d8682fb",
+      "id": "candidate-bf735eb8f1f0-point01-full",
+      "condition": "full",
+      "image": "images/candidate-bf735eb8f1f0-point01-full.png",
+      "image_sha256": "a893810891c6dddeb4f5947a06616208fada5b8c480c35adaa36c8bea4c77ac4"
+    },
+    {
+      "point_id": "candidate-bf735eb8f1f0-point01",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "split": "test",
+      "x": 474,
+      "y": 62,
+      "answer": "2",
+      "reference_rgb": [
+        73,
+        255,
+        173
+      ],
+      "swatches": [
+        [
+          0,
+          0,
+          255
+        ],
+        [
+          73,
+          255,
+          173
+        ],
+        [
+          248,
+          245,
+          0
+        ],
+        [
+          0,
+          9,
+          14
+        ],
+        [
+          0,
+          108,
+          138
+        ],
+        [
+          232,
+          0,
+          0
+        ]
+      ],
+      "source_image": "sources/candidate-bf735eb8f1f0-clean.png",
+      "source_sha256": "657d021312974542f7b1e6222a44839ea0185749df4cc69513df8b7e5d8682fb",
+      "id": "candidate-bf735eb8f1f0-point01-crop",
+      "condition": "crop",
+      "image": "images/candidate-bf735eb8f1f0-point01-crop.png",
+      "image_sha256": "7e11e031e16bd4feb7b8298e3c15777634d8e5ef60146d06564114c53045602f"
+    },
+    {
+      "point_id": "candidate-bf735eb8f1f0-point02",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "split": "test",
+      "x": 438,
+      "y": 154,
+      "answer": "6",
+      "reference_rgb": [
+        255,
+        82,
+        0
+      ],
+      "swatches": [
+        [
+          151,
+          255,
+          96
+        ],
+        [
+          128,
+          0,
+          0
+        ],
+        [
+          0,
+          41,
+          255
+        ],
+        [
+          0,
+          221,
+          254
+        ],
+        [
+          0,
+          0,
+          83
+        ],
+        [
+          255,
+          82,
+          0
+        ]
+      ],
+      "source_image": "sources/candidate-bf735eb8f1f0-clean.png",
+      "source_sha256": "657d021312974542f7b1e6222a44839ea0185749df4cc69513df8b7e5d8682fb",
+      "id": "candidate-bf735eb8f1f0-point02-full",
+      "condition": "full",
+      "image": "images/candidate-bf735eb8f1f0-point02-full.png",
+      "image_sha256": "c26f3e34809d426e4df158fd3fec3732af866cac173377999dbf2837681f04f8"
+    },
+    {
+      "point_id": "candidate-bf735eb8f1f0-point02",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "split": "test",
+      "x": 438,
+      "y": 154,
+      "answer": "6",
+      "reference_rgb": [
+        255,
+        82,
+        0
+      ],
+      "swatches": [
+        [
+          151,
+          255,
+          96
+        ],
+        [
+          128,
+          0,
+          0
+        ],
+        [
+          0,
+          41,
+          255
+        ],
+        [
+          0,
+          221,
+          254
+        ],
+        [
+          0,
+          0,
+          83
+        ],
+        [
+          255,
+          82,
+          0
+        ]
+      ],
+      "source_image": "sources/candidate-bf735eb8f1f0-clean.png",
+      "source_sha256": "657d021312974542f7b1e6222a44839ea0185749df4cc69513df8b7e5d8682fb",
+      "id": "candidate-bf735eb8f1f0-point02-crop",
+      "condition": "crop",
+      "image": "images/candidate-bf735eb8f1f0-point02-crop.png",
+      "image_sha256": "8e68b2fc944db64d54203f0945e304d54e26fb3191fe172b03d9ef1e92ff8e2b"
+    },
+    {
+      "point_id": "candidate-bf735eb8f1f0-point03",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "split": "test",
+      "x": 286,
+      "y": 70,
+      "answer": "3",
+      "reference_rgb": [
+        38,
+        255,
+        209
+      ],
+      "swatches": [
+        [
+          67,
+          137,
+          65
+        ],
+        [
+          215,
+          255,
+          31
+        ],
+        [
+          38,
+          255,
+          209
+        ],
+        [
+          0,
+          100,
+          255
+        ],
+        [
+          0,
+          0,
+          127
+        ],
+        [
+          246,
+          11,
+          0
+        ]
+      ],
+      "source_image": "sources/candidate-bf735eb8f1f0-clean.png",
+      "source_sha256": "657d021312974542f7b1e6222a44839ea0185749df4cc69513df8b7e5d8682fb",
+      "id": "candidate-bf735eb8f1f0-point03-full",
+      "condition": "full",
+      "image": "images/candidate-bf735eb8f1f0-point03-full.png",
+      "image_sha256": "57a3f7eb0c62a7f6a5c7ee06370129d3de5238658e357ea5705520dc59907dc4"
+    },
+    {
+      "point_id": "candidate-bf735eb8f1f0-point03",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "split": "test",
+      "x": 286,
+      "y": 70,
+      "answer": "3",
+      "reference_rgb": [
+        38,
+        255,
+        209
+      ],
+      "swatches": [
+        [
+          67,
+          137,
+          65
+        ],
+        [
+          215,
+          255,
+          31
+        ],
+        [
+          38,
+          255,
+          209
+        ],
+        [
+          0,
+          100,
+          255
+        ],
+        [
+          0,
+          0,
+          127
+        ],
+        [
+          246,
+          11,
+          0
+        ]
+      ],
+      "source_image": "sources/candidate-bf735eb8f1f0-clean.png",
+      "source_sha256": "657d021312974542f7b1e6222a44839ea0185749df4cc69513df8b7e5d8682fb",
+      "id": "candidate-bf735eb8f1f0-point03-crop",
+      "condition": "crop",
+      "image": "images/candidate-bf735eb8f1f0-point03-crop.png",
+      "image_sha256": "d5225cfffd55bcd2702fa304ebb4405cfefa93b4cf0cf6e81162b2ea97a2a267"
+    },
+    {
+      "point_id": "candidate-bf735eb8f1f0-point04",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "split": "test",
+      "x": 462,
+      "y": 74,
+      "answer": "1",
+      "reference_rgb": [
+        128,
+        255,
+        119
+      ],
+      "swatches": [
+        [
+          128,
+          255,
+          119
+        ],
+        [
+          0,
+          197,
+          255
+        ],
+        [
+          232,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          255
+        ],
+        [
+          0,
+          9,
+          14
+        ],
+        [
+          255,
+          185,
+          0
+        ]
+      ],
+      "source_image": "sources/candidate-bf735eb8f1f0-clean.png",
+      "source_sha256": "657d021312974542f7b1e6222a44839ea0185749df4cc69513df8b7e5d8682fb",
+      "id": "candidate-bf735eb8f1f0-point04-full",
+      "condition": "full",
+      "image": "images/candidate-bf735eb8f1f0-point04-full.png",
+      "image_sha256": "038d3cbe5b0aa0823d64a2a057eb3eaaa435767f87122719daa7945218d15d3e"
+    },
+    {
+      "point_id": "candidate-bf735eb8f1f0-point04",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "split": "test",
+      "x": 462,
+      "y": 74,
+      "answer": "1",
+      "reference_rgb": [
+        128,
+        255,
+        119
+      ],
+      "swatches": [
+        [
+          128,
+          255,
+          119
+        ],
+        [
+          0,
+          197,
+          255
+        ],
+        [
+          232,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          255
+        ],
+        [
+          0,
+          9,
+          14
+        ],
+        [
+          255,
+          185,
+          0
+        ]
+      ],
+      "source_image": "sources/candidate-bf735eb8f1f0-clean.png",
+      "source_sha256": "657d021312974542f7b1e6222a44839ea0185749df4cc69513df8b7e5d8682fb",
+      "id": "candidate-bf735eb8f1f0-point04-crop",
+      "condition": "crop",
+      "image": "images/candidate-bf735eb8f1f0-point04-crop.png",
+      "image_sha256": "3e16d9d891768c4f165c0a26e34689fff5d62026419473a09639467c10eb6ea1"
+    },
+    {
+      "point_id": "candidate-bf735eb8f1f0-point05",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "split": "test",
+      "x": 526,
+      "y": 126,
+      "answer": "2",
+      "reference_rgb": [
+        54,
+        255,
+        193
+      ],
+      "swatches": [
+        [
+          232,
+          0,
+          0
+        ],
+        [
+          54,
+          255,
+          193
+        ],
+        [
+          235,
+          255,
+          12
+        ],
+        [
+          0,
+          9,
+          14
+        ],
+        [
+          0,
+          0,
+          255
+        ],
+        [
+          0,
+          108,
+          138
+        ]
+      ],
+      "source_image": "sources/candidate-bf735eb8f1f0-clean.png",
+      "source_sha256": "657d021312974542f7b1e6222a44839ea0185749df4cc69513df8b7e5d8682fb",
+      "id": "candidate-bf735eb8f1f0-point05-full",
+      "condition": "full",
+      "image": "images/candidate-bf735eb8f1f0-point05-full.png",
+      "image_sha256": "ca85f0e0b93ef30cd9ea45f8c5228f3b06aae9f03bb0c06418ae918ecfaf5de5"
+    },
+    {
+      "point_id": "candidate-bf735eb8f1f0-point05",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "split": "test",
+      "x": 526,
+      "y": 126,
+      "answer": "2",
+      "reference_rgb": [
+        54,
+        255,
+        193
+      ],
+      "swatches": [
+        [
+          232,
+          0,
+          0
+        ],
+        [
+          54,
+          255,
+          193
+        ],
+        [
+          235,
+          255,
+          12
+        ],
+        [
+          0,
+          9,
+          14
+        ],
+        [
+          0,
+          0,
+          255
+        ],
+        [
+          0,
+          108,
+          138
+        ]
+      ],
+      "source_image": "sources/candidate-bf735eb8f1f0-clean.png",
+      "source_sha256": "657d021312974542f7b1e6222a44839ea0185749df4cc69513df8b7e5d8682fb",
+      "id": "candidate-bf735eb8f1f0-point05-crop",
+      "condition": "crop",
+      "image": "images/candidate-bf735eb8f1f0-point05-crop.png",
+      "image_sha256": "9ff9e8c4d6413ade6d256b57ecc8327c9d4a6a3d53f3257d3580c2e366b5f35c"
+    },
+    {
+      "point_id": "candidate-bf735eb8f1f0-point06",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "split": "test",
+      "x": 394,
+      "y": 126,
+      "answer": "5",
+      "reference_rgb": [
+        255,
+        182,
+        0
+      ],
+      "swatches": [
+        [
+          64,
+          255,
+          183
+        ],
+        [
+          196,
+          0,
+          0
+        ],
+        [
+          3,
+          13,
+          10
+        ],
+        [
+          0,
+          108,
+          138
+        ],
+        [
+          255,
+          182,
+          0
+        ],
+        [
+          0,
+          0,
+          255
+        ]
+      ],
+      "source_image": "sources/candidate-bf735eb8f1f0-clean.png",
+      "source_sha256": "657d021312974542f7b1e6222a44839ea0185749df4cc69513df8b7e5d8682fb",
+      "id": "candidate-bf735eb8f1f0-point06-full",
+      "condition": "full",
+      "image": "images/candidate-bf735eb8f1f0-point06-full.png",
+      "image_sha256": "b3d5376de0247c47d057d888f2d7e2c61843f0feb69eebb91e07226bd76748b7"
+    },
+    {
+      "point_id": "candidate-bf735eb8f1f0-point06",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "split": "test",
+      "x": 394,
+      "y": 126,
+      "answer": "5",
+      "reference_rgb": [
+        255,
+        182,
+        0
+      ],
+      "swatches": [
+        [
+          64,
+          255,
+          183
+        ],
+        [
+          196,
+          0,
+          0
+        ],
+        [
+          3,
+          13,
+          10
+        ],
+        [
+          0,
+          108,
+          138
+        ],
+        [
+          255,
+          182,
+          0
+        ],
+        [
+          0,
+          0,
+          255
+        ]
+      ],
+      "source_image": "sources/candidate-bf735eb8f1f0-clean.png",
+      "source_sha256": "657d021312974542f7b1e6222a44839ea0185749df4cc69513df8b7e5d8682fb",
+      "id": "candidate-bf735eb8f1f0-point06-crop",
+      "condition": "crop",
+      "image": "images/candidate-bf735eb8f1f0-point06-crop.png",
+      "image_sha256": "bba59d80e34fc8ee9ea1b4f97fcb1a9d80ff2275df64274ca973eea676095e68"
+    },
+    {
+      "point_id": "candidate-bf735eb8f1f0-point07",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "split": "test",
+      "x": 606,
+      "y": 218,
+      "answer": "4",
+      "reference_rgb": [
+        246,
+        11,
+        0
+      ],
+      "swatches": [
+        [
+          0,
+          229,
+          248
+        ],
+        [
+          0,
+          0,
+          112
+        ],
+        [
+          0,
+          68,
+          255
+        ],
+        [
+          246,
+          11,
+          0
+        ],
+        [
+          67,
+          137,
+          65
+        ],
+        [
+          183,
+          255,
+          64
+        ]
+      ],
+      "source_image": "sources/candidate-bf735eb8f1f0-clean.png",
+      "source_sha256": "657d021312974542f7b1e6222a44839ea0185749df4cc69513df8b7e5d8682fb",
+      "id": "candidate-bf735eb8f1f0-point07-full",
+      "condition": "full",
+      "image": "images/candidate-bf735eb8f1f0-point07-full.png",
+      "image_sha256": "5cc480b4df51585064380f7ec16db890969e26658aad473f70ad96442ed34107"
+    },
+    {
+      "point_id": "candidate-bf735eb8f1f0-point07",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html",
+      "split": "test",
+      "x": 606,
+      "y": 218,
+      "answer": "4",
+      "reference_rgb": [
+        246,
+        11,
+        0
+      ],
+      "swatches": [
+        [
+          0,
+          229,
+          248
+        ],
+        [
+          0,
+          0,
+          112
+        ],
+        [
+          0,
+          68,
+          255
+        ],
+        [
+          246,
+          11,
+          0
+        ],
+        [
+          67,
+          137,
+          65
+        ],
+        [
+          183,
+          255,
+          64
+        ]
+      ],
+      "source_image": "sources/candidate-bf735eb8f1f0-clean.png",
+      "source_sha256": "657d021312974542f7b1e6222a44839ea0185749df4cc69513df8b7e5d8682fb",
+      "id": "candidate-bf735eb8f1f0-point07-crop",
+      "condition": "crop",
+      "image": "images/candidate-bf735eb8f1f0-point07-crop.png",
+      "image_sha256": "ff785d63804999ea9e8198df3c63f2001c97fc72222f5c5d5d019326f8d976c5"
+    },
+    {
+      "point_id": "candidate-a71d9b5b266d-point00",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 570,
+      "y": 70,
+      "answer": "3",
+      "reference_rgb": [
+        48,
+        255,
+        199
+      ],
+      "swatches": [
+        [
+          128,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          255
+        ],
+        [
+          48,
+          255,
+          199
+        ],
+        [
+          81,
+          122,
+          243
+        ],
+        [
+          195,
+          143,
+          152
+        ],
+        [
+          238,
+          255,
+          9
+        ]
+      ],
+      "source_image": "sources/candidate-a71d9b5b266d-clean.png",
+      "source_sha256": "9a78e7c61d97301559d06b2b1b77850c05c59f0f50292270e764850880d4322b",
+      "id": "candidate-a71d9b5b266d-point00-full",
+      "condition": "full",
+      "image": "images/candidate-a71d9b5b266d-point00-full.png",
+      "image_sha256": "43b92e8334466f61069b98be89a2e96819046838b780ed4d30b3516506b0f021"
+    },
+    {
+      "point_id": "candidate-a71d9b5b266d-point00",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 570,
+      "y": 70,
+      "answer": "3",
+      "reference_rgb": [
+        48,
+        255,
+        199
+      ],
+      "swatches": [
+        [
+          128,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          255
+        ],
+        [
+          48,
+          255,
+          199
+        ],
+        [
+          81,
+          122,
+          243
+        ],
+        [
+          195,
+          143,
+          152
+        ],
+        [
+          238,
+          255,
+          9
+        ]
+      ],
+      "source_image": "sources/candidate-a71d9b5b266d-clean.png",
+      "source_sha256": "9a78e7c61d97301559d06b2b1b77850c05c59f0f50292270e764850880d4322b",
+      "id": "candidate-a71d9b5b266d-point00-crop",
+      "condition": "crop",
+      "image": "images/candidate-a71d9b5b266d-point00-crop.png",
+      "image_sha256": "4b2e424fc6c417ef043682c784f3ca539c2ba60b9670ff81d5783905963dcb3a"
+    },
+    {
+      "point_id": "candidate-a71d9b5b266d-point01",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 558,
+      "y": 246,
+      "answer": "5",
+      "reference_rgb": [
+        25,
+        255,
+        222
+      ],
+      "swatches": [
+        [
+          224,
+          219,
+          209
+        ],
+        [
+          238,
+          255,
+          9
+        ],
+        [
+          0,
+          0,
+          255
+        ],
+        [
+          128,
+          0,
+          0
+        ],
+        [
+          25,
+          255,
+          222
+        ],
+        [
+          81,
+          116,
+          115
+        ]
+      ],
+      "source_image": "sources/candidate-a71d9b5b266d-clean.png",
+      "source_sha256": "9a78e7c61d97301559d06b2b1b77850c05c59f0f50292270e764850880d4322b",
+      "id": "candidate-a71d9b5b266d-point01-full",
+      "condition": "full",
+      "image": "images/candidate-a71d9b5b266d-point01-full.png",
+      "image_sha256": "2e045951d3895797d36cb5663af6235b40785e597d7463f634db8876b0b306fd"
+    },
+    {
+      "point_id": "candidate-a71d9b5b266d-point01",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 558,
+      "y": 246,
+      "answer": "5",
+      "reference_rgb": [
+        25,
+        255,
+        222
+      ],
+      "swatches": [
+        [
+          224,
+          219,
+          209
+        ],
+        [
+          238,
+          255,
+          9
+        ],
+        [
+          0,
+          0,
+          255
+        ],
+        [
+          128,
+          0,
+          0
+        ],
+        [
+          25,
+          255,
+          222
+        ],
+        [
+          81,
+          116,
+          115
+        ]
+      ],
+      "source_image": "sources/candidate-a71d9b5b266d-clean.png",
+      "source_sha256": "9a78e7c61d97301559d06b2b1b77850c05c59f0f50292270e764850880d4322b",
+      "id": "candidate-a71d9b5b266d-point01-crop",
+      "condition": "crop",
+      "image": "images/candidate-a71d9b5b266d-point01-crop.png",
+      "image_sha256": "c67285ad01c6e94d0df688062ca00ea19ca07eba1337de249230d9ef67c68fc5"
+    },
+    {
+      "point_id": "candidate-a71d9b5b266d-point02",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 590,
+      "y": 230,
+      "answer": "2",
+      "reference_rgb": [
+        180,
+        255,
+        67
+      ],
+      "swatches": [
+        [
+          177,
+          177,
+          229
+        ],
+        [
+          180,
+          255,
+          67
+        ],
+        [
+          128,
+          0,
+          0
+        ],
+        [
+          9,
+          241,
+          238
+        ],
+        [
+          81,
+          116,
+          115
+        ],
+        [
+          0,
+          0,
+          255
+        ]
+      ],
+      "source_image": "sources/candidate-a71d9b5b266d-clean.png",
+      "source_sha256": "9a78e7c61d97301559d06b2b1b77850c05c59f0f50292270e764850880d4322b",
+      "id": "candidate-a71d9b5b266d-point02-full",
+      "condition": "full",
+      "image": "images/candidate-a71d9b5b266d-point02-full.png",
+      "image_sha256": "9ce06dc7dcbbcfc14ecb87c43cbe694ea178908629d773446c7cd6f8cd1c7c0f"
+    },
+    {
+      "point_id": "candidate-a71d9b5b266d-point02",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 590,
+      "y": 230,
+      "answer": "2",
+      "reference_rgb": [
+        180,
+        255,
+        67
+      ],
+      "swatches": [
+        [
+          177,
+          177,
+          229
+        ],
+        [
+          180,
+          255,
+          67
+        ],
+        [
+          128,
+          0,
+          0
+        ],
+        [
+          9,
+          241,
+          238
+        ],
+        [
+          81,
+          116,
+          115
+        ],
+        [
+          0,
+          0,
+          255
+        ]
+      ],
+      "source_image": "sources/candidate-a71d9b5b266d-clean.png",
+      "source_sha256": "9a78e7c61d97301559d06b2b1b77850c05c59f0f50292270e764850880d4322b",
+      "id": "candidate-a71d9b5b266d-point02-crop",
+      "condition": "crop",
+      "image": "images/candidate-a71d9b5b266d-point02-crop.png",
+      "image_sha256": "0f92d4806c41bf406ea48705d0fc9faf98f42bed069927388e89b3c7da1b1881"
+    },
+    {
+      "point_id": "candidate-a71d9b5b266d-point03",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 602,
+      "y": 250,
+      "answer": "6",
+      "reference_rgb": [
+        119,
+        255,
+        128
+      ],
+      "swatches": [
+        [
+          0,
+          185,
+          254
+        ],
+        [
+          255,
+          167,
+          0
+        ],
+        [
+          92,
+          86,
+          147
+        ],
+        [
+          128,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          255
+        ],
+        [
+          119,
+          255,
+          128
+        ]
+      ],
+      "source_image": "sources/candidate-a71d9b5b266d-clean.png",
+      "source_sha256": "9a78e7c61d97301559d06b2b1b77850c05c59f0f50292270e764850880d4322b",
+      "id": "candidate-a71d9b5b266d-point03-full",
+      "condition": "full",
+      "image": "images/candidate-a71d9b5b266d-point03-full.png",
+      "image_sha256": "91df0ea3f444e9ecaf8442398a69675a4988266931863f9ae04c62a71416ed17"
+    },
+    {
+      "point_id": "candidate-a71d9b5b266d-point03",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 602,
+      "y": 250,
+      "answer": "6",
+      "reference_rgb": [
+        119,
+        255,
+        128
+      ],
+      "swatches": [
+        [
+          0,
+          185,
+          254
+        ],
+        [
+          255,
+          167,
+          0
+        ],
+        [
+          92,
+          86,
+          147
+        ],
+        [
+          128,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          255
+        ],
+        [
+          119,
+          255,
+          128
+        ]
+      ],
+      "source_image": "sources/candidate-a71d9b5b266d-clean.png",
+      "source_sha256": "9a78e7c61d97301559d06b2b1b77850c05c59f0f50292270e764850880d4322b",
+      "id": "candidate-a71d9b5b266d-point03-crop",
+      "condition": "crop",
+      "image": "images/candidate-a71d9b5b266d-point03-crop.png",
+      "image_sha256": "afe90f423345c54065368c0a7c4534efe3155c3ac3e630c125f629a449c86b2a"
+    },
+    {
+      "point_id": "candidate-a71d9b5b266d-point04",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 206,
+      "y": 74,
+      "answer": "1",
+      "reference_rgb": [
+        0,
+        149,
+        255
+      ],
+      "swatches": [
+        [
+          0,
+          149,
+          255
+        ],
+        [
+          112,
+          131,
+          144
+        ],
+        [
+          0,
+          0,
+          173
+        ],
+        [
+          215,
+          219,
+          224
+        ],
+        [
+          254,
+          237,
+          0
+        ],
+        [
+          102,
+          0,
+          37
+        ]
+      ],
+      "source_image": "sources/candidate-a71d9b5b266d-clean.png",
+      "source_sha256": "9a78e7c61d97301559d06b2b1b77850c05c59f0f50292270e764850880d4322b",
+      "id": "candidate-a71d9b5b266d-point04-full",
+      "condition": "full",
+      "image": "images/candidate-a71d9b5b266d-point04-full.png",
+      "image_sha256": "9c75254c61d557dc6b9ae96b89ff200eda522c838ee2c60257c4323943ec8bb1"
+    },
+    {
+      "point_id": "candidate-a71d9b5b266d-point04",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 206,
+      "y": 74,
+      "answer": "1",
+      "reference_rgb": [
+        0,
+        149,
+        255
+      ],
+      "swatches": [
+        [
+          0,
+          149,
+          255
+        ],
+        [
+          112,
+          131,
+          144
+        ],
+        [
+          0,
+          0,
+          173
+        ],
+        [
+          215,
+          219,
+          224
+        ],
+        [
+          254,
+          237,
+          0
+        ],
+        [
+          102,
+          0,
+          37
+        ]
+      ],
+      "source_image": "sources/candidate-a71d9b5b266d-clean.png",
+      "source_sha256": "9a78e7c61d97301559d06b2b1b77850c05c59f0f50292270e764850880d4322b",
+      "id": "candidate-a71d9b5b266d-point04-crop",
+      "condition": "crop",
+      "image": "images/candidate-a71d9b5b266d-point04-crop.png",
+      "image_sha256": "651362fbc8c5aaa49b977202e0523eaf35ba81118b67b80bdedbff5a9ed49d41"
+    },
+    {
+      "point_id": "candidate-a71d9b5b266d-point05",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 550,
+      "y": 66,
+      "answer": "4",
+      "reference_rgb": [
+        255,
+        167,
+        0
+      ],
+      "swatches": [
+        [
+          231,
+          208,
+          163
+        ],
+        [
+          98,
+          98,
+          172
+        ],
+        [
+          67,
+          255,
+          179
+        ],
+        [
+          255,
+          167,
+          0
+        ],
+        [
+          102,
+          0,
+          37
+        ],
+        [
+          0,
+          0,
+          255
+        ]
+      ],
+      "source_image": "sources/candidate-a71d9b5b266d-clean.png",
+      "source_sha256": "9a78e7c61d97301559d06b2b1b77850c05c59f0f50292270e764850880d4322b",
+      "id": "candidate-a71d9b5b266d-point05-full",
+      "condition": "full",
+      "image": "images/candidate-a71d9b5b266d-point05-full.png",
+      "image_sha256": "39a5df98bf7a980f53010c380b38c931a9be70238e6e11958b94b5e559592cbd"
+    },
+    {
+      "point_id": "candidate-a71d9b5b266d-point05",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 550,
+      "y": 66,
+      "answer": "4",
+      "reference_rgb": [
+        255,
+        167,
+        0
+      ],
+      "swatches": [
+        [
+          231,
+          208,
+          163
+        ],
+        [
+          98,
+          98,
+          172
+        ],
+        [
+          67,
+          255,
+          179
+        ],
+        [
+          255,
+          167,
+          0
+        ],
+        [
+          102,
+          0,
+          37
+        ],
+        [
+          0,
+          0,
+          255
+        ]
+      ],
+      "source_image": "sources/candidate-a71d9b5b266d-clean.png",
+      "source_sha256": "9a78e7c61d97301559d06b2b1b77850c05c59f0f50292270e764850880d4322b",
+      "id": "candidate-a71d9b5b266d-point05-crop",
+      "condition": "crop",
+      "image": "images/candidate-a71d9b5b266d-point05-crop.png",
+      "image_sha256": "1de8edfadffbc3a5a02db5fc485beaa8b8365ee19d2702e6abe2147deb14ae4a"
+    },
+    {
+      "point_id": "candidate-a71d9b5b266d-point06",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 230,
+      "y": 118,
+      "answer": "1",
+      "reference_rgb": [
+        0,
+        65,
+        255
+      ],
+      "swatches": [
+        [
+          0,
+          65,
+          255
+        ],
+        [
+          81,
+          116,
+          115
+        ],
+        [
+          122,
+          0,
+          11
+        ],
+        [
+          254,
+          237,
+          0
+        ],
+        [
+          189,
+          211,
+          227
+        ],
+        [
+          12,
+          242,
+          233
+        ]
+      ],
+      "source_image": "sources/candidate-a71d9b5b266d-clean.png",
+      "source_sha256": "9a78e7c61d97301559d06b2b1b77850c05c59f0f50292270e764850880d4322b",
+      "id": "candidate-a71d9b5b266d-point06-full",
+      "condition": "full",
+      "image": "images/candidate-a71d9b5b266d-point06-full.png",
+      "image_sha256": "bd9a2b432c1606c1e6dacc300c83d0e06c9e98cb2e2d66312f2da9359e4e7887"
+    },
+    {
+      "point_id": "candidate-a71d9b5b266d-point06",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 230,
+      "y": 118,
+      "answer": "1",
+      "reference_rgb": [
+        0,
+        65,
+        255
+      ],
+      "swatches": [
+        [
+          0,
+          65,
+          255
+        ],
+        [
+          81,
+          116,
+          115
+        ],
+        [
+          122,
+          0,
+          11
+        ],
+        [
+          254,
+          237,
+          0
+        ],
+        [
+          189,
+          211,
+          227
+        ],
+        [
+          12,
+          242,
+          233
+        ]
+      ],
+      "source_image": "sources/candidate-a71d9b5b266d-clean.png",
+      "source_sha256": "9a78e7c61d97301559d06b2b1b77850c05c59f0f50292270e764850880d4322b",
+      "id": "candidate-a71d9b5b266d-point06-crop",
+      "condition": "crop",
+      "image": "images/candidate-a71d9b5b266d-point06-crop.png",
+      "image_sha256": "07764181d806d490593c16159f7ed297c1e6bfcce266f6222df414830facfde4"
+    },
+    {
+      "point_id": "candidate-a71d9b5b266d-point07",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 534,
+      "y": 122,
+      "answer": "2",
+      "reference_rgb": [
+        212,
+        255,
+        35
+      ],
+      "swatches": [
+        [
+          0,
+          0,
+          255
+        ],
+        [
+          212,
+          255,
+          35
+        ],
+        [
+          122,
+          0,
+          11
+        ],
+        [
+          104,
+          104,
+          174
+        ],
+        [
+          215,
+          219,
+          224
+        ],
+        [
+          25,
+          255,
+          222
+        ]
+      ],
+      "source_image": "sources/candidate-a71d9b5b266d-clean.png",
+      "source_sha256": "9a78e7c61d97301559d06b2b1b77850c05c59f0f50292270e764850880d4322b",
+      "id": "candidate-a71d9b5b266d-point07-full",
+      "condition": "full",
+      "image": "images/candidate-a71d9b5b266d-point07-full.png",
+      "image_sha256": "88882282025a71900d011ec43b2f5083056d3490d50b1259bb7b89f8c1240ce1"
+    },
+    {
+      "point_id": "candidate-a71d9b5b266d-point07",
+      "source_group": "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html",
+      "split": "test",
+      "x": 534,
+      "y": 122,
+      "answer": "2",
+      "reference_rgb": [
+        212,
+        255,
+        35
+      ],
+      "swatches": [
+        [
+          0,
+          0,
+          255
+        ],
+        [
+          212,
+          255,
+          35
+        ],
+        [
+          122,
+          0,
+          11
+        ],
+        [
+          104,
+          104,
+          174
+        ],
+        [
+          215,
+          219,
+          224
+        ],
+        [
+          25,
+          255,
+          222
+        ]
+      ],
+      "source_image": "sources/candidate-a71d9b5b266d-clean.png",
+      "source_sha256": "9a78e7c61d97301559d06b2b1b77850c05c59f0f50292270e764850880d4322b",
+      "id": "candidate-a71d9b5b266d-point07-crop",
+      "condition": "crop",
+      "image": "images/candidate-a71d9b5b266d-point07-crop.png",
+      "image_sha256": "1c527dbd5020c3e96e8418cc846f51dab4da512abc81dcb85883e4bd8714021d"
+    }
+  ]
+}

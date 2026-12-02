@@ -1,0 +1,166 @@
+{
+  "base": {
+    "full": {
+      "n": 64,
+      "correct": 7,
+      "valid": 64,
+      "accuracy": 0.109375,
+      "per_source": {
+        "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html": {
+          "n": 8,
+          "correct": 1
+        },
+        "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html": {
+          "n": 8,
+          "correct": 0
+        },
+        "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html": {
+          "n": 8,
+          "correct": 0
+        },
+        "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+          "n": 8,
+          "correct": 3
+        },
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html": {
+          "n": 8,
+          "correct": 0
+        },
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html": {
+          "n": 8,
+          "correct": 2
+        },
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html": {
+          "n": 8,
+          "correct": 1
+        },
+        "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html": {
+          "n": 8,
+          "correct": 0
+        }
+      }
+    },
+    "crop": {
+      "n": 64,
+      "correct": 23,
+      "valid": 64,
+      "accuracy": 0.359375,
+      "per_source": {
+        "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html": {
+          "n": 8,
+          "correct": 2
+        },
+        "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html": {
+          "n": 8,
+          "correct": 3
+        },
+        "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html": {
+          "n": 8,
+          "correct": 4
+        },
+        "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+          "n": 8,
+          "correct": 3
+        },
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html": {
+          "n": 8,
+          "correct": 2
+        },
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html": {
+          "n": 8,
+          "correct": 3
+        },
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html": {
+          "n": 8,
+          "correct": 4
+        },
+        "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html": {
+          "n": 8,
+          "correct": 2
+        }
+      }
+    }
+  },
+  "joint": {
+    "full": {
+      "n": 64,
+      "correct": 28,
+      "valid": 64,
+      "accuracy": 0.4375,
+      "per_source": {
+        "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html": {
+          "n": 8,
+          "correct": 7
+        },
+        "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html": {
+          "n": 8,
+          "correct": 4
+        },
+        "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html": {
+          "n": 8,
+          "correct": 3
+        },
+        "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+          "n": 8,
+          "correct": 2
+        },
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html": {
+          "n": 8,
+          "correct": 4
+        },
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html": {
+          "n": 8,
+          "correct": 2
+        },
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html": {
+          "n": 8,
+          "correct": 5
+        },
+        "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html": {
+          "n": 8,
+          "correct": 1
+        }
+      }
+    },
+    "crop": {
+      "n": 64,
+      "correct": 49,
+      "valid": 64,
+      "accuracy": 0.765625,
+      "per_source": {
+        "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/USForest/USForest.html": {
+          "n": 8,
+          "correct": 6
+        },
+        "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXCOM/FLUXCOM.html": {
+          "n": 8,
+          "correct": 6
+        },
+        "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/GrossPrimaryProductivity/FLUXNET2015/FLUXNET2015.html": {
+          "n": 8,
+          "correct": 6
+        },
+        "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/GEWEX.SRB/GEWEX.SRB.html": {
+          "n": 8,
+          "correct": 7
+        },
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/CLASS/CLASS.html": {
+          "n": 8,
+          "correct": 8
+        },
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/FLUXNET2015/FLUXNET2015.html": {
+          "n": 8,
+          "correct": 4
+        },
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SurfaceSoilMoisture/WangMao/WangMao.html": {
+          "n": 8,
+          "correct": 5
+        },
+        "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardSWRadiation/FLUXNET2015/FLUXNET2015.html": {
+          "n": 8,
+          "correct": 7
+        }
+      }
+    }
+  }
+}
