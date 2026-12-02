@@ -1,0 +1,38 @@
+{
+  "job_id": "41685671",
+  "submitted": "2026-11-21",
+  "submitted_by": "Claude Code (user-approved)",
+  "status": "completed",
+  "last_observed_state": "COMPLETED 2026-11-21T22:01:46 (elapsed 00:11:17)",
+  "protocol": "docs/continuous-value-heldout-protocol.md",
+  "expected_calls": 1140,
+  "selection": "FROZEN held-out run: the 380 v1 test points (19 source groups), submitted once; prompt and crop chosen on development data only",
+  "conditions": [
+    "scale5-position",
+    "full-position",
+    "patch-target"
+  ],
+  "snapshot": "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/continuous-value-heldout-v1",
+  "output": "runs/continuous-value-heldout-41685671",
+  "log": "logs/continuous-value-heldout-41685671.out",
+  "launcher": "slurm/run_continuous_value_heldout.sbatch",
+  "resources": "fc_keenan, savio3_gpu, a40_gpu3_normal, gpu:A40:1, 8 CPUs, 1 hour",
+  "sha256": {
+    "scripts/continuous_value_heldout.py": "3e3922ae83d29069d11db94926788b309bbe758fa0544d5e8520e2947f7c9a8d",
+    "scripts/continuous_value_dev2.py": "cb9f34aebd63928891691b86211d96ddf04e139f998654d94a870497c960122f",
+    "scripts/continuous_value_diagnostic.py": "2c85cf19f237d16484d2dedf34183c80367259dd376987a36e801685871d57a9",
+    "scripts/continuous_value.py": "ba46aa00a8970a64819498765d60dc9b95d7e02a6ceaa0b0853da516899282eb",
+    "scripts/color_matching.py": "ce1ff86491cf949c4ada33eeb46ddc2c0e8e936219aac7693cdffbaf2c11aec1",
+    "scripts/resolution_color_matching.py": "7e42ef660e3c33669ec9be68f3a9f0150dac10d6e9cdf3bdafabdd24d1376f32",
+    "scripts/plain_patch_matching.py": "eb01dbace89ec4ac48f1fc2a0b67575038c6e27ba8196b33a7e1cfa7b626bead",
+    "slurm/run_continuous_value_heldout.sbatch": "4ac6412abb574ece06e30228b61d9be8fa383c9531592bc027fbbc286651eb23",
+    "experiments/continuous-value-heldout/manifest.json": "e38817ca6de4e379c57511522565937dbdd8db2c238c7c5296d54d67c0824c6f",
+    "experiments/continuous-value-v1/manifest.json": "c3c841975def3f1abc4f6fa2742010b4bfc2128498346e585e57d15f5af25d2d",
+    "docs/continuous-value-heldout-protocol.md": "3545c0ed62eb297cdd072b34f651cf040e303c341f231122eafda65698631969"
+  },
+  "snapshot_checks": "All 11 hashes above match local copies (sha256sum -c on HPC); all 1140 manifest image hashes verified on HPC before submission.",
+  "pre_run_checks": "13 unit tests pass; scorer dry-run with fake perfect answers gives rho 1.00, MAE 0.002; best-constant MAE 0.141 recorded in the protocol before running",
+  "local_copy": "analysis/hpc-continuous-value-heldout-v1/continuous-value-heldout-41685671",
+  "validation": "1140/1140 unique manifest IDs, all status ok, 616 visual tokens; script and manifest hashes match; 5 files match HPC sha256; local rescore byte-identical to HPC summary.json and answers.csv; paired comparison vs v1 in summary_vs_v1.json",
+  "outcome": "scale5-position does not track (median rho 0.54, MAE 0.159 vs best constant 0.141); patch-target tracks; protocol row 2"
+}

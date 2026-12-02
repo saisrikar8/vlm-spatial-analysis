@@ -1126,3 +1126,46 @@ That is 4,437 calls. The paired change is measured against scale5-filled-center 
 
 [Protocol](docs/continuous-value-context-protocol.md) · [Script](scripts/continuous_value_context.py) · [Launcher](slurm/run_continuous_value_context.sbatch) · [Submission record](analysis/hpc-continuous-value-context-v1/submission.json) · [Run outputs](analysis/hpc-continuous-value-context-v1/continuous-value-context-41666919) · [Plot script](scripts/plot_continuous_value_context.py)
 
+## Continuous-value held-out run — job 41685671 (completed)
+
+**November 21, 2026. Frozen run; submitted once.** This is the single held-out run deferred to by v1 and every development run since. The [protocol](docs/continuous-value-heldout-protocol.md) was written before any held-out input was rendered. The prompt and crop were chosen on development data only (dev2 and its follow-ups). The 380 held-out points (19 source groups, one map and 20 points each) had been used once before, in v1 job 41529545 with the value prompt, but not for any choice here.
+- **scale5-position (primary):** the unchanged v1 5× crop images with the dev2 colorbar-position prompt.
+- **full-position (secondary):** the unchanged v1 full-map images with the same prompt.
+- **patch-target (control):** a plain square in each point's true color above the same colorbar, with the dev2 patch prompt.
+
+That is 1,140 calls. Before running, the protocol recorded that the best constant (each map's median true position) has MAE 0.141 here, against 0.232 on dev2, because v1 points within a map cluster in value. All 11 script, launcher and manifest hashes and all 1,140 image hashes were verified on HPC before submission. The job completed in 11m17s. Validation: 1,140/1,140 unique IDs, all responses ok, all at 616 visual tokens; script and manifest hashes match; the 5 downloaded files match the HPC sha256; the local rescore is byte-identical.
+
+**Results** (19 maps weighted equally; brackets are map bootstrap 95% intervals; best constant 0.141; "tracks" means median ρ ≥ 0.5 and MAE below the best constant):
+
+| Condition | Median map ρ | Position MAE | MAE − best constant | Tracks |
+|---|---|---|---|---|
+| scale5-position | 0.54 [0.34, 0.75] | 0.159 [0.132, 0.185] | [−0.010, +0.048] | **no** |
+| full-position | −0.11 [−0.23, 0.12] | 0.298 [0.269, 0.331] | [+0.117, +0.203] | no |
+| patch-target | 0.89 [0.85, 0.93] | 0.088 [0.074, 0.101] | [−0.078, −0.031] | yes |
+
+Median answer by true colorbar fifth (n = 112 / 81 / 79 / 80 / 28):
+
+| Condition | Fifth 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| scale5-position | 0.25 | 0.35 | 0.45 | 0.49 | 0.65 |
+| full-position | 0.47 | 0.65 | 0.73 | 0.73 | 0.73 |
+| patch-target | 0.05 | 0.45 | 0.50 | 0.65 | 0.85 |
+
+**Paired comparison with v1 (pre-specified):** scale5-position minus v1 scale_5x with the value prompt, on the same 380 points, gives a position MAE change of **−0.080 [−0.138, −0.030]**.
+
+![Held-out median answer by true colorbar fifth](analysis/hpc-continuous-value-heldout-v1/heldout_answer_by_fifth.png)
+
+![Held-out position MAE](analysis/hpc-continuous-value-heldout-v1/heldout_position_mae.png)
+
+**Reading against the protocol.** scale5-position does not track: its median ρ passes (0.54), but its MAE does not beat the best constant. patch-target tracks. That is the protocol's second row: the dev2 result did not carry over to these maps by the pre-set criterion, while these maps' colors can be read from their colorbars when shown as plain squares, not at a marked point.
+
+**What the numbers show.**
+- Compared with v1, the colorbar-position prompt moved the 5× crop from answering the middle tick regardless of the target (ρ ≈ 0) to answers that rise with the true value (ρ 0.54) and have lower error (−0.080).
+- The answers stay compressed toward the middle of the colorbar, as on dev2: 0.25 for the darkest fifth and 0.65 for the brightest. On these maps, where values within a map cluster, that compression is enough to lose to a single constant guess.
+- The full map with the position prompt again fails, with answers mostly 0.65–0.75 whatever the target.
+- Exploratory, not pre-specified: 11 of 19 maps reach ρ ≥ 0.5 on the 5× crop and 8 of 19 beat their own best constant; for the patch control, 14 of 19 beat it.
+
+**Conclusion of the continuous-value line.** On new maps, Qwen2.5-VL-7B places plain colors on a viridis colorbar well, but it cannot reliably read the colorbar value at a marked map point: with the best development setup, its answers move in the right direction but are too compressed to beat a constant. These are behavioral results for one model, one colormap and fixed prompts.
+
+[Protocol](docs/continuous-value-heldout-protocol.md) · [Script](scripts/continuous_value_heldout.py) · [Launcher](slurm/run_continuous_value_heldout.sbatch) · [Submission record](analysis/hpc-continuous-value-heldout-v1/submission.json) · [Run outputs](analysis/hpc-continuous-value-heldout-v1/continuous-value-heldout-41685671) · [Plot script](scripts/plot_continuous_value_heldout.py)
+

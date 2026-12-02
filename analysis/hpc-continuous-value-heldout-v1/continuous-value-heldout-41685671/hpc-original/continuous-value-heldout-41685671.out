@@ -1,0 +1,27 @@
+Sat Nov 21 21:50:30 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A40                     Off |   00000000:C1:00.0 Off |                    0 |
+|  0%   41C    P8             36W /  300W |       0MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:02<00:11,  2.85s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:05<00:08,  2.80s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:08<00:05,  2.66s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:10<00:02,  2.60s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:11<00:00,  1.89s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:11<00:00,  2.25s/it]
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+scale5-position  valid 380/380  median rho 0.54  MAE 0.159 vs best-const 0.141  tracks=False  by fifth [(112, 0.25), (81, 0.35), (79, 0.45), (80, 0.487), (28, 0.65)]
+full-position    valid 380/380  median rho -0.11  MAE 0.298 vs best-const 0.141  tracks=False  by fifth [(112, 0.4685), (81, 0.65), (79, 0.726), (80, 0.726), (28, 0.727)]
+patch-target     valid 380/380  median rho 0.89  MAE 0.088 vs best-const 0.141  tracks=True  by fifth [(112, 0.05), (81, 0.45), (79, 0.5), (80, 0.65), (28, 0.85)]
