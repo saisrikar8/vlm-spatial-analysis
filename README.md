@@ -1058,3 +1058,39 @@ Median answered position by true colorbar fifth (MAE in parentheses):
 
 [Protocol](docs/continuous-value-dev2-protocol.md) · [Script](scripts/continuous_value_dev2.py) · [Map download](scripts/fetch_dev2_maps.py) · [Launcher](slurm/run_continuous_value_dev2.sbatch) · [Submission record](analysis/hpc-continuous-value-dev2-v1/submission.json) · [Run outputs](analysis/hpc-continuous-value-dev2-v1/continuous-value-dev2-41624999) · [Plot script](scripts/plot_continuous_value_dev2.py)
 
+## Continuous-value filled marker — job 41639304 (completed)
+
+**November 20, 2026.** The prompts ask for the single pixel at the center of the marker. That pixel is 1 screen pixel on the full map and a 5×5 block on the 5× crop, while one visual token covers 28×28 pixels, so the model may not be able to tell which color is meant. On dev2, scale5-position read points with a one-color marker hole better (pooled ρ 0.74) than points with the most mixed holes (0.23). But bright one-color holes still stalled near 0.5.
+
+This run fills the marker hole with the target pixel's own color, so the only color inside the ring is the answer's. It uses the same 1,479 dev2 points and is development only:
+- **scale5-filled-center:** the filled 5× crop with the dev2 position prompt, unchanged. This isolates the image change against dev2 scale5-position.
+- **scale5-filled-inside:** the filled crop, with the prompt asking for "the solid color filling the inside of the red circular marker".
+- **full-filled-inside:** the filled full map with the same prompt.
+
+That is 4,437 calls. Scoring follows dev2, plus a paired MAE change against dev2 scale5-position on the same points and the median answer for the brightest fifth. The protocol's table, written before running, decides between freezing a filled crop for the held-out run, testing the bright-end stall further, and keeping dev2 scale5-position as the candidate. All 10 script, launcher and manifest hashes and all 4,437 image hashes were verified on HPC before submission. The job completed in 34m06s. Validation: 4,437/4,437 unique IDs, all responses ok, all at 616 visual tokens; the 5 downloaded files match the HPC sha256; the local rescore is byte-identical.
+
+**Results** (41 source groups weighted equally; brackets are source-group bootstrap 95% intervals; the paired change is against dev2 scale5-position on the same points):
+
+| Condition | Median group ρ | Position MAE | Best constant | Paired MAE change | Median answer, top fifth | Tracks |
+|---|---|---|---|---|---|---|
+| dev2 scale5-position (unfilled) | 0.64 [0.57, 0.74] | 0.181 [0.168, 0.194] | 0.232 | — | 0.50 | yes |
+| scale5-filled-center | 0.68 [0.60, 0.73] | 0.176 [0.164, 0.189] | 0.232 | −0.005 [−0.009, −0.001] | 0.50 | yes |
+| scale5-filled-inside | 0.52 [0.42, 0.63] | 0.190 [0.179, 0.202] | 0.232 | +0.009 [−0.008, +0.028] | 0.75 | yes |
+| full-filled-inside | −0.13 [−0.23, −0.06] | 0.350 [0.335, 0.367] | 0.232 | +0.169 [+0.148, +0.190] | 0.75 | no |
+
+![Median answer by true colorbar fifth, filled vs unfilled](analysis/hpc-continuous-value-filled-v1/filled_answer_by_fifth.png)
+
+![Filled-marker position MAE](analysis/hpc-continuous-value-filled-v1/filled_position_mae.png)
+
+**What this shows.**
+- **Filling the marker barely changed the answers.** With the same prompt, scale5-filled-center gave exactly the same answer as dev2 on 1,210 of 1,479 points (82%). Its median answers by fifth are identical (0.25, 0.35, 0.45, 0.45, 0.50), and its MAE improved by only 0.005. The mixed colors inside the marker are not what holds bright answers near 0.5.
+- **The new "inside color" prompt raised answers without improving the reading.** Its median answers are 0.40, 0.50, 0.50, 0.50, 0.75: bright points went up, but so did dark ones. Answers concentrated on 0.5 (632 of 1,479) and 0.75 (233). Ranking got worse (ρ 0.52 vs 0.68), and the MAE did not improve.
+- **The full map still fails even when filled:** answers cluster at 0.75, 0.25 and 0.85 regardless of the target.
+- Dev2's correlation between mixed holes and error (above) was therefore probably not caused by the mixing itself. Mixed holes occur at sharp gradients, which may be harder for other reasons; this run cannot say which.
+
+**Reading against the protocol's table.** scale5-filled-center has a paired MAE change below 0 but a top-fifth median of 0.50, below 0.7. That is the second row: filling helps only marginally, and something in the map context still pulls bright answers toward the middle. Nothing is frozen. scale5-filled-inside reaches 0.75 in the top fifth, but its paired change interval includes 0, so it does not qualify for the first row either. Per the protocol, the next test isolates the bright-end stall: the filled target with the surrounding map removed. Dev2 scale5-position remains the best candidate for a held-out run.
+
+![Filled marker, 5× crop (true position 0.83)](experiments/continuous-value-filled/images/map000-point09-scale5-filled.png)
+
+[Protocol](docs/continuous-value-filled-protocol.md) · [Script](scripts/continuous_value_filled.py) · [Launcher](slurm/run_continuous_value_filled.sbatch) · [Submission record](analysis/hpc-continuous-value-filled-v1/submission.json) · [Run outputs](analysis/hpc-continuous-value-filled-v1/continuous-value-filled-41639304) · [Plot script](scripts/plot_continuous_value_filled.py)
+
