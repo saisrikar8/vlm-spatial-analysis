@@ -2,6 +2,46 @@
 
 Research question: how can a model preserve numerical relationships under specified uncertainty and answer calculations informatively?
 
+## Summary of experiments
+
+This overview summarizes the detailed log below. Counts refer to the stated evaluation set: the 32-point diagnostics, 48-point adapter set, 64-point fresh-source set and synthetic tasks are different datasets. Compare methods within each experiment; percentages across sets are not a single progression curve. “Completed” means outputs were downloaded and locally rescored; the latest label diagnostic is only known to be submitted.
+
+### Map/color-reading series
+
+| Experiment | Question / change | Main result | What we learned |
+|---|---|---|---|
+| 1. Localization versus color | Grid-cell identification versus six-choice color matching | 24/32 grid correct; 4/32 color correct | Coarse location can succeed while color reading fails. |
+| 2. Red versus magenta outline | Same neutral prompt, different pictured ring color | 6/32 versus 7/32 correct | Small change; no magenta-like choice was offered, limiting the marker-copying test. |
+| 3. Outline matches an available swatch | Red versus exact blue distractor color | Designated blue selected 10/32 in both | No aggregate increase in following that blue option. |
+| 4. Full map versus enlarged crop | Fixed point and six choices | 6/32 → 12/32 correct | Focused enlarged presentation helped; scale and context changed together. |
+| 5. Plain-patch control | Full map / crop / isolated exact color, common prompt | 6/32 / 12/32 / 27/32 | Isolated color matching often works; marked-map reading is harder. |
+| 6. Processor resolution | Same full PNG, 616 → 2,610 visual tokens | 6/32 → 10/32 | More tokens helped on this set, not proof of a general resolution fix. All outputs saved before scheduler timeout. |
+| 7. Language LoRA pilot | One epoch on full/crop pairs, test sources excluded from training | Full 16/48 → 22/48; crop 20/48 → 37/48 | Targeted adaptation helped, especially on crops. |
+| 8. Adapter placement | Language-only / vision-only / joint LoRA | Full: 23/48 / 17/48 / 21/48; crop: 37/48 / 37/48 / 43/48 | Language best on full maps, joint best on crops in this run; parameter counts differ. |
+| 9. Resolution after adaptation | Baseline → high, base / language / joint | 16→13 / 23→20 / 21→23, each out of 48 | Upsampling did not consistently add value. |
+| 10. Two-view input, new prompt | Full / crop / both / full twice | 15/48 / 27/48 / 23/48 / 19/48 | Both views did not beat crop; prompt change substantially affected performance. |
+| 11. Two-view input, original prompt | Same four inputs, restore training wording | 20/48 / 43/48 / 29/48 / 28/48 | Crop score recovered; combined views still did not beat crop or strongly beat duplication. |
+| Controlled presentation factors | Context masking, target scale, whole-image resolution | Full 16/48 vs masked 9/48; small region 9/48 vs 5x region 20/48 | Masking did not help; enlarging the target at fixed token budget did. |
+| Fresh-source zoom validation | Fixed full/5x zoom; base and saved joint on eight new groups | Base 7/64→23/64; joint 28/64→49/64 | Zoom gains persisted under the recorded fresh-source selection rules. |
+| Expanded factor sweep | More scale/context levels; resolution for color and location | Scale 1x/3x/4x/5x: 9/22/19/20 out of 48; context 65/129/257/full: 9/9/11/16; color resolution low/base/high: 10/16/13; location: 26/40/38 | Effects are not monotonic. Baseline resolution and focused enlargement are useful; no universal optimum established. |
+| Numerical legend-reading sanity test (synthetic) | Return values 10–60 instead of swatch digits | Base full/crop 2/24, 3/24; joint 4/24, 4/24. Joint crop answered 60 every time | Color-choice gains did not transfer successfully to this changed numerical task; multiple input/task factors also changed. |
+| Legend-label diagnostic (submitted, job 41389024) | Same synthetic crop/colors; red swatch label changes 60→10 | No verified result yet | Tests whether answers follow that label or remain fixed at 60; cannot uniquely prove marker copying. |
+
+### Earlier controlled synthetic reasoning series
+
+These preceded the current real-map color diagnostics and must not be presented as real-map numerical-reading results.
+
+| Experiment | Main result | Interpretation |
+|---|---|---|
+| Component diagnostics | Color values exact on 4/12; exact-text difference intervals 0/18 | Both visual reading and composite text/rule handling could fail in that setup. |
+| Arithmetic sanity | Plain subtraction 20/20; singleton intervals 20/20; offset-definition questions 8/20 | Basic subtraction worked; added expression/variable structure was harder. |
+| Prompted structured representation + calculator | Text bounds 54/54 exact; image bounds 6/54, no exact image differences | Structured extraction helped text reasoning; incorrect image readings remained a bottleneck. |
+| Structured-representation LoRA pilot | Synthetic held-out difference bounds 7/48→36/48; matched endpoint MAE 4.50→0.44 | Positive same-renderer training pilot, not evidence of real-map transfer or natural uncertainty calibration. |
+
+### Overall conclusion and current open question
+
+Focused enlargement and targeted adapters improve six-choice color reading, including on an audited fresh-source sample. Context removal, global/local input concatenation and more whole-image tokens do not reliably improve it. None identifies a unique internal failure or establishes a novel architecture. Numerical legend extraction remains unresolved; the submitted label diagnostic is investigating its fixed-answer behavior. Earlier proposals in the detailed history are dated suggestions, not additional completed experiments.
+
 ## Experiment log
 
 Entries below preserve the sequence of questions, methods, results, and interpretations. New follow-ups are added without replacing earlier results.
