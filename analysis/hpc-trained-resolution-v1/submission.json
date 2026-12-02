@@ -1,0 +1,10 @@
+{
+  "status": "completed_verified_locally",
+  "calls": 300,
+  "manifest_sha256": "d689034a9743d586696e8324ce2663b463800e5f0bb7523f2b8021ec7ae5be51",
+  "job_id": 41050824,
+  "snapshot": "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/trained-resolution-59ce0be552cd",
+  "remote_output": "runs/trained-resolution-41050824",
+  "bundle_sha256": "59ce0be552cd555bb86b5128a822f03284ee46060439fed2caf4b6eff5fb4871",
+  "script_sha256": "6a6b3ac237bc3d87980343e3202adabc2091ba6f28bfabba95f4d5aeb9265108"
+}

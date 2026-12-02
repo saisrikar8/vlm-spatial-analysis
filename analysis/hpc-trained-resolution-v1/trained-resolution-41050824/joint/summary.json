@@ -1,0 +1,129 @@
+{
+  "development": {
+    "n": 2,
+    "conditions": {
+      "baseline": {
+        "correct": 2,
+        "valid": 2,
+        "accuracy": 1.0,
+        "oom": 0,
+        "mean_visual_tokens": 616,
+        "mean_preprocess_seconds": 0.013068833970464766,
+        "mean_generation_seconds": 0.31897361850133166,
+        "mean_peak_allocated_bytes": 16782987264,
+        "mean_peak_reserved_bytes": 16949182464,
+        "processed_sizes": [
+          "784x616"
+        ],
+        "per_map": {
+          "3d6979a75da7e55569a1": {
+            "n": 1,
+            "correct": 1
+          },
+          "98baa4de4ad1cb8ac435": {
+            "n": 1,
+            "correct": 1
+          }
+        }
+      },
+      "high": {
+        "correct": 0,
+        "valid": 2,
+        "accuracy": 0.0,
+        "oom": 0,
+        "mean_visual_tokens": 2610,
+        "mean_preprocess_seconds": 0.03595006949035451,
+        "mean_generation_seconds": 1.108418781979708,
+        "mean_peak_allocated_bytes": 17236326912,
+        "mean_peak_reserved_bytes": 17605591040,
+        "processed_sizes": [
+          "1624x1260"
+        ],
+        "per_map": {
+          "3d6979a75da7e55569a1": {
+            "n": 1,
+            "correct": 0
+          },
+          "98baa4de4ad1cb8ac435": {
+            "n": 1,
+            "correct": 0
+          }
+        }
+      }
+    },
+    "wrong_to_correct": 0,
+    "correct_to_wrong": 2,
+    "changed_answers": 2
+  },
+  "test": {
+    "n": 48,
+    "conditions": {
+      "baseline": {
+        "correct": 21,
+        "valid": 48,
+        "accuracy": 0.4375,
+        "oom": 0,
+        "mean_visual_tokens": 616,
+        "mean_preprocess_seconds": 0.013030411036500785,
+        "mean_generation_seconds": 0.3193266435555415,
+        "mean_peak_allocated_bytes": 16782987264,
+        "mean_peak_reserved_bytes": 16949182464,
+        "processed_sizes": [
+          "784x616"
+        ],
+        "per_map": {
+          "02b4f02ecfec893107fe": {
+            "n": 16,
+            "correct": 6
+          },
+          "893d789115c5a1ce5495": {
+            "n": 16,
+            "correct": 7
+          },
+          "cc15db4084dcf7955626": {
+            "n": 16,
+            "correct": 8
+          }
+        }
+      },
+      "high": {
+        "correct": 23,
+        "valid": 48,
+        "accuracy": 0.4791666666666667,
+        "oom": 0,
+        "mean_visual_tokens": 2610,
+        "mean_preprocess_seconds": 0.035481374058387395,
+        "mean_generation_seconds": 1.112644837065697,
+        "mean_peak_allocated_bytes": 17236326912,
+        "mean_peak_reserved_bytes": 17605591040,
+        "processed_sizes": [
+          "1624x1260"
+        ],
+        "per_map": {
+          "02b4f02ecfec893107fe": {
+            "n": 16,
+            "correct": 4
+          },
+          "893d789115c5a1ce5495": {
+            "n": 16,
+            "correct": 10
+          },
+          "cc15db4084dcf7955626": {
+            "n": 16,
+            "correct": 9
+          }
+        }
+      }
+    },
+    "wrong_to_correct": 5,
+    "correct_to_wrong": 3,
+    "changed_answers": 12
+  },
+  "notes": [
+    "Exploratory reused examples; no significance, fresh-test or training claim.",
+    "Only processor resolution settings change; source images, choices, prompt, weights and generation stay fixed.",
+    "Higher resolution upsamples existing pixels; cannot recover missing native detail or uniquely isolate attention.",
+    "Costs include first-call effects and condition order; timing is descriptive. Peak GPU allocation includes model and inputs.",
+    "Missing, malformed and OOM outputs count incorrect; no adaptive resolution fallback."
+  ]
+}

@@ -395,6 +395,26 @@ Source: [analysis/hpc-adapter-site-comparison-v1/adapter-sites-41037688/full-joi
 
 <!-- END SAVED EXAMPLES -->
 
+## Step 9 — Resolution × trained model (completed)
+
+Compare unchanged base, language-only and joint adapters at baseline and higher processor resolution on identical full-map test images, without further training. The inference script, frozen 48-test-image/2-development-control dataset and six-condition scoring checks are ready. Job **41050824** completed; all 300 successful responses downloaded and local scores reproduced exactly. On 48 test full maps: base 16/48→13/48, language adapter 23/48→20/48, joint adapter 21/48→23/48 (baseline→higher resolution). Higher resolution did not consistently improve accuracy; best observed configurations tied at 23/48. These are reused exploratory test points, different from the earlier 32-point resolution diagnostic. [Comparison table](analysis/hpc-trained-resolution-v1/trained-resolution-41050824/comparison.csv). Code: `scripts/trained_resolution_comparison.py`; protocol: `docs/trained-resolution-protocol.md`. Reusing the inspected test set makes it exploratory. Freeze the chosen configuration before independent evaluation on fresh source groups.
+
+<!-- BEGIN SAVED EXAMPLES -->
+### Representative saved inputs and outputs
+
+**Saved example — `source08-point00` (test).** Illustrative input and raw output, not an aggregate result or a selected success.
+
+> Which numbered color swatch at the bottom best matches the target color in the upper part of the image? If a circular marker is present, the target is the underlying map color at its CENTER, not the marker outline or grid lines. Otherwise, the target is the large plain colored square. Return only one digit from 1 to 6. Do not read numerical map values or report the grid cell.
+
+| Condition | Actual input image(s) | Raw model output | Reference |
+|---|---|---|---|
+| baseline | <img src="experiments/trained-resolution-v1/images/source08-point00.png" width="260" alt="Actual model input"> | base: <code>3</code><br>joint: <code>3</code><br>language: <code>3</code> | 5 |
+| high | <img src="experiments/trained-resolution-v1/images/source08-point00.png" width="260" alt="Actual model input"> | base: <code>3</code><br>joint: <code>3</code><br>language: <code>3</code> | 5 |
+
+Source: [analysis/hpc-trained-resolution-v1/trained-resolution-41050824/base/responses.jsonl](analysis/hpc-trained-resolution-v1/trained-resolution-41050824/base/responses.jsonl), [analysis/hpc-trained-resolution-v1/trained-resolution-41050824/joint/responses.jsonl](analysis/hpc-trained-resolution-v1/trained-resolution-41050824/joint/responses.jsonl), [analysis/hpc-trained-resolution-v1/trained-resolution-41050824/language/responses.jsonl](analysis/hpc-trained-resolution-v1/trained-resolution-41050824/language/responses.jsonl)
+
+<!-- END SAVED EXAMPLES -->
+
 ## Repository artifacts
 
 Experiment scripts, frozen diagnostic/training inputs, raw model responses, training logs, scores and chart scripts are versioned. Large model-weight files (`*.safetensors`, `*.pt`, `*.pth`) and archived bundles are kept locally/HPC and excluded from Git. Links to saved adapter paths above describe local artifacts; adapter configuration and recorded weight hashes remain available in the run folders for provenance. The Git repository does not contain the trained weight files.

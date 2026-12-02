@@ -1,0 +1,146 @@
+{
+  "status": "finished",
+  "backend": "joint",
+  "manifest_sha256": "d689034a9743d586696e8324ce2663b463800e5f0bb7523f2b8021ec7ae5be51",
+  "script_sha256": "6a6b3ac237bc3d87980343e3202adabc2091ba6f28bfabba95f4d5aeb9265108",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "code_sha256": {
+    "trained_resolution_comparison.py": "6a6b3ac237bc3d87980343e3202adabc2091ba6f28bfabba95f4d5aeb9265108",
+    "resolution_color_matching.py": "7e42ef660e3c33669ec9be68f3a9f0150dac10d6e9cdf3bdafabdd24d1376f32",
+    "plain_patch_matching.py": "eb01dbace89ec4ac48f1fc2a0b67575038c6e27ba8196b33a7e1cfa7b626bead",
+    "color_matching.py": "ce1ff86491cf949c4ada33eeb46ddc2c0e8e936219aac7693cdffbaf2c11aec1"
+  },
+  "processors": {
+    "baseline": {
+      "processor_class": "Qwen2VLImageProcessorFast",
+      "config": {
+        "_processor_class": "Qwen2_5_VLProcessor",
+        "size": {
+          "shortest_edge": 3136,
+          "longest_edge": 12845056
+        },
+        "min_pixels": 3136,
+        "max_pixels": 1003520,
+        "patch_size": 14,
+        "temporal_patch_size": 2,
+        "merge_size": 2,
+        "image_mean": [
+          0.48145466,
+          0.4578275,
+          0.40821073
+        ],
+        "image_std": [
+          0.26862954,
+          0.26130258,
+          0.27577711
+        ],
+        "image_processor_type": "Qwen2VLImageProcessorFast",
+        "crop_size": null,
+        "pad_size": null,
+        "do_resize": true,
+        "default_to_square": true,
+        "resample": 3,
+        "do_center_crop": null,
+        "do_rescale": true,
+        "rescale_factor": 0.00392156862745098,
+        "do_normalize": true,
+        "do_pad": null,
+        "do_convert_rgb": true,
+        "return_tensors": null,
+        "data_format": "channels_first",
+        "input_data_format": null,
+        "device": null,
+        "disable_grouping": null
+      }
+    },
+    "high": {
+      "processor_class": "Qwen2VLImageProcessorFast",
+      "config": {
+        "_processor_class": "Qwen2_5_VLProcessor",
+        "size": {
+          "shortest_edge": 3136,
+          "longest_edge": 12845056
+        },
+        "min_pixels": 2007040,
+        "max_pixels": 2007040,
+        "patch_size": 14,
+        "temporal_patch_size": 2,
+        "merge_size": 2,
+        "image_mean": [
+          0.48145466,
+          0.4578275,
+          0.40821073
+        ],
+        "image_std": [
+          0.26862954,
+          0.26130258,
+          0.27577711
+        ],
+        "image_processor_type": "Qwen2VLImageProcessorFast",
+        "crop_size": null,
+        "pad_size": null,
+        "do_resize": true,
+        "default_to_square": true,
+        "resample": 3,
+        "do_center_crop": null,
+        "do_rescale": true,
+        "rescale_factor": 0.00392156862745098,
+        "do_normalize": true,
+        "do_pad": null,
+        "do_convert_rgb": true,
+        "return_tensors": null,
+        "data_format": "channels_first",
+        "input_data_format": null,
+        "device": null,
+        "disable_grouping": null
+      }
+    }
+  },
+  "prompt": "Which numbered color swatch at the bottom best matches the target color in the upper part of the image? If a circular marker is present, the target is the underlying map color at its CENTER, not the marker outline or grid lines. Otherwise, the target is the large plain colored square. Return only one digit from 1 to 6. Do not read numerical map values or report the grid cell.",
+  "settings": {
+    "baseline": {
+      "min_pixels": 3136,
+      "max_pixels": 1003520
+    },
+    "high": {
+      "min_pixels": 2007040,
+      "max_pixels": 2007040
+    }
+  },
+  "generation": {
+    "do_sample": false,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 16,
+    "use_cache": true
+  },
+  "adapters": {
+    "language": {
+      "adapter_sha256": {
+        "adapter_config.json": "83b3a97abf9e03be35a9dc48543f6f6e2a4413de329708b342b2dffce63e8547",
+        "README.md": "d4aedd4733a6479163a2006859f5e39e0304e4fec4e09b6c0c70fc3d73949f34",
+        "adapter_model.safetensors": "be9295f6c90ef5e93d159b7c6a76af4d8dc30d729b61257affa0e9ceef1ec29f"
+      },
+      "training_metadata_sha256": "db20458fd211679ac50dea260c4998393b7274d34b74586cee2c9e9be7fb192b"
+    },
+    "joint": {
+      "adapter_sha256": {
+        "adapter_config.json": "bc85ff1f15cd6260e3cf31d14041d0223bc4a731de13ce2558c46d1b4940718a",
+        "README.md": "d4aedd4733a6479163a2006859f5e39e0304e4fec4e09b6c0c70fc3d73949f34",
+        "adapter_model.safetensors": "860b7b0b51ecde93f50f71f6f0c5db332c3acaf89f3c984c0761362b8a667a2d"
+      },
+      "training_metadata_sha256": "0402c9091c086eeb6fcfdbc6144263f64bfe6fd45a46e69dd0b88703bb12e9d0"
+    }
+  },
+  "gpu": "NVIDIA A40",
+  "python": "3.11.6 (main, Jun 25 2024, 17:53:21) [GCC 11.4.0]",
+  "job_id": "41050824",
+  "packages": {
+    "torch": "2.14.1",
+    "transformers": "4.57.1",
+    "peft": "0.17.1",
+    "pillow": "12.3.0",
+    "accelerate": "1.15.0"
+  }
+}

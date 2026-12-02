@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "source06-point00-baseline",
+    "point_id": "source06-point00",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source06-point00-high",
+    "point_id": "source06-point00",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source07-point00-high",
+    "point_id": "source07-point00",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source07-point00-baseline",
+    "point_id": "source07-point00",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source08-point00-baseline",
+    "point_id": "source08-point00",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source08-point00-high",
+    "point_id": "source08-point00",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source08-point01-high",
+    "point_id": "source08-point01",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source08-point01-baseline",
+    "point_id": "source08-point01",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source08-point02-baseline",
+    "point_id": "source08-point02",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source08-point02-high",
+    "point_id": "source08-point02",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source08-point03-high",
+    "point_id": "source08-point03",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source08-point03-baseline",
+    "point_id": "source08-point03",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source08-point04-baseline",
+    "point_id": "source08-point04",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source08-point04-high",
+    "point_id": "source08-point04",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source08-point05-high",
+    "point_id": "source08-point05",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source08-point05-baseline",
+    "point_id": "source08-point05",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source08-point06-baseline",
+    "point_id": "source08-point06",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source08-point06-high",
+    "point_id": "source08-point06",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source08-point07-high",
+    "point_id": "source08-point07",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source08-point07-baseline",
+    "point_id": "source08-point07",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source08-point08-baseline",
+    "point_id": "source08-point08",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source08-point08-high",
+    "point_id": "source08-point08",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source08-point09-high",
+    "point_id": "source08-point09",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source08-point09-baseline",
+    "point_id": "source08-point09",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source08-point10-baseline",
+    "point_id": "source08-point10",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source08-point10-high",
+    "point_id": "source08-point10",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source08-point11-high",
+    "point_id": "source08-point11",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source08-point11-baseline",
+    "point_id": "source08-point11",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source08-point12-baseline",
+    "point_id": "source08-point12",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source08-point12-high",
+    "point_id": "source08-point12",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source08-point13-high",
+    "point_id": "source08-point13",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source08-point13-baseline",
+    "point_id": "source08-point13",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source08-point14-baseline",
+    "point_id": "source08-point14",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source08-point14-high",
+    "point_id": "source08-point14",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source08-point15-high",
+    "point_id": "source08-point15",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source08-point15-baseline",
+    "point_id": "source08-point15",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source09-point00-baseline",
+    "point_id": "source09-point00",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source09-point00-high",
+    "point_id": "source09-point00",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source09-point01-high",
+    "point_id": "source09-point01",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source09-point01-baseline",
+    "point_id": "source09-point01",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source09-point02-baseline",
+    "point_id": "source09-point02",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source09-point02-high",
+    "point_id": "source09-point02",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source09-point03-high",
+    "point_id": "source09-point03",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source09-point03-baseline",
+    "point_id": "source09-point03",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source09-point04-baseline",
+    "point_id": "source09-point04",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source09-point04-high",
+    "point_id": "source09-point04",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source09-point05-high",
+    "point_id": "source09-point05",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source09-point05-baseline",
+    "point_id": "source09-point05",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source09-point06-baseline",
+    "point_id": "source09-point06",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source09-point06-high",
+    "point_id": "source09-point06",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source09-point07-high",
+    "point_id": "source09-point07",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source09-point07-baseline",
+    "point_id": "source09-point07",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source09-point08-baseline",
+    "point_id": "source09-point08",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source09-point08-high",
+    "point_id": "source09-point08",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source09-point09-high",
+    "point_id": "source09-point09",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source09-point09-baseline",
+    "point_id": "source09-point09",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source09-point10-baseline",
+    "point_id": "source09-point10",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source09-point10-high",
+    "point_id": "source09-point10",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source09-point11-high",
+    "point_id": "source09-point11",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source09-point11-baseline",
+    "point_id": "source09-point11",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source09-point12-baseline",
+    "point_id": "source09-point12",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source09-point12-high",
+    "point_id": "source09-point12",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source09-point13-high",
+    "point_id": "source09-point13",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source09-point13-baseline",
+    "point_id": "source09-point13",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source09-point14-baseline",
+    "point_id": "source09-point14",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source09-point14-high",
+    "point_id": "source09-point14",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source09-point15-high",
+    "point_id": "source09-point15",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source09-point15-baseline",
+    "point_id": "source09-point15",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source10-point00-baseline",
+    "point_id": "source10-point00",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source10-point00-high",
+    "point_id": "source10-point00",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source10-point01-high",
+    "point_id": "source10-point01",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source10-point01-baseline",
+    "point_id": "source10-point01",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source10-point02-baseline",
+    "point_id": "source10-point02",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source10-point02-high",
+    "point_id": "source10-point02",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source10-point03-high",
+    "point_id": "source10-point03",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source10-point03-baseline",
+    "point_id": "source10-point03",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source10-point04-baseline",
+    "point_id": "source10-point04",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source10-point04-high",
+    "point_id": "source10-point04",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source10-point05-high",
+    "point_id": "source10-point05",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source10-point05-baseline",
+    "point_id": "source10-point05",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source10-point06-baseline",
+    "point_id": "source10-point06",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source10-point06-high",
+    "point_id": "source10-point06",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source10-point07-high",
+    "point_id": "source10-point07",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source10-point07-baseline",
+    "point_id": "source10-point07",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source10-point08-baseline",
+    "point_id": "source10-point08",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source10-point08-high",
+    "point_id": "source10-point08",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source10-point09-high",
+    "point_id": "source10-point09",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source10-point09-baseline",
+    "point_id": "source10-point09",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source10-point10-baseline",
+    "point_id": "source10-point10",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source10-point10-high",
+    "point_id": "source10-point10",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source10-point11-high",
+    "point_id": "source10-point11",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source10-point11-baseline",
+    "point_id": "source10-point11",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source10-point12-baseline",
+    "point_id": "source10-point12",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source10-point12-high",
+    "point_id": "source10-point12",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source10-point13-high",
+    "point_id": "source10-point13",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source10-point13-baseline",
+    "point_id": "source10-point13",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source10-point14-baseline",
+    "point_id": "source10-point14",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  },
+  {
+    "id": "source10-point14-high",
+    "point_id": "source10-point14",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source10-point15-high",
+    "point_id": "source10-point15",
+    "condition": "high",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 1260,
+    "processed_width": 1624,
+    "image_grid_thw": [
+      1,
+      90,
+      116
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 2610,
+    "total_input_tokens": 2712
+  },
+  {
+    "id": "source10-point15-baseline",
+    "point_id": "source10-point15",
+    "condition": "baseline",
+    "source_width": 795,
+    "source_height": 625,
+    "processed_height": 616,
+    "processed_width": 784,
+    "image_grid_thw": [
+      1,
+      44,
+      56
+    ],
+    "patch_size": 14,
+    "merge_size": 2,
+    "visual_tokens": 616,
+    "total_input_tokens": 718
+  }
+]
