@@ -439,6 +439,30 @@ Source: [analysis/hpc-global-local-v1/global-local-41054765/responses.jsonl](ana
 
 <!-- END SAVED EXAMPLES -->
 
+## Step 11 — Restore original prompt for view comparison (completed)
+
+Job **41069415** reruns all four view conditions using the EXACT original training prompt. Verified identical point membership, image hashes, choice labels and saved joint adapter identity versus Step 10. Retain full-twice as a two-image/token-budget control. No extra view instructions or prompt tuning. 48 test points plus two dev controls, 200 calls; no training. Original wording may be less explicit for two views, but keeping it unchanged tests the prompt mismatch. All 200 responses downloaded and scores reproduced locally. Test results: full 20/48 (41.7%), crop 43/48 (89.6%), global_local 29/48 (60.4%), full_twice 28/48 (58.3%). Crop-only recovered to 43/48, while combined views reached 29/48, only one more than the full-twice control. This supports prompt sensitivity but not a fusion benefit over crop-only. Reused exploratory data; not proof of an architecture limit.
+
+[Script](scripts/global_local_original_prompt.py) · [Submission](analysis/hpc-global-local-original-prompt-v1/submission.json).
+
+<!-- BEGIN SAVED EXAMPLES -->
+### Representative saved inputs and outputs
+
+**Saved example — `source08-point00` (test).** Illustrative input and raw output, not an aggregate result or a selected success.
+
+> Which numbered color swatch at the bottom best matches the target color in the upper part of the image? If a circular marker is present, the target is the underlying map color at its CENTER, not the marker outline or grid lines. Otherwise, the target is the large plain colored square. Return only one digit from 1 to 6. Do not read numerical map values or report the grid cell.
+
+| Condition | Actual input image(s) | Raw model output | Reference |
+|---|---|---|---|
+| global_local | <img src="experiments/global-local-original-prompt-v1/images/source08-point00-full.png" width="260" alt="Actual model input"><br><img src="experiments/global-local-original-prompt-v1/images/source08-point00-crop.png" width="260" alt="Actual model input"> | model: <code>3</code> | 5 |
+| full_twice | <img src="experiments/global-local-original-prompt-v1/images/source08-point00-full.png" width="260" alt="Actual model input"><br><img src="experiments/global-local-original-prompt-v1/images/source08-point00-full.png" width="260" alt="Actual model input"> | model: <code>3</code> | 5 |
+| full | <img src="experiments/global-local-original-prompt-v1/images/source08-point00-full.png" width="260" alt="Actual model input"> | model: <code>3</code> | 5 |
+| crop | <img src="experiments/global-local-original-prompt-v1/images/source08-point00-crop.png" width="260" alt="Actual model input"> | model: <code>5</code> | 5 |
+
+Source: [analysis/hpc-global-local-original-prompt-v1/global-local-original-prompt-41069415/responses.jsonl](analysis/hpc-global-local-original-prompt-v1/global-local-original-prompt-41069415/responses.jsonl)
+
+<!-- END SAVED EXAMPLES -->
+
 ## Repository artifacts
 
 Experiment scripts, frozen diagnostic/training inputs, raw model responses, training logs, scores and chart scripts are versioned. Large model-weight files (`*.safetensors`, `*.pt`, `*.pth`) and archived bundles are kept locally/HPC and excluded from Git. Links to saved adapter paths above describe local artifacts; adapter configuration and recorded weight hashes remain available in the run folders for provenance. The Git repository does not contain the trained weight files.

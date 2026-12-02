@@ -1,0 +1,188 @@
+{
+  "development": {
+    "full": {
+      "n": 2,
+      "correct": 2,
+      "valid": 2,
+      "accuracy": 1,
+      "oom": 0,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 27.33371456246823,
+      "mean_peak_allocated_bytes": 16773219072,
+      "per_source": {
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/DOLCE/DOLCE.html": {
+          "n": 1,
+          "correct": 1
+        },
+        "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/CERESed4.1/CERESed4.1.html": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    },
+    "crop": {
+      "n": 2,
+      "correct": 2,
+      "valid": 2,
+      "accuracy": 1,
+      "oom": 0,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.3151597910327837,
+      "mean_peak_allocated_bytes": 16772894720,
+      "per_source": {
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/DOLCE/DOLCE.html": {
+          "n": 1,
+          "correct": 1
+        },
+        "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/CERESed4.1/CERESed4.1.html": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    },
+    "global_local": {
+      "n": 2,
+      "correct": 2,
+      "valid": 2,
+      "accuracy": 1,
+      "oom": 0,
+      "mean_visual_tokens": 1232,
+      "mean_generation_seconds": 0.5604989894200116,
+      "mean_peak_allocated_bytes": 16915896320,
+      "per_source": {
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/DOLCE/DOLCE.html": {
+          "n": 1,
+          "correct": 1
+        },
+        "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/CERESed4.1/CERESed4.1.html": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    },
+    "full_twice": {
+      "n": 2,
+      "correct": 2,
+      "valid": 2,
+      "accuracy": 1,
+      "oom": 0,
+      "mean_visual_tokens": 1232,
+      "mean_generation_seconds": 0.5495154920499772,
+      "mean_peak_allocated_bytes": 16915896320,
+      "per_source": {
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/DOLCE/DOLCE.html": {
+          "n": 1,
+          "correct": 1
+        },
+        "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/CERESed4.1/CERESed4.1.html": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    }
+  },
+  "test": {
+    "full": {
+      "n": 48,
+      "correct": 20,
+      "valid": 48,
+      "accuracy": 0.4166666666666667,
+      "oom": 0,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.3158333231452464,
+      "mean_peak_allocated_bytes": 16772894720,
+      "per_source": {
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/WECANN/WECANN.html": {
+          "n": 16,
+          "correct": 6
+        },
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/CLASS/CLASS.html": {
+          "n": 16,
+          "correct": 6
+        },
+        "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetLWRadiation/CERESed4.1/CERESed4.1.html": {
+          "n": 16,
+          "correct": 8
+        }
+      }
+    },
+    "crop": {
+      "n": 48,
+      "correct": 43,
+      "valid": 48,
+      "accuracy": 0.8958333333333334,
+      "oom": 0,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.3156912737370779,
+      "mean_peak_allocated_bytes": 16772894720,
+      "per_source": {
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/WECANN/WECANN.html": {
+          "n": 16,
+          "correct": 14
+        },
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/CLASS/CLASS.html": {
+          "n": 16,
+          "correct": 15
+        },
+        "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetLWRadiation/CERESed4.1/CERESed4.1.html": {
+          "n": 16,
+          "correct": 14
+        }
+      }
+    },
+    "global_local": {
+      "n": 48,
+      "correct": 29,
+      "valid": 48,
+      "accuracy": 0.6041666666666666,
+      "oom": 0,
+      "mean_visual_tokens": 1232,
+      "mean_generation_seconds": 0.5502445389671872,
+      "mean_peak_allocated_bytes": 16915896320,
+      "per_source": {
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/WECANN/WECANN.html": {
+          "n": 16,
+          "correct": 7
+        },
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/CLASS/CLASS.html": {
+          "n": 16,
+          "correct": 11
+        },
+        "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetLWRadiation/CERESed4.1/CERESed4.1.html": {
+          "n": 16,
+          "correct": 11
+        }
+      }
+    },
+    "full_twice": {
+      "n": 48,
+      "correct": 28,
+      "valid": 48,
+      "accuracy": 0.5833333333333334,
+      "oom": 0,
+      "mean_visual_tokens": 1232,
+      "mean_generation_seconds": 0.5501550130138639,
+      "mean_peak_allocated_bytes": 16915896320,
+      "per_source": {
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/WECANN/WECANN.html": {
+          "n": 16,
+          "correct": 7
+        },
+        "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/CLASS/CLASS.html": {
+          "n": 16,
+          "correct": 13
+        },
+        "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetLWRadiation/CERESed4.1/CERESed4.1.html": {
+          "n": 16,
+          "correct": 8
+        }
+      }
+    }
+  },
+  "notes": [
+    "Fixed saved joint adapter, no training; all views and choices refer to the same point.",
+    "Exact original training prompt for all conditions; single-view controls rerun.",
+    "Two-view input has more tokens than one view. Full-twice is a matching two-image/token-budget control.",
+    "Reused exploratory points; not fresh confirmation, numerical map reading or a novel architecture."
+  ]
+}

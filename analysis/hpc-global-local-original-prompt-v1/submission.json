@@ -1,0 +1,8 @@
+{
+  "status": "completed_verified_locally",
+  "job_id": 41069415,
+  "snapshot": "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/global-local-original-prompt-v1",
+  "remote_output": "runs/global-local-original-prompt-41069415",
+  "calls": 200,
+  "manifest_sha256": "b504eba552ba4904451511f4dab6a1b667284d30163e836b0d43c545b6bf3a86"
+}
