@@ -1,0 +1,114 @@
+{
+  "development": {
+    "full_low": {
+      "n": 2,
+      "correct": 0,
+      "valid": 2,
+      "accuracy": 0,
+      "mean_visual_tokens": 154,
+      "mean_generation_seconds": 27.502123422571458,
+      "mean_peak_allocated_bytes": 16649264640
+    },
+    "full_baseline": {
+      "n": 2,
+      "correct": 0,
+      "valid": 2,
+      "accuracy": 0,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.317855603992939,
+      "mean_peak_allocated_bytes": 16754984960
+    },
+    "full_high": {
+      "n": 2,
+      "correct": 0,
+      "valid": 2,
+      "accuracy": 0,
+      "mean_visual_tokens": 2610,
+      "mean_generation_seconds": 0.9530417394125834,
+      "mean_peak_allocated_bytes": 17207769600
+    },
+    "masked": {
+      "n": 2,
+      "correct": 0,
+      "valid": 2,
+      "accuracy": 0,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.2681809209752828,
+      "mean_peak_allocated_bytes": 16754984960
+    },
+    "small_centered": {
+      "n": 2,
+      "correct": 0,
+      "valid": 2,
+      "accuracy": 0,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.2673199240816757,
+      "mean_peak_allocated_bytes": 16754984960
+    },
+    "large_centered": {
+      "n": 2,
+      "correct": 1,
+      "valid": 2,
+      "accuracy": 0.5,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.26793056447058916,
+      "mean_peak_allocated_bytes": 16754984960
+    }
+  },
+  "test": {
+    "full_low": {
+      "n": 48,
+      "correct": 10,
+      "valid": 48,
+      "accuracy": 0.20833333333333334,
+      "mean_visual_tokens": 154,
+      "mean_generation_seconds": 0.11836043624013352,
+      "mean_peak_allocated_bytes": 16649264640
+    },
+    "full_baseline": {
+      "n": 48,
+      "correct": 16,
+      "valid": 48,
+      "accuracy": 0.3333333333333333,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.27379165780439507,
+      "mean_peak_allocated_bytes": 16754984960
+    },
+    "full_high": {
+      "n": 48,
+      "correct": 13,
+      "valid": 48,
+      "accuracy": 0.2708333333333333,
+      "mean_visual_tokens": 2610,
+      "mean_generation_seconds": 0.9432145457200628,
+      "mean_peak_allocated_bytes": 17207769600
+    },
+    "masked": {
+      "n": 48,
+      "correct": 9,
+      "valid": 48,
+      "accuracy": 0.1875,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.27182659300160594,
+      "mean_peak_allocated_bytes": 16754984960
+    },
+    "small_centered": {
+      "n": 48,
+      "correct": 9,
+      "valid": 48,
+      "accuracy": 0.1875,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.273239313037872,
+      "mean_peak_allocated_bytes": 16754984960
+    },
+    "large_centered": {
+      "n": 48,
+      "correct": 20,
+      "valid": 48,
+      "accuracy": 0.4166666666666667,
+      "mean_visual_tokens": 616,
+      "mean_generation_seconds": 0.27187165323023993,
+      "mean_peak_allocated_bytes": 16754984960
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "status": "completed_verified_locally",
+  "job_id": 41351229,
+  "snapshot": "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/presentation-factors-a52b0cd94004",
+  "remote_output": "runs/presentation-factors-41351229",
+  "calls": 300,
+  "bundle_sha256": "a52b0cd940048fa876f36a4d62adbb4b8b67d9e1cdcc61aeffc0fb43204c6797",
+  "manifest_sha256": "18132d33eaed776bf52c2873f6e40682a8f1894128c71da017df01c3c5f6b579",
+  "account": "fc_keenan",
+  "partition": "savio3_gpu",
+  "qos": "a40_gpu3_normal",
+  "gpu": "A40:1",
+  "cpus_per_task": 8,
+  "time_limit": "03:00:00",
+  "queue_change": "Moved existing pending job to earlier authorized allocation/GPU; model and experiment unchanged",
+  "test_only_start_estimate": "2026-11-14 18:13:51 America/Los_Angeles",
+  "previous_job_id": 41320736,
+  "previous_failure": "Launcher used main project directory; script existed only in snapshot. Failed before inference.",
+  "alternate_account_note": "ac_keenan rejected resubmission for insufficient service units",
+  "responses": 300,
+  "missing_responses": 0
+}

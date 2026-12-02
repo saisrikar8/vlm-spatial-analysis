@@ -1,0 +1,31 @@
+{
+  "pairs": 100,
+  "maps": 10,
+  "source_groups": 8,
+  "complete_readings": 815,
+  "attempted_readings": 1000,
+  "intact_brier": 0.3025252676996725,
+  "independent_brier": 0.29135027862364576,
+  "mean_delta": 0.011174989076026681,
+  "pairs_with_changed_probability": 75,
+  "input_sha256": {
+    "runs3/random-40182581/map-000-4a587de011ddfe3b6677/predictions.csv": "4f44d5bbd2fb499ecd3928a926d8a266999792917b0b5c7e3eba316a5488b231",
+    "runs3/random-40182581/map-001-5258ff05e902962ceb10/predictions.csv": "f7b7907d002e490ae08a9dfd3f3c3cd39188a04ac07a514abd293490e9757c07",
+    "runs3/random-40182581/map-002-ac25c6f1570ac9b3f93b/predictions.csv": "c0712cc8e903654e8fd7c1a2bdec7e24c39e5ffb2b15bcba3fbe6cbd25e20107",
+    "runs3/random-40182581/map-003-2eb6c49d98373c77ec46/predictions.csv": "0113586d3915dd047d2514bc8e89e0c9b5c8b8a0d4740657dd81fb4018ea2206",
+    "runs3/random-40182581/map-004-9340f83d554e60c854b3/predictions.csv": "5b6c6231350f244c1d5c2192b71c402335e7640b44dc00dfa5341a42f9913f24",
+    "runs3/random-40182581/map-005-0d4daf46a78d1d9d4525/predictions.csv": "f9e626e44761da4c0400128bcba7433baa00a190545b485f739933e96c48ae16",
+    "runs3/random-40182581/map-006-7af8529e95a2ee568f1e/predictions.csv": "cbdd7f2b4ce9d5d241eb53212452fa4f79f17715e3469b90acb6abb0c39a4c9b",
+    "runs3/random-40182581/map-007-8b8219d1b92dbd59dd1e/predictions.csv": "7546c9e9718b203540ffd8d67395c4472318cb2dbd3f2ba33e6777e5498848b7",
+    "runs3/random-40182581/map-008-f828c198d96499081492/predictions.csv": "0f1ab49de1c2a489c25bc84d11dfdc327bc2363853f0358157aa5d350b6e7408",
+    "runs3/random-40182581/map-009-6aa23d92f36b43a09df4/predictions.csv": "988d459d125dd3a188d2d4b8bd53cbe6d3549c00cbf578e8811ee5bafe68e0bb"
+  },
+  "limitations": [
+    "Conditional on complete finite A/B readings; excludes failed extractions in BOTH conditions.",
+    "Exact Cartesian product preserves empirical marginals of retained complete pairs.",
+    "Empirical model samples are not reference posterior samples.",
+    "Descriptive development analysis; no calibration or significance claim.",
+    "Approximate image registration remains unvalidated.",
+    "Only locally available 10-map subset; not the entire 30-map experiment."
+  ]
+}

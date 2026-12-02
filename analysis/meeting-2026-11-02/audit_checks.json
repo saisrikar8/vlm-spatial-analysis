@@ -1,0 +1,59 @@
+{
+  "input_checks": {
+    "source_hashes_verified": 3,
+    "frozen_hashes_verified": 900,
+    "native_point_values_verified": 600,
+    "near_gray_centers": 358
+  },
+  "runs": {
+    "random-40147869": {
+      "counts": {
+        "maps": 30,
+        "verbose_attempts": 300,
+        "prediction_rows_reproduced": 600,
+        "difference_attempts": 300,
+        "ratio_attempts": 300,
+        "ordering_attempts": 300
+      },
+      "invalid_causes": {
+        "difference": {
+          "format": 226,
+          "bare_number_among_format": 223
+        },
+        "ratio": {
+          "format": 203,
+          "bare_number_among_format": 127
+        },
+        "verbose": {
+          "null": 70
+        }
+      },
+      "within_run_protocol_signatures": 1
+    },
+    "random-40182581": {
+      "counts": {
+        "maps": 10,
+        "verbose_attempts": 1000,
+        "prediction_rows_reproduced": 2000,
+        "difference_attempts": 1000,
+        "ratio_attempts": 1000,
+        "ordering_attempts": 1000
+      },
+      "invalid_causes": {
+        "verbose": {
+          "null": 185
+        },
+        "difference": {
+          "format": 746,
+          "bare_number_among_format": 734
+        },
+        "ratio": {
+          "format": 632,
+          "bare_number_among_format": 359
+        }
+      },
+      "within_run_protocol_signatures": 1
+    }
+  },
+  "note": "Near-gray center is a review flag, not proof of missing data; native export equality is not geographic registration validation."
+}

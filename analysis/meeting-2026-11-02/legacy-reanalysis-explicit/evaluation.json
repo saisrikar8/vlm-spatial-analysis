@@ -1,0 +1,648 @@
+{
+  "null_accuracy": 0.5,
+  "test_trial": 0,
+  "legacy_unverified": true,
+  "protocol_fingerprints": [
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    },
+    {
+      "fingerprint": "101b65e12c87745c0716a67e46143953ed4567a9653a8dadc40d8930a59c82f6",
+      "resolved_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "settings": {
+        "experiment": "both",
+        "repeats": 1,
+        "presentation": "clean-marked",
+        "model": "qwen7b",
+        "dtype": "bfloat16",
+        "seed": 42,
+        "max-new-tokens": 128,
+        "max-pixels": 1003520,
+        "test-trial": 0,
+        "temperature": 0.7,
+        "top-p": 0.9,
+        "null-accuracy": 0.5,
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+      }
+    }
+  ],
+  "ground_truth_sha256": "0e81b4283c410a54b903dd903963ab094777506b08e1a2b36269e079662cd262",
+  "manifest_sha256": "e3b54efc3dbfd633fd70d00cdd2b321a45a9415935aa7f75e2bdbf4f3acbaf1d",
+  "prediction_sha256": {
+    "runs3/random-40147869/map-000-4a587de011ddfe3b6677/predictions.csv": "d058d28fd8b29ece36a5325318c0225e049ff10f9337c75004ac4a6db22dbda8",
+    "runs3/random-40147869/map-001-5258ff05e902962ceb10/predictions.csv": "281a45a716ecd9d3d43d056b4eeec8d6836590a33b106b33ff5343b15deda3e9",
+    "runs3/random-40147869/map-002-ac25c6f1570ac9b3f93b/predictions.csv": "0523daed9b5022591d188c48e18ab1a2961ed85192b030fddfb5efb0d2148e7c",
+    "runs3/random-40147869/map-003-2eb6c49d98373c77ec46/predictions.csv": "9b3dcda54f4881ef78a61d56de7e427b22baa9f4ccce8e87bfd1546a3c97f0a3",
+    "runs3/random-40147869/map-004-9340f83d554e60c854b3/predictions.csv": "5799078008ee3a1a9425bcf9982403299814160b6fd803ee2478b1507c789e5d",
+    "runs3/random-40147869/map-005-0d4daf46a78d1d9d4525/predictions.csv": "bca57a20fc1029f48f352cbad14c0ff185641e524a3b6f766928b604ec133c4b",
+    "runs3/random-40147869/map-006-7af8529e95a2ee568f1e/predictions.csv": "c64a0cdd6558937ada97243c715d36713c4c66ad3662f6b340f6905fda5219a9",
+    "runs3/random-40147869/map-007-8b8219d1b92dbd59dd1e/predictions.csv": "aa0e6e408babe2ec9ec2315ccb5e98215dcbf647866103e61ba65cbffa7ba945",
+    "runs3/random-40147869/map-008-f828c198d96499081492/predictions.csv": "8af6bca9c070b1124b7fc1723dccf91930fe8f17f32a565511895fe918106a8f",
+    "runs3/random-40147869/map-009-6aa23d92f36b43a09df4/predictions.csv": "5626906be40ca19d38231c65019e3952a034c8204dcabf79fe557c751464441a",
+    "runs3/random-40147869/map-010-93addac79d51c6c4a569/predictions.csv": "2bfde65167136955bb7cca92c49c21e95d8eb1d93fb909349d50d188bc782487",
+    "runs3/random-40147869/map-011-3e2766ccf29155c40d0f/predictions.csv": "7f4fc8f3b994dfd2cb01210aad91277516a9753e1bf7e6bf025dae11a559963a",
+    "runs3/random-40147869/map-012-e2a10c8fa2616abd8229/predictions.csv": "7aa09912d45e600083c4f76dc3530a5535374c07c1445193de6ccf7a2c4b7a26",
+    "runs3/random-40147869/map-013-893d789115c5a1ce5495/predictions.csv": "5e79c6acdfc680aa0d65a52a566d5033506f8a3b6b8796ff96a91573f70a06ba",
+    "runs3/random-40147869/map-014-e6141cd6f0480889eaa8/predictions.csv": "4c60e77e9774907cb6c9c4940af1fc1ddd75622893c6e6527a2fa7e7e9bdc060",
+    "runs3/random-40147869/map-015-0052b6ffe054ad1da6cd/predictions.csv": "61ec588b83838da288d223496acce3246a1223117d2c30df7076035d6823dec0",
+    "runs3/random-40147869/map-016-c614a5054577561eae09/predictions.csv": "ba4205eb5879e6b0e692d3a31b806994e50ab2a07edf850f4c0b6a4261ef3428",
+    "runs3/random-40147869/map-017-cc15db4084dcf7955626/predictions.csv": "8926cbe5c05090863530c41c7d81bfdd957c494a1ec3d19a931f1664bea8ea50",
+    "runs3/random-40147869/map-018-c647a877f246ffea7ab7/predictions.csv": "4c8309daf7e6bed6f3a2b64ea916ce2d0e8228cb6f89f1e2170718c3f6dce61c",
+    "runs3/random-40147869/map-019-46edaab1b95917c1489a/predictions.csv": "4846f8db963e484b90c358244734b81b58334fb9e2d805442eab4927916772c2",
+    "runs3/random-40147869/map-020-291e93e60caef1afd74a/predictions.csv": "a3b99990e46e626de6ee3571e8c85f2a3863e0db960f20dfe5a7c0aa6840c5e7",
+    "runs3/random-40147869/map-021-98baa4de4ad1cb8ac435/predictions.csv": "457970f349870a8212faf54122fe833af307648437682d7e2c4e0ffcebe22011",
+    "runs3/random-40147869/map-022-02b4f02ecfec893107fe/predictions.csv": "7fd9f5db70673718188d05489f8a69b3d1ea47c37adb3b9cdcead7e9d9d87b9c",
+    "runs3/random-40147869/map-023-197a02bcc66335614a43/predictions.csv": "9160d370d3d150c30fb38d15223ccf06e6b5f8626589dc15b3f51df1db38b89f",
+    "runs3/random-40147869/map-024-f581a5baf282dcb997ae/predictions.csv": "0955b95cd9b49313080557a51a14cdaa756c251823b293d8f6086206e7a5782f",
+    "runs3/random-40147869/map-025-3d6979a75da7e55569a1/predictions.csv": "e89043c73a8e973ea1cded707d146bde4b4bf01ad4555f592108bed3fe50da90",
+    "runs3/random-40147869/map-026-78570740a0a2810c0b40/predictions.csv": "82e98104a6e69876183dca0228c6a98f85ec7c2942883e2e55dc02326976908e",
+    "runs3/random-40147869/map-027-abf72a63544ce3931160/predictions.csv": "32059f93d16656684609358a9fba19f00c9cda03bf0060ce6b9b71db11beb118",
+    "runs3/random-40147869/map-028-1aaa63555993f54ac95c/predictions.csv": "0f33e098fd1dced3b89cc0d59cb515e29068c539bab2d9e3efb26b6420364dd6",
+    "runs3/random-40147869/map-029-186521345298c2901d92/predictions.csv": "1a78e832bb4380f3284bc71c5cfd88f3ad699ab1ac7aefcc8fa34023d8289a8a"
+  },
+  "notes": [
+    "Numerical MAE averages within each pair, then across valid pairs.",
+    "No binomial inference: pairs share images/cells. One prespecified trial per pair for ordering. Invalid attempted answers count as incorrect.",
+    "P-values are disabled because sampled pairs share figures and can share cells.",
+    "Binomial inference assumes independent trials under the null; shared maps/cells can violate this.",
+    "No numerical-error p-value and no significance boolean are produced."
+  ]
+}

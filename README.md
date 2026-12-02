@@ -638,3 +638,54 @@ bash -n slurm/run_sft_pilot.sbatch
 
 CPU checks use `requirements/data.txt` and `requirements/plot.txt`; GPU training requires the pinned inference stack and PEFT 0.17.1. Source/group leakage, oracle bounds, target visibility, safe structured execution and assistant-only masking are tested. Real GPU gradient/memory/reload checks occur in the gated smoke job.
 
+## Meeting follow-up — Controlled presentation factors (completed)
+
+Following November 9 feedback, prepare six cases separating surrounding-context masking, centered-region size and processor resolution. Same base model and prompt; 48 reused test points plus two dev controls, 300 calls. Target RGB and choice-panel invariants verified. This is exploratory; fresh-source confirmation remains separate. Submitted as HPC job **41320736** from a frozen snapshot; scoring/split checks passed. Moved the pending job to the authorized `ac_keenan` A5000 allocation with a 30-minute limit for an earlier slot; experiment/model unchanged. Results are reported below. [Protocol](docs/presentation-factors-protocol.md) · [Script](scripts/presentation_factors.py).
+
+Presentation-factor retry: job 41320736 failed before inference because its launcher used the wrong working directory. Corrected the snapshot/environment paths and added file checks. Retry **41351229** submitted on the original fc_keenan A40 allocation; ac_keenan rejected requests for insufficient service units. Results are reported below.
+
+### Controlled presentation-factor results — job 41351229
+
+All 300 responses downloaded, valid, and locally rescored with an identical summary. Unchanged base model; same original prompt and choices. 48 reused test points from three source groups; two development controls are separate.
+
+| Condition | Correct / 48 | Accuracy | Visual tokens | Mean generation time |
+|---|---:|---:|---:|---:|
+| Full map, low resolution | 10 | 20.8% | 154 | 0.118 s |
+| Full map, baseline | 16 | 33.3% | 616 | 0.274 s |
+| Full map, high resolution | 13 | 27.1% | 2,610 | 0.943 s |
+| Surroundings masked, native target position | 9 | 18.75% | 616 | 0.272 s |
+| Small centered marked region | 9 | 18.75% | 616 | 0.273 s |
+| Large centered marked region | 20 | 41.7% | 616 | 0.272 s |
+
+![Surrounding-context comparison](analysis/hpc-presentation-factors-v1/context.png)
+
+![Target-region scale comparison](analysis/hpc-presentation-factors-v1/target_size.png)
+
+![Resolution and token trade-off](analysis/hpc-presentation-factors-v1/resolution_tokens.png)
+
+**Interpretation:** enlarging the marked region on a fixed neutral background improved accuracy by 11/48 (+22.9 percentage points) at the same visual-token budget. Masking surrounding map detail instead reduced accuracy by 7/48. These results do not support a simple “surrounding information is noise” explanation. Full-map baseline resolution outperformed both low and high settings, so more tokens did not monotonically improve performance. Target-region scale is a promising practical intervention on these examples; it is not proof of a single internal mechanism. Enlargement also changes the marker scale and uniform-target coverage. Mask boundaries and contrast change when context is removed. Timing is descriptive, not end-to-end latency.
+
+[Raw measurements](analysis/hpc-presentation-factors-v1/presentation-factors-41351229/responses.jsonl) · [Scored answers](analysis/hpc-presentation-factors-v1/presentation-factors-41351229/answers.csv) · [Summary](analysis/hpc-presentation-factors-v1/presentation-factors-41351229/summary.json) · [Paired contrasts](analysis/hpc-presentation-factors-v1/paired_contrasts.json) · [Matplotlib script](scripts/plot_presentation_factors.py).
+
+This is exploratory reused data, not independent confirmation. Next: freeze a target-enlargement policy and validate it on fresh source groups, rather than infer a novel architecture from these points.
+
+<!-- BEGIN SAVED EXAMPLES -->
+### Representative saved inputs and outputs
+
+**Saved example — `source08-point00` (test).** Illustrative input and raw output, not an aggregate result or a selected success.
+
+> Which numbered color swatch at the bottom best matches the target color in the upper part of the image? If a circular marker is present, the target is the underlying map color at its CENTER, not the marker outline or grid lines. Otherwise, the target is the large plain colored square. Return only one digit from 1 to 6. Do not read numerical map values or report the grid cell.
+
+| Condition | Actual input image(s) | Raw model output | Reference |
+|---|---|---|---|
+| full_high | <img src="experiments/presentation-factors-v1/images/source08-point00-full.png" width="260" alt="Actual model input"> | model: <code>3</code> | 5 |
+| masked | <img src="experiments/presentation-factors-v1/images/source08-point00-masked.png" width="260" alt="Actual model input"> | model: <code>3</code> | 5 |
+| small_centered | <img src="experiments/presentation-factors-v1/images/source08-point00-small_centered.png" width="260" alt="Actual model input"> | model: <code>3</code> | 5 |
+| large_centered | <img src="experiments/presentation-factors-v1/images/source08-point00-large_centered.png" width="260" alt="Actual model input"> | model: <code>3</code> | 5 |
+| full_low | <img src="experiments/presentation-factors-v1/images/source08-point00-full.png" width="260" alt="Actual model input"> | model: <code>3</code> | 5 |
+| full_baseline | <img src="experiments/presentation-factors-v1/images/source08-point00-full.png" width="260" alt="Actual model input"> | model: <code>3</code> | 5 |
+
+Source: [analysis/hpc-presentation-factors-v1/presentation-factors-41351229/responses.jsonl](analysis/hpc-presentation-factors-v1/presentation-factors-41351229/responses.jsonl)
+
+<!-- END SAVED EXAMPLES -->
+

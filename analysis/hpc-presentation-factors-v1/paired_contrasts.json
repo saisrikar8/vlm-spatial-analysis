@@ -1,0 +1,26 @@
+[
+  {
+    "contrast": "context",
+    "n": 48,
+    "wrong_to_correct": 2,
+    "correct_to_wrong": 9
+  },
+  {
+    "contrast": "size",
+    "n": 48,
+    "wrong_to_correct": 12,
+    "correct_to_wrong": 1
+  },
+  {
+    "contrast": "low_to_baseline",
+    "n": 48,
+    "wrong_to_correct": 6,
+    "correct_to_wrong": 0
+  },
+  {
+    "contrast": "baseline_to_high",
+    "n": 48,
+    "wrong_to_correct": 0,
+    "correct_to_wrong": 3
+  }
+]
