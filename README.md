@@ -463,6 +463,14 @@ Source: [analysis/hpc-global-local-original-prompt-v1/global-local-original-prom
 
 <!-- END SAVED EXAMPLES -->
 
+## Next step — Independent validation, then numerical reading (proposed)
+
+Meeting statement: “Our best observed configuration is the joint-adapter model with a local crop and the original training prompt: 43/48 correct color choices. Adding the full map did not improve on that. Next we will freeze this configuration and test it on fresh map sources before making broader claims or designing a new architecture.”
+
+Freeze adapter weights, crop rule, prompt, processor settings, swatch construction and scoring before selecting new evaluation examples. Compare the unchanged base model and saved joint adapter on identical fresh-source full maps and crops, with no training or prompt tuning on the new evaluation set. Report accuracy, completion, paired changes and source-level results. Current test sources have been inspected repeatedly; this proposed evaluation must use sources outside the existing training/development/test groups. Keep any new development sources separate from final evaluation.
+
+If that improvement holds, extend from six-choice color matching to extracting numerical values using a verified color legend. Validate the rendered map/legend/value references first. This is a new task and needs its own frozen protocol; current color-choice accuracy is not numerical-reading accuracy. Consider learned global/local fusion only if a task requiring both local detail and global legend context shows a benefit over simpler crop-based baselines. No new evaluation has been run yet.
+
 ## Repository artifacts
 
 Experiment scripts, frozen diagnostic/training inputs, raw model responses, training logs, scores and chart scripts are versioned. Large model-weight files (`*.safetensors`, `*.pt`, `*.pth`) and archived bundles are kept locally/HPC and excluded from Git. Links to saved adapter paths above describe local artifacts; adapter configuration and recorded weight hashes remain available in the run folders for provenance. The Git repository does not contain the trained weight files.
