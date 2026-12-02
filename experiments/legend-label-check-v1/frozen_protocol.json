@@ -1,0 +1,12 @@
+{
+  "training_metadata_sha256": "0402c9091c086eeb6fcfdbc6144263f64bfe6fd45a46e69dd0b88703bb12e9d0",
+  "adapter_sha256": {
+    "adapter_config.json": "bc85ff1f15cd6260e3cf31d14041d0223bc4a731de13ce2558c46d1b4940718a",
+    "README.md": "d4aedd4733a6479163a2006859f5e39e0304e4fec4e09b6c0c70fc3d73949f34",
+    "adapter_model.safetensors": "860b7b0b51ecde93f50f71f6f0c5db332c3acaf89f3c984c0761362b8a667a2d"
+  },
+  "prompt": "Read the numerical value at the CENTER of the red circular marker using the color legend. Each cell has exactly one of the six values labeled on the legend. Return only the numerical value, with no explanation. Ignore the marker outline color.",
+  "fields": 24,
+  "calls": 96,
+  "task": "Fixed crop colors and marker; only legend number labels change. No significance/permutation test."
+}

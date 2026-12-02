@@ -808,3 +808,19 @@ Source: [analysis/hpc-numerical-reading-v1/numerical-reading-41367688/responses.
 
 <!-- END SAVED EXAMPLES -->
 
+## Numerical-reading collapse diagnostic (submitted)
+
+Job **41389024**, 96 calls: both base and saved joint adapter see original and relabeled versions of the same 24 synthetic crops. Only legend number labels change; all pixels above y=590 including swatches, point colors and rings are verified identical. Original labels 10,20,30,40,50,60 become 20,30,40,50,60,10, so red now labels 10 instead of 60. Reference answers update accordingly. Prompt/model/settings fixed; no training. Numerical scoring fixture passed. If output stays 60, that supports fixed-output behavior; if it follows red's new label, that supports a red-swatch association but does not uniquely establish copying the marker outline. Label reordering also changes learned legend-order expectations. Results pending.
+
+<!-- BEGIN SAVED EXAMPLES -->
+### Representative saved inputs and outputs
+
+**Representative input (not a model result):** this run has no locally downloaded raw output yet.
+
+<img src="experiments/legend-label-check-v1/images/field00-original.png" width="360" alt="Prepared input">
+
+No model output is shown or invented.
+
+<!-- END SAVED EXAMPLES -->
+
+
