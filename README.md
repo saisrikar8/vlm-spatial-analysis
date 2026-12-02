@@ -1094,3 +1094,35 @@ That is 4,437 calls. Scoring follows dev2, plus a paired MAE change against dev2
 
 [Protocol](docs/continuous-value-filled-protocol.md) · [Script](scripts/continuous_value_filled.py) · [Launcher](slurm/run_continuous_value_filled.sbatch) · [Submission record](analysis/hpc-continuous-value-filled-v1/submission.json) · [Run outputs](analysis/hpc-continuous-value-filled-v1/continuous-value-filled-41639304) · [Plot script](scripts/plot_continuous_value_filled.py)
 
+## Continuous-value context removal — job 41666919 (completed)
+
+**November 21, 2026.** On the filled 5× crop, bright targets were still answered at about 0.5, while dev2's plain patches reached 0.85. This run removes, one at a time, what differs between the two inputs. It uses the same 1,479 dev2 points and each point's own target color, with the map area painted gray and the colorbar unchanged. It is development only:
+- **scale5-isolated:** the filled disk and its rings alone on gray. This removes the surrounding map. Center prompt.
+- **scale5-uniform:** the whole crop window painted the target color, with the rings on top. This removes the small size of the colored area. Center prompt.
+- **patch-target:** the dev2 plain patch painted the target color, with no rings. This removes the rings and the crop layout. Patch prompt, as in dev2.
+
+That is 4,437 calls. The paired change is measured against scale5-filled-center (the filled run) on the same points. A condition "reads the bright end" when its top-fifth median answer is at least 0.7. All 11 script, launcher and manifest hashes and all 4,437 image hashes were verified on HPC before submission. The job completed in 34m24s. Validation: 4,437/4,437 responses ok, all at 616 visual tokens; the 5 downloaded files match the HPC sha256; the local rescore is byte-identical.
+
+**Results** (41 source groups weighted equally; brackets are source-group bootstrap 95% intervals; best constant 0.232 for all):
+
+| Condition | Median group ρ | Position MAE | Paired MAE change vs filled crop | Median answer, top fifth | MAE, top two fifths | Tracks |
+|---|---|---|---|---|---|---|
+| scale5-filled-center (filled run) | 0.68 [0.60, 0.73] | 0.176 [0.164, 0.189] | — | 0.50 | 0.272 | yes |
+| scale5-isolated | 0.52 [0.43, 0.60] | 0.234 [0.212, 0.257] | +0.058 [+0.035, +0.081] | 0.50 | 0.403 | no |
+| scale5-uniform | 0.35 [0.27, 0.54] | 0.284 [0.254, 0.313] | +0.107 [+0.075, +0.139] | 0.05 | 0.485 | no |
+| patch-target | 0.95 [0.93, 0.95] | 0.099 [0.092, 0.107] | −0.077 [−0.089, −0.066] | 0.85 | 0.095 | yes |
+
+![Median answer by true colorbar fifth, context removed](analysis/hpc-continuous-value-context-v1/context_answer_by_fifth.png)
+
+![Context-removal position MAE](analysis/hpc-continuous-value-context-v1/context_position_mae.png)
+
+**What this shows.**
+- **The target colors themselves are readable.** As a large plain patch, the same colors the map points have were placed on the colorbar with ρ 0.95 and median answers 0.05, 0.45, 0.50, 0.65, 0.85 by fifth.
+- **Removing the map did not help.** The disk and rings on gray gave the same bright-end median (0.50) as on the map. Its MAE was worse, by +0.058.
+- **A large field of the target color with the rings on it was worst.** 516 of 1,479 answers were 0.0, including 92 of the 234 brightest targets. This run cannot say why.
+- So the stall goes with the marker-and-5×-crop presentation, and the prompt that comes with it, not with the map around the target.
+
+**Reading against the protocol's table.** patch-target reads the bright end, so the first row does not apply. scale5-isolated does not read it, and its paired change is above 0, so the second row does not apply. scale5-uniform does not read it either, so the third row does not apply. That leaves the fourth row: the marker rings or the crop layout cause the stall. Per the protocol, the next development test is the crop without rings, using another way to point at the target. Nothing is frozen. Dev2 scale5-position remains the best candidate for a held-out run on real maps.
+
+[Protocol](docs/continuous-value-context-protocol.md) · [Script](scripts/continuous_value_context.py) · [Launcher](slurm/run_continuous_value_context.sbatch) · [Submission record](analysis/hpc-continuous-value-context-v1/submission.json) · [Run outputs](analysis/hpc-continuous-value-context-v1/continuous-value-context-41666919) · [Plot script](scripts/plot_continuous_value_context.py)
+
