@@ -1,0 +1,58 @@
+{
+  "id": "map-019-46edaab1b95917c1489a-pair-004",
+  "map_id": "map-019-46edaab1b95917c1489a",
+  "sample": 19,
+  "image_path": "points/map-019-46edaab1b95917c1489a-pair-004.png",
+  "clean_image_path": "clean/map-019-46edaab1b95917c1489a.png",
+  "points": [
+    {
+      "label": "A",
+      "index": [
+        74,
+        134
+      ],
+      "flat_index": 21446,
+      "latitude": -15.5,
+      "longitude": -11.875,
+      "value": 0.0,
+      "units": "kg m-2",
+      "pixel": [
+        365.79630072702247,
+        217.12386782353144
+      ]
+    },
+    {
+      "label": "B",
+      "index": [
+        86,
+        34
+      ],
+      "flat_index": 24802,
+      "latitude": -3.5,
+      "longitude": -136.875,
+      "value": 0.0,
+      "units": "kg m-2",
+      "pixel": [
+        168.07769464818819,
+        195.64087465672344
+      ]
+    }
+  ],
+  "ground_truth": {
+    "true_a": 0.0,
+    "true_b": 0.0,
+    "true_difference_a_minus_b": 0.0,
+    "true_ratio_a_over_b": null,
+    "true_a_greater_b": false,
+    "ratio_valid": false
+  },
+  "map_bounds": [
+    99.717685,
+    45.0,
+    669.032315,
+    333.75
+  ],
+  "projection": "robinson",
+  "ratio_min_abs": 1e-08,
+  "registration": "Approximate reconstructed image transform; visually verify targets."
+}

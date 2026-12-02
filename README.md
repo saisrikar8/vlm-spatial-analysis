@@ -23,6 +23,10 @@ Twenty points had a correct grid answer but an incorrect color match; four succe
 
 The answer keys come from the known marker placement and source-image RGB, **not from the unresolved geographic registration of the old ILAMB benchmark**. Colored-patch screening is not a land mask. No numerical or land-validity claim is made for these diagnostics.
 
+### Example map
+
+![Map with labeled grid, marked point, and six color choices](experiments/color-matching-v1/images/map00-point0.png)
+
 ### Files
 
 - `scripts/grid_localization.py`: build grid images, collect raw model answers, score grid cells.
@@ -61,6 +65,31 @@ The model is `Qwen/Qwen2.5-VL-7B-Instruct`, pinned to revision `cc594898137f460b
 Rebuilding the grid dataset requires the local ILAMB `data/ilamb-gridded-v2/alignment.json` and original clean maps in `experiments/random-pairs/clean/`; these older data are not bundled here. The preparation scripts currently use the macOS Arial font path. Use the committed frozen images for exact visual reproducibility. Dataset preparation refuses to overwrite existing inputs; inference requires a new output directory.
 
 HPC launchers are `slurm/run_grid_localization.sbatch` and `slurm/run_color_matching.sbatch`. They include a CUDA preflight; adjust the project path, account, partition, GPU, and CPU allocation for your cluster. The color launcher evaluates against the completed grid job `40939306`; change that argument when running a new grid baseline. Completed jobs: grid **40939306**, color **40944345**. The initial grid job **40936763** failed before inference and supplies no scores.
+
+<!-- BEGIN SAVED EXAMPLES -->
+### Representative saved inputs and outputs
+
+**Saved example — `map02-point0` (test).** Illustrative input and raw output, not an aggregate result or a selected success.
+
+> The map has columns A through F from left to right and rows 1 through 4 from top to bottom. Which grid cell contains the CENTER of the red circular marker? Return only the cell label, for example C2. Do not read numerical map values or geographic coordinates.
+
+| Condition | Actual input image(s) | Raw model output | Reference |
+|---|---|---|---|
+| map02-point0 | <img src="experiments/grid-localization-v1/images/map02-point0.png" width="260" alt="Actual model input"> | model: <code>E3</code> | E3 |
+
+Source: [analysis/hpc-grid-localization-v1/grid-localization-40939306/responses.jsonl](analysis/hpc-grid-localization-v1/grid-localization-40939306/responses.jsonl)
+
+**Saved example — `map02-point0` (test).** Illustrative input and raw output, not an aggregate result or a selected success.
+
+> Which numbered color swatch at the bottom best matches the underlying map color at the CENTER of the red circular marker? Match the map color, not the red or white marker outline or the gray grid lines. Return only one digit from 1 to 6. Do not read numerical map values or report the grid cell.
+
+| Condition | Actual input image(s) | Raw model output | Reference |
+|---|---|---|---|
+| map02-point0 | <img src="experiments/color-matching-v1/images/map02-point0.png" width="260" alt="Actual model input"> | model: <code>5</code> | 4 |
+
+Source: [analysis/hpc-color-matching-v1/color-matching-40944345/responses.jsonl](analysis/hpc-color-matching-v1/color-matching-40944345/responses.jsonl)
+
+<!-- END SAVED EXAMPLES -->
 
 ## Step 2 — Does the marker outline cause the color errors? (2026-11-05)
 
@@ -110,6 +139,22 @@ These are counts of selected **color families**, not accuracy. Red-like means R 
 
 **Proposed next question (not run):** does enlarging the marked region improve color matching while retaining the same choices?
 
+<!-- BEGIN SAVED EXAMPLES -->
+### Representative saved inputs and outputs
+
+**Saved example — `map02-point0` (test).** Illustrative input and raw output, not an aggregate result or a selected success.
+
+> Which numbered color swatch at the bottom best matches the underlying map color at the CENTER of the circular marker? Match the map color, not the marker outline or the gray grid lines. Return only one digit from 1 to 6. Do not read numerical map values or report the grid cell.
+
+| Condition | Actual input image(s) | Raw model output | Reference |
+|---|---|---|---|
+| red | <img src="experiments/marker-color-control-v1/images/map02-point0-red.png" width="260" alt="Actual model input"> | model: <code>5</code> | 4 |
+| magenta | <img src="experiments/marker-color-control-v1/images/map02-point0-magenta.png" width="260" alt="Actual model input"> | model: <code>5</code> | 4 |
+
+Source: [analysis/hpc-marker-color-control-v1/marker-color-control-40947249/responses.jsonl](analysis/hpc-marker-color-control-v1/marker-color-control-40947249/responses.jsonl)
+
+<!-- END SAVED EXAMPLES -->
+
 ## Step 3 — Make the marker color an available choice (completed)
 
 The magenta follow-up could not test direct color copying because no magenta choice existed. This follow-up changes each outline to the **exact RGB of an existing non-target blue swatch**, keeping the choices fixed. Blue shade varies by point, selected without using model responses. A red control uses the same prompt and images except the colored ring. All 40 points are paired; test analysis retains 32 points.
@@ -133,6 +178,22 @@ One point switched toward the blue option and one switched away; five answers ch
 
 Regenerate this chart with `python scripts/plot_available_marker_choices.py`. Next proposed diagnostic (not run): enlarge the marked region while retaining the same six choices to test sensitivity to visual scale.
 
+<!-- BEGIN SAVED EXAMPLES -->
+### Representative saved inputs and outputs
+
+**Saved example — `map02-point0` (test).** Illustrative input and raw output, not an aggregate result or a selected success.
+
+> Which numbered color swatch at the bottom best matches the underlying map color at the CENTER of the circular marker? Match the map color, not the marker outline or the gray grid lines. Return only one digit from 1 to 6. Do not read numerical map values or report the grid cell.
+
+| Condition | Actual input image(s) | Raw model output | Reference |
+|---|---|---|---|
+| red | <img src="experiments/marker-available-color-v1/images/map02-point0-red.png" width="260" alt="Actual model input"> | model: <code>5</code> | 4 |
+| blue | <img src="experiments/marker-available-color-v1/images/map02-point0-blue.png" width="260" alt="Actual model input"> | model: <code>5</code> | 4 |
+
+Source: [analysis/hpc-marker-available-color-v1/marker-available-color-40949906/responses.jsonl](analysis/hpc-marker-available-color-v1/marker-available-color-40949906/responses.jsonl)
+
+<!-- END SAVED EXAMPLES -->
+
 ## Step 4 — Enlarge the marked region (completed)
 
 Compare full-map images with enlarged crops at all 40 existing points, keeping the red marker, six choices, their positions, image dimensions, prompt and model fixed. The 65×65 region is enlarged 5× using nearest-neighbor interpolation. Swatch pixels and underlying center RGB are verified unchanged. This jointly changes scale and surrounding context.
@@ -153,6 +214,22 @@ Seven wrong answers became correct and one correct answer became wrong: net six 
 [Paired answers](analysis/hpc-crop-color-matching-v1/crop-color-matching-40957950/paired_answers.csv) · [Raw responses](analysis/hpc-crop-color-matching-v1/crop-color-matching-40957950/responses.jsonl) · [Summary](analysis/hpc-crop-color-matching-v1/crop-color-matching-40957950/summary.json) · [Matplotlib script](scripts/plot_crop_color_matching.py). Regenerate with `python scripts/plot_crop_color_matching.py`.
 
 [Protocol](docs/crop-color-matching-protocol.md) · [Script](scripts/crop_color_matching.py) · [Examples](experiments/crop-color-matching-v1/preview.html) · [Launcher](slurm/run_crop_color_matching.sbatch).
+
+<!-- BEGIN SAVED EXAMPLES -->
+### Representative saved inputs and outputs
+
+**Saved example — `map02-point0` (test).** Illustrative input and raw output, not an aggregate result or a selected success.
+
+> Which numbered color swatch at the bottom best matches the underlying map color at the CENTER of the circular marker? Match the map color, not the marker outline or the gray grid lines. Return only one digit from 1 to 6. Do not read numerical map values or report the grid cell.
+
+| Condition | Actual input image(s) | Raw model output | Reference |
+|---|---|---|---|
+| full | <img src="experiments/crop-color-matching-v1/images/map02-point0-full.png" width="260" alt="Actual model input"> | model: <code>5</code> | 4 |
+| crop | <img src="experiments/crop-color-matching-v1/images/map02-point0-crop.png" width="260" alt="Actual model input"> | model: <code>4</code> | 4 |
+
+Source: [analysis/hpc-crop-color-matching-v1/crop-color-matching-40957950/responses.jsonl](analysis/hpc-crop-color-matching-v1/crop-color-matching-40957950/responses.jsonl)
+
+<!-- END SAVED EXAMPLES -->
 
 ## Step 5 — Plain-color patch control (completed)
 
@@ -178,6 +255,23 @@ All three conditions were rerun under the same new conditional-target prompt. Ag
 
 [Protocol](docs/plain-patch-matching-protocol.md) · [Script](scripts/plain_patch_matching.py) · [Examples](experiments/plain-patch-matching-v1/preview.html) · [Launcher](slurm/run_plain_patch_matching.sbatch).
 
+<!-- BEGIN SAVED EXAMPLES -->
+### Representative saved inputs and outputs
+
+**Saved example — `map02-point0` (test).** Illustrative input and raw output, not an aggregate result or a selected success.
+
+> Which numbered color swatch at the bottom best matches the target color in the upper part of the image? If a circular marker is present, the target is the underlying map color at its CENTER, not the marker outline or grid lines. Otherwise, the target is the large plain colored square. Return only one digit from 1 to 6. Do not read numerical map values or report the grid cell.
+
+| Condition | Actual input image(s) | Raw model output | Reference |
+|---|---|---|---|
+| patch | <img src="experiments/plain-patch-matching-v1/images/map02-point0-patch.png" width="260" alt="Actual model input"> | model: <code>4</code> | 4 |
+| full | <img src="experiments/plain-patch-matching-v1/images/map02-point0-full.png" width="260" alt="Actual model input"> | model: <code>5</code> | 4 |
+| crop | <img src="experiments/plain-patch-matching-v1/images/map02-point0-crop.png" width="260" alt="Actual model input"> | model: <code>4</code> | 4 |
+
+Source: [analysis/hpc-plain-patch-matching-v1/plain-patch-matching-40967775/responses.jsonl](analysis/hpc-plain-patch-matching-v1/plain-patch-matching-40967775/responses.jsonl)
+
+<!-- END SAVED EXAMPLES -->
+
 ## Step 6 — Increase processor resolution (outputs complete; scheduler timed out)
 
 Keep identical full-map PNGs, choices, prompt and model weights. Compare the previous processor settings (`min_pixels=3136`, `max_pixels=1003520`) with forced larger processing (`min_pixels=max_pixels=2007040`). Raising the cap alone is insufficient because these source images are already below it. This upsamples the same pixels rather than adding source detail.
@@ -200,6 +294,22 @@ On the test calls, mean synchronized generation time was approximately 0.278 ver
 [Paired answers](analysis/hpc-resolution-color-matching-v1/resolution-color-matching-41029953/paired_answers.csv) · [Raw responses and measurements](analysis/hpc-resolution-color-matching-v1/resolution-color-matching-41029953/responses.jsonl) · [Summary](analysis/hpc-resolution-color-matching-v1/resolution-color-matching-41029953/summary.json) · [Matplotlib script](scripts/plot_resolution_color_matching.py). Regenerate with `python scripts/plot_resolution_color_matching.py`.
 
 [Protocol](docs/resolution-color-matching-protocol.md) · [Script](scripts/resolution_color_matching.py) · [Launcher](slurm/run_resolution_color_matching.sbatch).
+
+<!-- BEGIN SAVED EXAMPLES -->
+### Representative saved inputs and outputs
+
+**Saved example — `map02-point0` (test).** Illustrative input and raw output, not an aggregate result or a selected success.
+
+> Which numbered color swatch at the bottom best matches the target color in the upper part of the image? If a circular marker is present, the target is the underlying map color at its CENTER, not the marker outline or grid lines. Otherwise, the target is the large plain colored square. Return only one digit from 1 to 6. Do not read numerical map values or report the grid cell.
+
+| Condition | Actual input image(s) | Raw model output | Reference |
+|---|---|---|---|
+| baseline | <img src="experiments/resolution-color-matching-v1/images/map02-point0.png" width="260" alt="Actual model input"> | model: <code>5</code> | 4 |
+| high | <img src="experiments/resolution-color-matching-v1/images/map02-point0.png" width="260" alt="Actual model input"> | model: <code>4</code> | 4 |
+
+Source: [analysis/hpc-resolution-color-matching-v1/resolution-color-matching-41029953/responses.jsonl](analysis/hpc-resolution-color-matching-v1/resolution-color-matching-41029953/responses.jsonl)
+
+<!-- END SAVED EXAMPLES -->
 
 ## Step 7 — Train a color-reading LoRA adapter (completed)
 
@@ -230,6 +340,22 @@ Regenerate the figure with `python scripts/plot_color_sft_results.py`. The saved
 
 [Protocol](docs/color-sft-protocol.md) · [Dataset builder](scripts/prepare_color_sft.py) · [Trainer/evaluator](scripts/color_sft_pilot.py) · [Examples](experiments/color-sft-v1/preview.html) · [Submission](analysis/hpc-color-sft-v1/submission.json).
 
+<!-- BEGIN SAVED EXAMPLES -->
+### Representative saved inputs and outputs
+
+**Saved example — `source08-point00` (test).** Illustrative input and raw output, not an aggregate result or a selected success.
+
+> Which numbered color swatch at the bottom best matches the target color in the upper part of the image? If a circular marker is present, the target is the underlying map color at its CENTER, not the marker outline or grid lines. Otherwise, the target is the large plain colored square. Return only one digit from 1 to 6. Do not read numerical map values or report the grid cell.
+
+| Condition | Actual input image(s) | Raw model output | Reference |
+|---|---|---|---|
+| full | <img src="experiments/color-sft-v1/images/source08-point00-full.png" width="260" alt="Actual model input"> | base: <code>3</code><br>adapted: <code>3</code> | 5 |
+| crop | <img src="experiments/color-sft-v1/images/source08-point00-crop.png" width="260" alt="Actual model input"> | base: <code>3</code><br>adapted: <code>3</code> | 5 |
+
+Source: [analysis/hpc-color-sft-v1/color-sft-41030911/responses.jsonl](analysis/hpc-color-sft-v1/color-sft-41030911/responses.jsonl)
+
+<!-- END SAVED EXAMPLES -->
+
 ## Step 8 — Compare language, vision and joint adapters (completed)
 
 Use the unchanged color-SFT split, images, prompt, baseline resolution, one-epoch budget and evaluation. Compare fresh language-only LoRA (text q/v), vision-only LoRA (visual block fused qkv and output projection), and their union. Every original weight remains frozen; adapters are the only learned parameters. Equal rank/data/updates do not equalize trainable counts or compute, so report both. The test groups have already been inspected; this is an exploratory follow-up.
@@ -253,9 +379,21 @@ This language condition was retrained from the original checkpoint: 23 full-map 
 
 [Protocol](docs/adapter-site-comparison-protocol.md) · [Trainer](scripts/adapter_site_sft.py) · [Comparison collector](scripts/summarize_adapter_sites.py) · [Launcher](slurm/run_adapter_site_comparison.sbatch).
 
-## Next approved experiment — Resolution × trained model (not submitted)
+<!-- BEGIN SAVED EXAMPLES -->
+### Representative saved inputs and outputs
 
-Compare unchanged base, language-only and joint adapters at baseline and higher processor resolution on identical full-map test images, without further training. This follow-up has been agreed but has not yet been implemented or submitted; no results are claimed. Reusing the inspected test set makes it exploratory. Freeze the chosen configuration before independent evaluation on fresh source groups.
+**Saved example — `source08-point00` (test).** Illustrative input and raw output, not an aggregate result or a selected success.
+
+> Which numbered color swatch at the bottom best matches the target color in the upper part of the image? If a circular marker is present, the target is the underlying map color at its CENTER, not the marker outline or grid lines. Otherwise, the target is the large plain colored square. Return only one digit from 1 to 6. Do not read numerical map values or report the grid cell.
+
+| Condition | Actual input image(s) | Raw model output | Reference |
+|---|---|---|---|
+| full | <img src="experiments/color-sft-v1/images/source08-point00-full.png" width="260" alt="Actual model input"> | full-joint: base: <code>3</code><br>full-joint: adapted: <code>3</code><br>full-language: base: <code>3</code><br>full-language: adapted: <code>3</code><br>full-vision: base: <code>3</code><br>full-vision: adapted: <code>3</code> | 5 |
+| crop | <img src="experiments/color-sft-v1/images/source08-point00-crop.png" width="260" alt="Actual model input"> | full-joint: base: <code>3</code><br>full-joint: adapted: <code>5</code><br>full-language: base: <code>3</code><br>full-language: adapted: <code>3</code><br>full-vision: base: <code>3</code><br>full-vision: adapted: <code>3</code> | 5 |
+
+Source: [analysis/hpc-adapter-site-comparison-v1/adapter-sites-41037688/full-joint/responses.jsonl](analysis/hpc-adapter-site-comparison-v1/adapter-sites-41037688/full-joint/responses.jsonl), [analysis/hpc-adapter-site-comparison-v1/adapter-sites-41037688/full-language/responses.jsonl](analysis/hpc-adapter-site-comparison-v1/adapter-sites-41037688/full-language/responses.jsonl), [analysis/hpc-adapter-site-comparison-v1/adapter-sites-41037688/full-vision/responses.jsonl](analysis/hpc-adapter-site-comparison-v1/adapter-sites-41037688/full-vision/responses.jsonl)
+
+<!-- END SAVED EXAMPLES -->
 
 ## Repository artifacts
 
@@ -314,3 +452,4 @@ bash -n slurm/run_sft_pilot.sbatch
 ```
 
 CPU checks use `requirements/data.txt` and `requirements/plot.txt`; GPU training requires the pinned inference stack and PEFT 0.17.1. Source/group leakage, oracle bounds, target visibility, safe structured execution and assistant-only masking are tested. Real GPU gradient/memory/reload checks occur in the gated smoke job.
+

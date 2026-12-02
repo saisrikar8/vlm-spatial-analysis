@@ -1,0 +1,728 @@
+[
+  {
+    "section": "Step 1",
+    "example_id": "map02-point0",
+    "images": [
+      "experiments/grid-localization-v1/images/map02-point0.png"
+    ],
+    "raw_file": "analysis/hpc-grid-localization-v1/grid-localization-40939306/responses.jsonl",
+    "backend": "model",
+    "raw_response": "E3"
+  },
+  {
+    "section": "Step 1",
+    "example_id": "map02-point0",
+    "images": [
+      "experiments/color-matching-v1/images/map02-point0.png"
+    ],
+    "raw_file": "analysis/hpc-color-matching-v1/color-matching-40944345/responses.jsonl",
+    "backend": "model",
+    "raw_response": "5"
+  },
+  {
+    "section": "Step 2",
+    "example_id": "map02-point0-red",
+    "images": [
+      "experiments/marker-color-control-v1/images/map02-point0-red.png"
+    ],
+    "raw_file": "analysis/hpc-marker-color-control-v1/marker-color-control-40947249/responses.jsonl",
+    "backend": "model",
+    "raw_response": "5"
+  },
+  {
+    "section": "Step 2",
+    "example_id": "map02-point0-magenta",
+    "images": [
+      "experiments/marker-color-control-v1/images/map02-point0-magenta.png"
+    ],
+    "raw_file": "analysis/hpc-marker-color-control-v1/marker-color-control-40947249/responses.jsonl",
+    "backend": "model",
+    "raw_response": "5"
+  },
+  {
+    "section": "Step 3",
+    "example_id": "map02-point0-red",
+    "images": [
+      "experiments/marker-available-color-v1/images/map02-point0-red.png"
+    ],
+    "raw_file": "analysis/hpc-marker-available-color-v1/marker-available-color-40949906/responses.jsonl",
+    "backend": "model",
+    "raw_response": "5"
+  },
+  {
+    "section": "Step 3",
+    "example_id": "map02-point0-blue",
+    "images": [
+      "experiments/marker-available-color-v1/images/map02-point0-blue.png"
+    ],
+    "raw_file": "analysis/hpc-marker-available-color-v1/marker-available-color-40949906/responses.jsonl",
+    "backend": "model",
+    "raw_response": "5"
+  },
+  {
+    "section": "Step 4",
+    "example_id": "map02-point0-full",
+    "images": [
+      "experiments/crop-color-matching-v1/images/map02-point0-full.png"
+    ],
+    "raw_file": "analysis/hpc-crop-color-matching-v1/crop-color-matching-40957950/responses.jsonl",
+    "backend": "model",
+    "raw_response": "5"
+  },
+  {
+    "section": "Step 4",
+    "example_id": "map02-point0-crop",
+    "images": [
+      "experiments/crop-color-matching-v1/images/map02-point0-crop.png"
+    ],
+    "raw_file": "analysis/hpc-crop-color-matching-v1/crop-color-matching-40957950/responses.jsonl",
+    "backend": "model",
+    "raw_response": "4"
+  },
+  {
+    "section": "Step 5",
+    "example_id": "map02-point0-patch",
+    "images": [
+      "experiments/plain-patch-matching-v1/images/map02-point0-patch.png"
+    ],
+    "raw_file": "analysis/hpc-plain-patch-matching-v1/plain-patch-matching-40967775/responses.jsonl",
+    "backend": "model",
+    "raw_response": "4"
+  },
+  {
+    "section": "Step 5",
+    "example_id": "map02-point0-full",
+    "images": [
+      "experiments/plain-patch-matching-v1/images/map02-point0-full.png"
+    ],
+    "raw_file": "analysis/hpc-plain-patch-matching-v1/plain-patch-matching-40967775/responses.jsonl",
+    "backend": "model",
+    "raw_response": "5"
+  },
+  {
+    "section": "Step 5",
+    "example_id": "map02-point0-crop",
+    "images": [
+      "experiments/plain-patch-matching-v1/images/map02-point0-crop.png"
+    ],
+    "raw_file": "analysis/hpc-plain-patch-matching-v1/plain-patch-matching-40967775/responses.jsonl",
+    "backend": "model",
+    "raw_response": "4"
+  },
+  {
+    "section": "Step 6",
+    "example_id": "map02-point0-baseline",
+    "images": [
+      "experiments/resolution-color-matching-v1/images/map02-point0.png"
+    ],
+    "raw_file": "analysis/hpc-resolution-color-matching-v1/resolution-color-matching-41029953/responses.jsonl",
+    "backend": "model",
+    "raw_response": "5"
+  },
+  {
+    "section": "Step 6",
+    "example_id": "map02-point0-high",
+    "images": [
+      "experiments/resolution-color-matching-v1/images/map02-point0.png"
+    ],
+    "raw_file": "analysis/hpc-resolution-color-matching-v1/resolution-color-matching-41029953/responses.jsonl",
+    "backend": "model",
+    "raw_response": "4"
+  },
+  {
+    "section": "Step 7",
+    "example_id": "source08-point00-full",
+    "images": [
+      "experiments/color-sft-v1/images/source08-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-color-sft-v1/color-sft-41030911/responses.jsonl",
+    "backend": "base",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 7",
+    "example_id": "source08-point00-full",
+    "images": [
+      "experiments/color-sft-v1/images/source08-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-color-sft-v1/color-sft-41030911/responses.jsonl",
+    "backend": "adapted",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 7",
+    "example_id": "source08-point00-crop",
+    "images": [
+      "experiments/color-sft-v1/images/source08-point00-crop.png"
+    ],
+    "raw_file": "analysis/hpc-color-sft-v1/color-sft-41030911/responses.jsonl",
+    "backend": "base",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 7",
+    "example_id": "source08-point00-crop",
+    "images": [
+      "experiments/color-sft-v1/images/source08-point00-crop.png"
+    ],
+    "raw_file": "analysis/hpc-color-sft-v1/color-sft-41030911/responses.jsonl",
+    "backend": "adapted",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 8",
+    "example_id": "source08-point00-full",
+    "images": [
+      "experiments/color-sft-v1/images/source08-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-adapter-site-comparison-v1/adapter-sites-41037688/full-joint/responses.jsonl",
+    "backend": "full-joint: base",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 8",
+    "example_id": "source08-point00-full",
+    "images": [
+      "experiments/color-sft-v1/images/source08-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-adapter-site-comparison-v1/adapter-sites-41037688/full-joint/responses.jsonl",
+    "backend": "full-joint: adapted",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 8",
+    "example_id": "source08-point00-full",
+    "images": [
+      "experiments/color-sft-v1/images/source08-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-adapter-site-comparison-v1/adapter-sites-41037688/full-language/responses.jsonl",
+    "backend": "full-language: base",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 8",
+    "example_id": "source08-point00-full",
+    "images": [
+      "experiments/color-sft-v1/images/source08-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-adapter-site-comparison-v1/adapter-sites-41037688/full-language/responses.jsonl",
+    "backend": "full-language: adapted",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 8",
+    "example_id": "source08-point00-full",
+    "images": [
+      "experiments/color-sft-v1/images/source08-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-adapter-site-comparison-v1/adapter-sites-41037688/full-vision/responses.jsonl",
+    "backend": "full-vision: base",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 8",
+    "example_id": "source08-point00-full",
+    "images": [
+      "experiments/color-sft-v1/images/source08-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-adapter-site-comparison-v1/adapter-sites-41037688/full-vision/responses.jsonl",
+    "backend": "full-vision: adapted",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 8",
+    "example_id": "source08-point00-crop",
+    "images": [
+      "experiments/color-sft-v1/images/source08-point00-crop.png"
+    ],
+    "raw_file": "analysis/hpc-adapter-site-comparison-v1/adapter-sites-41037688/full-joint/responses.jsonl",
+    "backend": "full-joint: base",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 8",
+    "example_id": "source08-point00-crop",
+    "images": [
+      "experiments/color-sft-v1/images/source08-point00-crop.png"
+    ],
+    "raw_file": "analysis/hpc-adapter-site-comparison-v1/adapter-sites-41037688/full-joint/responses.jsonl",
+    "backend": "full-joint: adapted",
+    "raw_response": "5"
+  },
+  {
+    "section": "Step 8",
+    "example_id": "source08-point00-crop",
+    "images": [
+      "experiments/color-sft-v1/images/source08-point00-crop.png"
+    ],
+    "raw_file": "analysis/hpc-adapter-site-comparison-v1/adapter-sites-41037688/full-language/responses.jsonl",
+    "backend": "full-language: base",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 8",
+    "example_id": "source08-point00-crop",
+    "images": [
+      "experiments/color-sft-v1/images/source08-point00-crop.png"
+    ],
+    "raw_file": "analysis/hpc-adapter-site-comparison-v1/adapter-sites-41037688/full-language/responses.jsonl",
+    "backend": "full-language: adapted",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 8",
+    "example_id": "source08-point00-crop",
+    "images": [
+      "experiments/color-sft-v1/images/source08-point00-crop.png"
+    ],
+    "raw_file": "analysis/hpc-adapter-site-comparison-v1/adapter-sites-41037688/full-vision/responses.jsonl",
+    "backend": "full-vision: base",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 8",
+    "example_id": "source08-point00-crop",
+    "images": [
+      "experiments/color-sft-v1/images/source08-point00-crop.png"
+    ],
+    "raw_file": "analysis/hpc-adapter-site-comparison-v1/adapter-sites-41037688/full-vision/responses.jsonl",
+    "backend": "full-vision: adapted",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 9",
+    "example_id": "source08-point00-baseline",
+    "images": [
+      "experiments/trained-resolution-v1/images/source08-point00.png"
+    ],
+    "raw_file": "analysis/hpc-trained-resolution-v1/trained-resolution-41050824/base/responses.jsonl",
+    "backend": "base",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 9",
+    "example_id": "source08-point00-baseline",
+    "images": [
+      "experiments/trained-resolution-v1/images/source08-point00.png"
+    ],
+    "raw_file": "analysis/hpc-trained-resolution-v1/trained-resolution-41050824/joint/responses.jsonl",
+    "backend": "joint",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 9",
+    "example_id": "source08-point00-baseline",
+    "images": [
+      "experiments/trained-resolution-v1/images/source08-point00.png"
+    ],
+    "raw_file": "analysis/hpc-trained-resolution-v1/trained-resolution-41050824/language/responses.jsonl",
+    "backend": "language",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 9",
+    "example_id": "source08-point00-high",
+    "images": [
+      "experiments/trained-resolution-v1/images/source08-point00.png"
+    ],
+    "raw_file": "analysis/hpc-trained-resolution-v1/trained-resolution-41050824/base/responses.jsonl",
+    "backend": "base",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 9",
+    "example_id": "source08-point00-high",
+    "images": [
+      "experiments/trained-resolution-v1/images/source08-point00.png"
+    ],
+    "raw_file": "analysis/hpc-trained-resolution-v1/trained-resolution-41050824/joint/responses.jsonl",
+    "backend": "joint",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 9",
+    "example_id": "source08-point00-high",
+    "images": [
+      "experiments/trained-resolution-v1/images/source08-point00.png"
+    ],
+    "raw_file": "analysis/hpc-trained-resolution-v1/trained-resolution-41050824/language/responses.jsonl",
+    "backend": "language",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 10",
+    "example_id": "source08-point00-global_local",
+    "images": [
+      "experiments/global-local-v1/images/source08-point00-full.png",
+      "experiments/global-local-v1/images/source08-point00-crop.png"
+    ],
+    "raw_file": "analysis/hpc-global-local-v1/global-local-41054765/responses.jsonl",
+    "backend": "model",
+    "raw_response": "5"
+  },
+  {
+    "section": "Step 10",
+    "example_id": "source08-point00-full_twice",
+    "images": [
+      "experiments/global-local-v1/images/source08-point00-full.png",
+      "experiments/global-local-v1/images/source08-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-global-local-v1/global-local-41054765/responses.jsonl",
+    "backend": "model",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 10",
+    "example_id": "source08-point00-full",
+    "images": [
+      "experiments/global-local-v1/images/source08-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-global-local-v1/global-local-41054765/responses.jsonl",
+    "backend": "model",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 10",
+    "example_id": "source08-point00-crop",
+    "images": [
+      "experiments/global-local-v1/images/source08-point00-crop.png"
+    ],
+    "raw_file": "analysis/hpc-global-local-v1/global-local-41054765/responses.jsonl",
+    "backend": "model",
+    "raw_response": "5"
+  },
+  {
+    "section": "Step 11",
+    "example_id": "source08-point00-global_local",
+    "images": [
+      "experiments/global-local-original-prompt-v1/images/source08-point00-full.png",
+      "experiments/global-local-original-prompt-v1/images/source08-point00-crop.png"
+    ],
+    "raw_file": "analysis/hpc-global-local-original-prompt-v1/global-local-original-prompt-41069415/responses.jsonl",
+    "backend": "model",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 11",
+    "example_id": "source08-point00-full_twice",
+    "images": [
+      "experiments/global-local-original-prompt-v1/images/source08-point00-full.png",
+      "experiments/global-local-original-prompt-v1/images/source08-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-global-local-original-prompt-v1/global-local-original-prompt-41069415/responses.jsonl",
+    "backend": "model",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 11",
+    "example_id": "source08-point00-full",
+    "images": [
+      "experiments/global-local-original-prompt-v1/images/source08-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-global-local-original-prompt-v1/global-local-original-prompt-41069415/responses.jsonl",
+    "backend": "model",
+    "raw_response": "3"
+  },
+  {
+    "section": "Step 11",
+    "example_id": "source08-point00-crop",
+    "images": [
+      "experiments/global-local-original-prompt-v1/images/source08-point00-crop.png"
+    ],
+    "raw_file": "analysis/hpc-global-local-original-prompt-v1/global-local-original-prompt-41069415/responses.jsonl",
+    "backend": "model",
+    "raw_response": "5"
+  },
+  {
+    "section": "Meeting follow-up",
+    "example_id": "source08-point00-full_high",
+    "images": [
+      "experiments/presentation-factors-v1/images/source08-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-presentation-factors-v1/presentation-factors-41351229/responses.jsonl",
+    "backend": "model",
+    "raw_response": "3"
+  },
+  {
+    "section": "Meeting follow-up",
+    "example_id": "source08-point00-masked",
+    "images": [
+      "experiments/presentation-factors-v1/images/source08-point00-masked.png"
+    ],
+    "raw_file": "analysis/hpc-presentation-factors-v1/presentation-factors-41351229/responses.jsonl",
+    "backend": "model",
+    "raw_response": "3"
+  },
+  {
+    "section": "Meeting follow-up",
+    "example_id": "source08-point00-small_centered",
+    "images": [
+      "experiments/presentation-factors-v1/images/source08-point00-small_centered.png"
+    ],
+    "raw_file": "analysis/hpc-presentation-factors-v1/presentation-factors-41351229/responses.jsonl",
+    "backend": "model",
+    "raw_response": "3"
+  },
+  {
+    "section": "Meeting follow-up",
+    "example_id": "source08-point00-large_centered",
+    "images": [
+      "experiments/presentation-factors-v1/images/source08-point00-large_centered.png"
+    ],
+    "raw_file": "analysis/hpc-presentation-factors-v1/presentation-factors-41351229/responses.jsonl",
+    "backend": "model",
+    "raw_response": "3"
+  },
+  {
+    "section": "Meeting follow-up",
+    "example_id": "source08-point00-full_low",
+    "images": [
+      "experiments/presentation-factors-v1/images/source08-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-presentation-factors-v1/presentation-factors-41351229/responses.jsonl",
+    "backend": "model",
+    "raw_response": "3"
+  },
+  {
+    "section": "Meeting follow-up",
+    "example_id": "source08-point00-full_baseline",
+    "images": [
+      "experiments/presentation-factors-v1/images/source08-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-presentation-factors-v1/presentation-factors-41351229/responses.jsonl",
+    "backend": "model",
+    "raw_response": "3"
+  },
+  {
+    "section": "Fixed-zoom validation",
+    "example_id": "candidate-74efca802731-point00-full",
+    "images": [
+      "experiments/fresh-zoom-v3/images/candidate-74efca802731-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-fresh-zoom-v3/fresh-zoom-41352264/responses.jsonl",
+    "backend": "base",
+    "raw_response": "4"
+  },
+  {
+    "section": "Fixed-zoom validation",
+    "example_id": "candidate-74efca802731-point00-full",
+    "images": [
+      "experiments/fresh-zoom-v3/images/candidate-74efca802731-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-fresh-zoom-v3/fresh-zoom-41352264/responses.jsonl",
+    "backend": "joint",
+    "raw_response": "1"
+  },
+  {
+    "section": "Fixed-zoom validation",
+    "example_id": "candidate-74efca802731-point00-crop",
+    "images": [
+      "experiments/fresh-zoom-v3/images/candidate-74efca802731-point00-crop.png"
+    ],
+    "raw_file": "analysis/hpc-fresh-zoom-v3/fresh-zoom-41352264/responses.jsonl",
+    "backend": "base",
+    "raw_response": "4"
+  },
+  {
+    "section": "Fixed-zoom validation",
+    "example_id": "candidate-74efca802731-point00-crop",
+    "images": [
+      "experiments/fresh-zoom-v3/images/candidate-74efca802731-point00-crop.png"
+    ],
+    "raw_file": "analysis/hpc-fresh-zoom-v3/fresh-zoom-41352264/responses.jsonl",
+    "backend": "joint",
+    "raw_response": "1"
+  },
+  {
+    "section": "Expanded factor comparison",
+    "example_id": "source08-point00-full_high",
+    "images": [
+      "experiments/factor-sweep-v1/images/source08-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-factor-sweep-v1/factor-sweep-41366118/responses.jsonl",
+    "backend": "model",
+    "raw_response": "3"
+  },
+  {
+    "section": "Expanded factor comparison",
+    "example_id": "source08-point00-masked",
+    "images": [
+      "experiments/factor-sweep-v1/images/source08-point00-masked.png"
+    ],
+    "raw_file": "analysis/hpc-factor-sweep-v1/factor-sweep-41366118/responses.jsonl",
+    "backend": "model",
+    "raw_response": "3"
+  },
+  {
+    "section": "Expanded factor comparison",
+    "example_id": "source08-point00-small_centered",
+    "images": [
+      "experiments/factor-sweep-v1/images/source08-point00-small_centered.png"
+    ],
+    "raw_file": "analysis/hpc-factor-sweep-v1/factor-sweep-41366118/responses.jsonl",
+    "backend": "model",
+    "raw_response": "3"
+  },
+  {
+    "section": "Expanded factor comparison",
+    "example_id": "source08-point00-large_centered",
+    "images": [
+      "experiments/factor-sweep-v1/images/source08-point00-large_centered.png"
+    ],
+    "raw_file": "analysis/hpc-factor-sweep-v1/factor-sweep-41366118/responses.jsonl",
+    "backend": "model",
+    "raw_response": "3"
+  },
+  {
+    "section": "Expanded factor comparison",
+    "example_id": "source08-point00-size_3x",
+    "images": [
+      "experiments/factor-sweep-v1/images/source08-point00-size_3x.png"
+    ],
+    "raw_file": "analysis/hpc-factor-sweep-v1/factor-sweep-41366118/responses.jsonl",
+    "backend": "model",
+    "raw_response": "3"
+  },
+  {
+    "section": "Expanded factor comparison",
+    "example_id": "source08-point00-size_4x",
+    "images": [
+      "experiments/factor-sweep-v1/images/source08-point00-size_4x.png"
+    ],
+    "raw_file": "analysis/hpc-factor-sweep-v1/factor-sweep-41366118/responses.jsonl",
+    "backend": "model",
+    "raw_response": "3"
+  },
+  {
+    "section": "Expanded factor comparison",
+    "example_id": "source08-point00-context_129",
+    "images": [
+      "experiments/factor-sweep-v1/images/source08-point00-context_129.png"
+    ],
+    "raw_file": "analysis/hpc-factor-sweep-v1/factor-sweep-41366118/responses.jsonl",
+    "backend": "model",
+    "raw_response": "3"
+  },
+  {
+    "section": "Expanded factor comparison",
+    "example_id": "source08-point00-context_257",
+    "images": [
+      "experiments/factor-sweep-v1/images/source08-point00-context_257.png"
+    ],
+    "raw_file": "analysis/hpc-factor-sweep-v1/factor-sweep-41366118/responses.jsonl",
+    "backend": "model",
+    "raw_response": "3"
+  },
+  {
+    "section": "Expanded factor comparison",
+    "example_id": "source08-point00-location_low",
+    "images": [
+      "experiments/factor-sweep-v1/images/source08-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-factor-sweep-v1/factor-sweep-41366118/responses.jsonl",
+    "backend": "model",
+    "raw_response": "C3"
+  },
+  {
+    "section": "Expanded factor comparison",
+    "example_id": "source08-point00-location_baseline",
+    "images": [
+      "experiments/factor-sweep-v1/images/source08-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-factor-sweep-v1/factor-sweep-41366118/responses.jsonl",
+    "backend": "model",
+    "raw_response": "C3"
+  },
+  {
+    "section": "Expanded factor comparison",
+    "example_id": "source08-point00-location_high",
+    "images": [
+      "experiments/factor-sweep-v1/images/source08-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-factor-sweep-v1/factor-sweep-41366118/responses.jsonl",
+    "backend": "model",
+    "raw_response": "B3"
+  },
+  {
+    "section": "Expanded factor comparison",
+    "example_id": "source08-point00-full_low",
+    "images": [
+      "experiments/factor-sweep-v1/images/source08-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-factor-sweep-v1/factor-sweep-41366118/responses.jsonl",
+    "backend": "model",
+    "raw_response": "3"
+  },
+  {
+    "section": "Expanded factor comparison",
+    "example_id": "source08-point00-full_baseline",
+    "images": [
+      "experiments/factor-sweep-v1/images/source08-point00-full.png"
+    ],
+    "raw_file": "analysis/hpc-factor-sweep-v1/factor-sweep-41366118/responses.jsonl",
+    "backend": "model",
+    "raw_response": "3"
+  },
+  {
+    "section": "Numerical legend-reading sanity",
+    "example_id": "field00-full",
+    "images": [
+      "experiments/numerical-reading-v1/images/field00-full.png"
+    ],
+    "raw_file": "analysis/hpc-numerical-reading-v1/numerical-reading-41367688/responses.jsonl",
+    "backend": "base",
+    "raw_response": "50"
+  },
+  {
+    "section": "Numerical legend-reading sanity",
+    "example_id": "field00-full",
+    "images": [
+      "experiments/numerical-reading-v1/images/field00-full.png"
+    ],
+    "raw_file": "analysis/hpc-numerical-reading-v1/numerical-reading-41367688/responses.jsonl",
+    "backend": "joint",
+    "raw_response": "50"
+  },
+  {
+    "section": "Numerical legend-reading sanity",
+    "example_id": "field00-crop",
+    "images": [
+      "experiments/numerical-reading-v1/images/field00-crop.png"
+    ],
+    "raw_file": "analysis/hpc-numerical-reading-v1/numerical-reading-41367688/responses.jsonl",
+    "backend": "base",
+    "raw_response": "40"
+  },
+  {
+    "section": "Numerical legend-reading sanity",
+    "example_id": "field00-crop",
+    "images": [
+      "experiments/numerical-reading-v1/images/field00-crop.png"
+    ],
+    "raw_file": "analysis/hpc-numerical-reading-v1/numerical-reading-41367688/responses.jsonl",
+    "backend": "joint",
+    "raw_response": "60"
+  },
+  {
+    "section": "Earlier synthetic experiment",
+    "example_id": "test-000-22db5b85e7a0-clear",
+    "images": [
+      "experiments/structured-sft-v1/images/test-000-22db5b85e7a0-clear-clean.png",
+      "experiments/structured-sft-v1/images/test-000-22db5b85e7a0-clear-marked.png"
+    ],
+    "raw_file": "analysis/hpc-sft-v1/sft-pilot-40773765/responses.jsonl",
+    "backend": "base",
+    "raw_response": "{\"values\":{\"A\":{\"base\":10,\"offset\":\"offsetA\"},\"B\":{\"base\":10,\"offset\":\"offsetB\"}},\"offsets\":{\"offsetA\":[10],\"offsetB\":[10]}}"
+  },
+  {
+    "section": "Earlier synthetic experiment",
+    "example_id": "test-000-22db5b85e7a0-clear",
+    "images": [
+      "experiments/structured-sft-v1/images/test-000-22db5b85e7a0-clear-clean.png",
+      "experiments/structured-sft-v1/images/test-000-22db5b85e7a0-clear-marked.png"
+    ],
+    "raw_file": "analysis/hpc-sft-v1/sft-pilot-40773765/responses.jsonl",
+    "backend": "adapted",
+    "raw_response": "{\"values\":{\"A\":{\"base\":7,\"offset\":\"s_A\"},\"B\":{\"base\":7,\"offset\":\"s_B\"}},\"offsets\":{\"s_A\":[10],\"s_B\":[10]}}"
+  }
+]

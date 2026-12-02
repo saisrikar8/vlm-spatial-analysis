@@ -1,0 +1,58 @@
+{
+  "id": "map-018-c647a877f246ffea7ab7-pair-002",
+  "map_id": "map-018-c647a877f246ffea7ab7",
+  "sample": 18,
+  "image_path": "points/map-018-c647a877f246ffea7ab7-pair-002.png",
+  "clean_image_path": "clean/map-018-c647a877f246ffea7ab7.png",
+  "points": [
+    {
+      "label": "A",
+      "index": [
+        63,
+        56
+      ],
+      "flat_index": 9128,
+      "latitude": 29.368421052631575,
+      "longitude": -37.5,
+      "value": 0.8710367050314323,
+      "units": "1",
+      "pixel": [
+        327.3313986525469,
+        136.7984121434333
+      ]
+    },
+    {
+      "label": "B",
+      "index": [
+        29,
+        8
+      ],
+      "flat_index": 4184,
+      "latitude": -35.05263157894737,
+      "longitude": -157.5,
+      "value": 0.8426612126736127,
+      "units": "1",
+      "pixel": [
+        149.6220746420027,
+        252.12788879625276
+      ]
+    }
+  ],
+  "ground_truth": {
+    "true_a": 0.8710367050314323,
+    "true_b": 0.8426612126736127,
+    "true_difference_a_minus_b": 0.028375492357819554,
+    "true_ratio_a_over_b": 1.0336736661555705,
+    "true_a_greater_b": true,
+    "ratio_valid": true
+  },
+  "map_bounds": [
+    99.717685,
+    45.0,
+    669.032315,
+    333.75
+  ],
+  "projection": "robinson",
+  "ratio_min_abs": 1e-08,
+  "registration": "Approximate reconstructed image transform; visually verify targets."
+}
