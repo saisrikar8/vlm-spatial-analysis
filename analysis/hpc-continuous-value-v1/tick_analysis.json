@@ -1,0 +1,432 @@
+{
+  "full_low": {
+    "valid": 380,
+    "on_tick": 371,
+    "picked_nearest_tick": 87,
+    "expected_if_independent_of_truth": 93.2,
+    "rows_nearest_tick_to_truth_cols_tick_chosen": [
+      [
+        0,
+        10,
+        35,
+        33,
+        0
+      ],
+      [
+        0,
+        10,
+        38,
+        50,
+        0
+      ],
+      [
+        1,
+        8,
+        26,
+        65,
+        0
+      ],
+      [
+        0,
+        9,
+        28,
+        51,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        2,
+        0
+      ]
+    ]
+  },
+  "full_baseline": {
+    "valid": 380,
+    "on_tick": 356,
+    "picked_nearest_tick": 85,
+    "expected_if_independent_of_truth": 87.5,
+    "rows_nearest_tick_to_truth_cols_tick_chosen": [
+      [
+        0,
+        11,
+        39,
+        28,
+        1
+      ],
+      [
+        0,
+        16,
+        43,
+        40,
+        0
+      ],
+      [
+        0,
+        13,
+        29,
+        53,
+        0
+      ],
+      [
+        0,
+        6,
+        32,
+        40,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        1,
+        0
+      ]
+    ]
+  },
+  "full_high": {
+    "valid": 380,
+    "on_tick": 357,
+    "picked_nearest_tick": 89,
+    "expected_if_independent_of_truth": 93.7,
+    "rows_nearest_tick_to_truth_cols_tick_chosen": [
+      [
+        1,
+        11,
+        40,
+        19,
+        0
+      ],
+      [
+        0,
+        19,
+        51,
+        29,
+        0
+      ],
+      [
+        2,
+        13,
+        48,
+        36,
+        0
+      ],
+      [
+        0,
+        9,
+        52,
+        21,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        1,
+        0
+      ]
+    ]
+  },
+  "scale_1x": {
+    "valid": 380,
+    "on_tick": 380,
+    "picked_nearest_tick": 102,
+    "expected_if_independent_of_truth": 102.0,
+    "rows_nearest_tick_to_truth_cols_tick_chosen": [
+      [
+        0,
+        0,
+        79,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        100,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        102,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        92,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        0,
+        0
+      ]
+    ]
+  },
+  "scale_3x": {
+    "valid": 380,
+    "on_tick": 380,
+    "picked_nearest_tick": 102,
+    "expected_if_independent_of_truth": 102.0,
+    "rows_nearest_tick_to_truth_cols_tick_chosen": [
+      [
+        0,
+        0,
+        79,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        100,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        102,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        92,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        0,
+        0
+      ]
+    ]
+  },
+  "scale_4x": {
+    "valid": 380,
+    "on_tick": 380,
+    "picked_nearest_tick": 104,
+    "expected_if_independent_of_truth": 101.9,
+    "rows_nearest_tick_to_truth_cols_tick_chosen": [
+      [
+        0,
+        0,
+        79,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        100,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        102,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        90,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        0,
+        0
+      ]
+    ]
+  },
+  "scale_5x": {
+    "valid": 380,
+    "on_tick": 379,
+    "picked_nearest_tick": 103,
+    "expected_if_independent_of_truth": 101.9,
+    "rows_nearest_tick_to_truth_cols_tick_chosen": [
+      [
+        0,
+        0,
+        79,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        100,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        102,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        91,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        1,
+        0
+      ]
+    ]
+  },
+  "context_65": {
+    "valid": 380,
+    "on_tick": 371,
+    "picked_nearest_tick": 108,
+    "expected_if_independent_of_truth": 96.0,
+    "rows_nearest_tick_to_truth_cols_tick_chosen": [
+      [
+        0,
+        13,
+        40,
+        25,
+        0
+      ],
+      [
+        0,
+        20,
+        49,
+        30,
+        0
+      ],
+      [
+        0,
+        9,
+        65,
+        25,
+        1
+      ],
+      [
+        0,
+        3,
+        61,
+        23,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        1,
+        0
+      ]
+    ]
+  },
+  "context_129": {
+    "valid": 380,
+    "on_tick": 362,
+    "picked_nearest_tick": 98,
+    "expected_if_independent_of_truth": 93.6,
+    "rows_nearest_tick_to_truth_cols_tick_chosen": [
+      [
+        0,
+        11,
+        37,
+        29,
+        0
+      ],
+      [
+        0,
+        19,
+        49,
+        30,
+        0
+      ],
+      [
+        0,
+        10,
+        49,
+        41,
+        0
+      ],
+      [
+        0,
+        6,
+        47,
+        30,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        0
+      ]
+    ]
+  },
+  "context_257": {
+    "valid": 380,
+    "on_tick": 351,
+    "picked_nearest_tick": 95,
+    "expected_if_independent_of_truth": 88.0,
+    "rows_nearest_tick_to_truth_cols_tick_chosen": [
+      [
+        1,
+        9,
+        44,
+        24,
+        0
+      ],
+      [
+        1,
+        17,
+        52,
+        27,
+        0
+      ],
+      [
+        1,
+        11,
+        44,
+        38,
+        0
+      ],
+      [
+        0,
+        3,
+        40,
+        33,
+        1
+      ],
+      [
+        0,
+        0,
+        5,
+        0,
+        0
+      ]
+    ]
+  }
+}

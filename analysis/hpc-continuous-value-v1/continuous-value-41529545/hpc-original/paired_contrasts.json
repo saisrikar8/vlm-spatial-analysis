@@ -1,0 +1,82 @@
+{
+  "scale_3x_minus_scale_1x": {
+    "paired_valid_points": 380,
+    "source_groups": 19,
+    "source_equal_mean_normalized_error_difference": 0.0,
+    "source_bootstrap_95_percent_interval": [
+      0.0,
+      0.0
+    ],
+    "note": "Source-group bootstrap is descriptive; source groups may share products or model outputs."
+  },
+  "scale_4x_minus_scale_1x": {
+    "paired_valid_points": 380,
+    "source_groups": 19,
+    "source_equal_mean_normalized_error_difference": -0.0013152651185715208,
+    "source_bootstrap_95_percent_interval": [
+      -0.0032873205604359544,
+      0.0
+    ],
+    "note": "Source-group bootstrap is descriptive; source groups may share products or model outputs."
+  },
+  "scale_5x_minus_scale_1x": {
+    "paired_valid_points": 380,
+    "source_groups": 19,
+    "source_equal_mean_normalized_error_difference": -0.0014216963700661195,
+    "source_bootstrap_95_percent_interval": [
+      -0.0032491103117010785,
+      0.0
+    ],
+    "note": "Source-group bootstrap is descriptive; source groups may share products or model outputs."
+  },
+  "context_65_minus_full_baseline": {
+    "paired_valid_points": 380,
+    "source_groups": 19,
+    "source_equal_mean_normalized_error_difference": -0.023122369984868187,
+    "source_bootstrap_95_percent_interval": [
+      -0.04115011102498198,
+      -0.007595986121114356
+    ],
+    "note": "Source-group bootstrap is descriptive; source groups may share products or model outputs."
+  },
+  "context_129_minus_full_baseline": {
+    "paired_valid_points": 380,
+    "source_groups": 19,
+    "source_equal_mean_normalized_error_difference": -0.012273583113052836,
+    "source_bootstrap_95_percent_interval": [
+      -0.026506122929141108,
+      0.0013887132081213888
+    ],
+    "note": "Source-group bootstrap is descriptive; source groups may share products or model outputs."
+  },
+  "context_257_minus_full_baseline": {
+    "paired_valid_points": 380,
+    "source_groups": 19,
+    "source_equal_mean_normalized_error_difference": -0.01804413744707672,
+    "source_bootstrap_95_percent_interval": [
+      -0.033068563976102326,
+      -0.003945061569100013
+    ],
+    "note": "Source-group bootstrap is descriptive; source groups may share products or model outputs."
+  },
+  "full_low_minus_full_baseline": {
+    "paired_valid_points": 380,
+    "source_groups": 19,
+    "source_equal_mean_normalized_error_difference": 0.01840445493521265,
+    "source_bootstrap_95_percent_interval": [
+      0.005006877186721397,
+      0.03248214646053163
+    ],
+    "note": "Source-group bootstrap is descriptive; source groups may share products or model outputs."
+  },
+  "full_high_minus_full_baseline": {
+    "paired_valid_points": 380,
+    "source_groups": 19,
+    "source_equal_mean_normalized_error_difference": -0.007179671888197809,
+    "source_bootstrap_95_percent_interval": [
+      -0.024225409430812188,
+      0.01158764060496851
+    ],
+    "note": "Source-group bootstrap is descriptive; source groups may share products or model outputs."
+  }
+}

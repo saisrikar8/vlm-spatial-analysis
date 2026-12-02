@@ -1,0 +1,572 @@
+{
+ "note": "Exploratory, post hoc analysis of frozen v1 outputs (job 41529545); not part of the protocol.",
+ "references": {
+  "midpoint": 0.2399590437406784,
+  "best_constant_map_median": 0.141308386857777,
+  "nearest_tick_label": 0.06162744628448259,
+  "median_true_position": 0.39515339117857395
+ },
+ "map_median_truth": {
+  "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalTemperatureRange/CRU4.02/CRU4.02.html": 0.39850868044718724,
+  "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/CMAPv1904/CMAPv1904.html": 0.08209778532911044,
+  "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/GPCCv2018/GPCCv2018.html": 0.10974801394908906,
+  "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/CERESed4.1/CERESed4.1.html": 0.6606745755509912,
+  "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/CERESed4.1/CERESed4.1.html": 0.4099961947018003,
+  "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/GEWEX.SRB/GEWEX.SRB.html": 0.4891480475721366,
+  "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceRelativeHumidity/CRU4.02/CRU4.02.html": 0.5989285694831821,
+  "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceRelativeHumidity/ERA5/ERA5.html": 0.7153900821558529,
+  "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/CLASS/CLASS.html": 0.6051910109762308,
+  "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/WECANN/WECANN.html": 0.5669029533836494,
+  "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/MOD16A2/MOD16A2.html": 0.22365976834656265,
+  "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/DOLCE/DOLCE.html": 0.21400211120798981,
+  "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/CLASS/CLASS.html": 0.009492010175973502,
+  "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/WECANN/WECANN.html": 0.38197987885222673,
+  "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/Albedo/GEWEX.SRB/GEWEX.SRB.html": 0.17030559066463202,
+  "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetLWRadiation/CERESed4.1/CERESed4.1.html": 0.6215163711195069,
+  "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/CERESed4.1/CERESed4.1.html": 0.3692445514842827,
+  "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/GEWEX.SRB/GEWEX.SRB.html": 0.450249837879529,
+  "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardLWRadiation/CERESed4.1/CERESed4.1.html": 0.6457017165977976
+ },
+ "conditions": {
+  "full_low": {
+   "n": 380,
+   "mae": 0.3035040508710302,
+   "signed_error": 0.20535455583984827,
+   "median_answer_position": 0.7486266923386204,
+   "answer_share": {
+    "0": 0.002631578947368421,
+    "1": 0.09736842105263158,
+    "2": 0.3473684210526316,
+    "3": 0.5289473684210526,
+    "4": 0.0,
+    "off": 0.02368421052631579
+   },
+   "distinct_answers_per_map": {
+    "median": 3.0,
+    "min": 2,
+    "max": 5
+   },
+   "maps_one_answer_covers_90pct": 1,
+   "median_within_map_spearman": 0.021677749238103,
+   "maps_with_constant_answer": 0,
+   "maps_within_map_spearman_ge_05": 1,
+   "between_map_spearman_median_answer_vs_median_truth": 0.005263157894736842,
+   "map_median_answer": {
+    "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalTemperatureRange/CRU4.02/CRU4.02.html": 0.7505255313536852,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/CMAPv1904/CMAPv1904.html": 0.5018972939066358,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/GPCCv2018/GPCCv2018.html": 0.4999900410409673,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/CERESed4.1/CERESed4.1.html": 0.7488471443355699,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/CERESed4.1/CERESed4.1.html": 0.7484062403416711,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/GEWEX.SRB/GEWEX.SRB.html": 0.7522139235993102,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceRelativeHumidity/CRU4.02/CRU4.02.html": 0.6249138987781057,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceRelativeHumidity/ERA5/ERA5.html": 0.4997209766295145,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/CLASS/CLASS.html": 0.7498652193274059,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/WECANN/WECANN.html": 0.7501870110352105,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/MOD16A2/MOD16A2.html": 0.6246184880932375,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/DOLCE/DOLCE.html": 0.7497464810858051,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/CLASS/CLASS.html": 0.49964909637292226,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/WECANN/WECANN.html": 0.6247970191636594,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/Albedo/GEWEX.SRB/GEWEX.SRB.html": 0.7501504952137472,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetLWRadiation/CERESed4.1/CERESed4.1.html": 0.49995014805847005,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/CERESed4.1/CERESed4.1.html": 0.7494454079410172,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/GEWEX.SRB/GEWEX.SRB.html": 0.7520130419755388,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardLWRadiation/CERESed4.1/CERESed4.1.html": 0.49961671800096247
+   },
+   "off_tick": {
+    "n": 9,
+    "mae_pooled": 0.27922073827206306,
+    "on_tick_mae_pooled": 0.3040931339259917
+   },
+   "same_answer_as": {
+    "full_baseline": 0.7710526315789473,
+    "scale_1x": 0.3473684210526316
+   }
+  },
+  "full_baseline": {
+   "n": 380,
+   "mae": 0.2850995959358175,
+   "signed_error": 0.18603443907450687,
+   "median_answer_position": 0.5018972939066358,
+   "answer_share": {
+    "0": 0.0,
+    "1": 0.12105263157894737,
+    "2": 0.3868421052631579,
+    "3": 0.4263157894736842,
+    "4": 0.002631578947368421,
+    "off": 0.06315789473684211
+   },
+   "distinct_answers_per_map": {
+    "median": 3.0,
+    "min": 2,
+    "max": 6
+   },
+   "maps_one_answer_covers_90pct": 0,
+   "median_within_map_spearman": 0.03818110450193154,
+   "maps_with_constant_answer": 0,
+   "maps_within_map_spearman_ge_05": 0,
+   "between_map_spearman_median_answer_vs_median_truth": 0.24035087719298245,
+   "map_median_answer": {
+    "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalTemperatureRange/CRU4.02/CRU4.02.html": 0.7505255313536852,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/CMAPv1904/CMAPv1904.html": 0.5018972939066358,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/GPCCv2018/GPCCv2018.html": 0.4999900410409673,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/CERESed4.1/CERESed4.1.html": 0.6753250917208299,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/CERESed4.1/CERESed4.1.html": 0.7484062403416711,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/GEWEX.SRB/GEWEX.SRB.html": 0.7522139235993102,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceRelativeHumidity/CRU4.02/CRU4.02.html": 0.5485833396110774,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceRelativeHumidity/ERA5/ERA5.html": 0.4997209766295145,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/CLASS/CLASS.html": 0.7498652193274059,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/WECANN/WECANN.html": 0.7501870110352105,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/MOD16A2/MOD16A2.html": 0.49977884249423526,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/DOLCE/DOLCE.html": 0.49972174902350885,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/CLASS/CLASS.html": 0.49964909637292226,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/WECANN/WECANN.html": 0.7497310634665583,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/Albedo/GEWEX.SRB/GEWEX.SRB.html": 0.5005701723624405,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetLWRadiation/CERESed4.1/CERESed4.1.html": 0.7501705702643413,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/CERESed4.1/CERESed4.1.html": 0.7494454079410172,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/GEWEX.SRB/GEWEX.SRB.html": 0.6357757515806233,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardLWRadiation/CERESed4.1/CERESed4.1.html": 0.49961671800096247
+   },
+   "off_tick": {
+    "n": 24,
+    "mae_pooled": 0.12190154617911826,
+    "on_tick_mae_pooled": 0.29610171164975235
+   },
+   "same_answer_as": {
+    "full_baseline": 1.0,
+    "scale_1x": 0.3868421052631579
+   }
+  },
+  "full_high": {
+   "n": 380,
+   "mae": 0.2779199240476198,
+   "signed_error": 0.13933015635950297,
+   "median_answer_position": 0.4999900410409673,
+   "answer_share": {
+    "0": 0.007894736842105263,
+    "1": 0.1368421052631579,
+    "2": 0.5157894736842106,
+    "3": 0.2789473684210526,
+    "4": 0.0,
+    "off": 0.060526315789473685
+   },
+   "distinct_answers_per_map": {
+    "median": 3.0,
+    "min": 2,
+    "max": 4
+   },
+   "maps_one_answer_covers_90pct": 2,
+   "median_within_map_spearman": -0.03787195789568339,
+   "maps_with_constant_answer": 0,
+   "maps_within_map_spearman_ge_05": 0,
+   "between_map_spearman_median_answer_vs_median_truth": -0.07894736842105264,
+   "map_median_answer": {
+    "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalTemperatureRange/CRU4.02/CRU4.02.html": 0.7505255313536852,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/CMAPv1904/CMAPv1904.html": 0.5018972939066358,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/GPCCv2018/GPCCv2018.html": 0.4999900410409673,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/CERESed4.1/CERESed4.1.html": 0.6187696666325684,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/CERESed4.1/CERESed4.1.html": 0.7484062403416711,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/GEWEX.SRB/GEWEX.SRB.html": 0.7522139235993102,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceRelativeHumidity/CRU4.02/CRU4.02.html": 0.4998302727882658,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceRelativeHumidity/ERA5/ERA5.html": 0.4997209766295145,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/CLASS/CLASS.html": 0.4995640508989842,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/WECANN/WECANN.html": 0.7501870110352105,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/MOD16A2/MOD16A2.html": 0.49977884249423526,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/DOLCE/DOLCE.html": 0.49972174902350885,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/CLASS/CLASS.html": 0.49964909637292226,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/WECANN/WECANN.html": 0.6247970191636594,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/Albedo/GEWEX.SRB/GEWEX.SRB.html": 0.5005701723624405,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetLWRadiation/CERESed4.1/CERESed4.1.html": 0.49995014805847005,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/CERESed4.1/CERESed4.1.html": 0.49984447029519596,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/GEWEX.SRB/GEWEX.SRB.html": 0.5000272017265612,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardLWRadiation/CERESed4.1/CERESed4.1.html": 0.49961671800096247
+   },
+   "off_tick": {
+    "n": 23,
+    "mae_pooled": 0.32794846328988037,
+    "on_tick_mae_pooled": 0.274696796869547
+   },
+   "same_answer_as": {
+    "full_baseline": 0.7,
+    "scale_1x": 0.5157894736842106
+   }
+  },
+  "scale_1x": {
+   "n": 380,
+   "mae": 0.24007749580502988,
+   "signed_error": 0.09602335400994957,
+   "median_answer_position": 0.49986297486076037,
+   "answer_share": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 1.0,
+    "3": 0.0,
+    "4": 0.0,
+    "off": 0.0
+   },
+   "distinct_answers_per_map": {
+    "median": 1.0,
+    "min": 1,
+    "max": 1
+   },
+   "maps_one_answer_covers_90pct": 19,
+   "median_within_map_spearman": null,
+   "maps_with_constant_answer": 19,
+   "maps_within_map_spearman_ge_05": 0,
+   "between_map_spearman_median_answer_vs_median_truth": -0.19298245614035087,
+   "map_median_answer": {
+    "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalTemperatureRange/CRU4.02/CRU4.02.html": 0.49982086642395784,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/CMAPv1904/CMAPv1904.html": 0.5018972939066358,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/GPCCv2018/GPCCv2018.html": 0.4999900410409673,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/CERESed4.1/CERESed4.1.html": 0.5000032739472192,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/CERESed4.1/CERESed4.1.html": 0.5014834621131885,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/GEWEX.SRB/GEWEX.SRB.html": 0.5016907559278415,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceRelativeHumidity/CRU4.02/CRU4.02.html": 0.4998302727882658,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceRelativeHumidity/ERA5/ERA5.html": 0.4997209766295145,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/CLASS/CLASS.html": 0.4995640508989842,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/WECANN/WECANN.html": 0.5003959748420757,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/MOD16A2/MOD16A2.html": 0.49977884249423526,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/DOLCE/DOLCE.html": 0.49972174902350885,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/CLASS/CLASS.html": 0.49964909637292226,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/WECANN/WECANN.html": 0.49986297486076037,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/Albedo/GEWEX.SRB/GEWEX.SRB.html": 0.5005701723624405,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetLWRadiation/CERESed4.1/CERESed4.1.html": 0.49995014805847005,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/CERESed4.1/CERESed4.1.html": 0.49984447029519596,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/GEWEX.SRB/GEWEX.SRB.html": 0.5000272017265612,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardLWRadiation/CERESed4.1/CERESed4.1.html": 0.49961671800096247
+   },
+   "off_tick": {
+    "n": 0,
+    "mae_pooled": null,
+    "on_tick_mae_pooled": 0.24007749580502985
+   },
+   "same_answer_as": {
+    "full_baseline": 0.3868421052631579,
+    "scale_1x": 1.0
+   }
+  },
+  "scale_3x": {
+   "n": 380,
+   "mae": 0.24007749580502988,
+   "signed_error": 0.09602335400994957,
+   "median_answer_position": 0.49986297486076037,
+   "answer_share": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 1.0,
+    "3": 0.0,
+    "4": 0.0,
+    "off": 0.0
+   },
+   "distinct_answers_per_map": {
+    "median": 1.0,
+    "min": 1,
+    "max": 1
+   },
+   "maps_one_answer_covers_90pct": 19,
+   "median_within_map_spearman": null,
+   "maps_with_constant_answer": 19,
+   "maps_within_map_spearman_ge_05": 0,
+   "between_map_spearman_median_answer_vs_median_truth": -0.19298245614035087,
+   "map_median_answer": {
+    "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalTemperatureRange/CRU4.02/CRU4.02.html": 0.49982086642395784,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/CMAPv1904/CMAPv1904.html": 0.5018972939066358,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/GPCCv2018/GPCCv2018.html": 0.4999900410409673,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/CERESed4.1/CERESed4.1.html": 0.5000032739472192,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/CERESed4.1/CERESed4.1.html": 0.5014834621131885,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/GEWEX.SRB/GEWEX.SRB.html": 0.5016907559278415,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceRelativeHumidity/CRU4.02/CRU4.02.html": 0.4998302727882658,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceRelativeHumidity/ERA5/ERA5.html": 0.4997209766295145,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/CLASS/CLASS.html": 0.4995640508989842,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/WECANN/WECANN.html": 0.5003959748420757,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/MOD16A2/MOD16A2.html": 0.49977884249423526,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/DOLCE/DOLCE.html": 0.49972174902350885,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/CLASS/CLASS.html": 0.49964909637292226,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/WECANN/WECANN.html": 0.49986297486076037,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/Albedo/GEWEX.SRB/GEWEX.SRB.html": 0.5005701723624405,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetLWRadiation/CERESed4.1/CERESed4.1.html": 0.49995014805847005,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/CERESed4.1/CERESed4.1.html": 0.49984447029519596,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/GEWEX.SRB/GEWEX.SRB.html": 0.5000272017265612,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardLWRadiation/CERESed4.1/CERESed4.1.html": 0.49961671800096247
+   },
+   "off_tick": {
+    "n": 0,
+    "mae_pooled": null,
+    "on_tick_mae_pooled": 0.24007749580502985
+   },
+   "same_answer_as": {
+    "full_baseline": 0.3868421052631579,
+    "scale_1x": 1.0
+   }
+  },
+  "scale_4x": {
+   "n": 380,
+   "mae": 0.23876223068645838,
+   "signed_error": 0.09733861912852108,
+   "median_answer_position": 0.49986297486076037,
+   "answer_share": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.9947368421052631,
+    "3": 0.005263157894736842,
+    "4": 0.0,
+    "off": 0.0
+   },
+   "distinct_answers_per_map": {
+    "median": 1.0,
+    "min": 1,
+    "max": 2
+   },
+   "maps_one_answer_covers_90pct": 19,
+   "median_within_map_spearman": 0.3779644730092272,
+   "maps_with_constant_answer": 17,
+   "maps_within_map_spearman_ge_05": 0,
+   "between_map_spearman_median_answer_vs_median_truth": -0.19298245614035087,
+   "map_median_answer": {
+    "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalTemperatureRange/CRU4.02/CRU4.02.html": 0.49982086642395784,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/CMAPv1904/CMAPv1904.html": 0.5018972939066358,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/GPCCv2018/GPCCv2018.html": 0.4999900410409673,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/CERESed4.1/CERESed4.1.html": 0.5000032739472192,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/CERESed4.1/CERESed4.1.html": 0.5014834621131885,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/GEWEX.SRB/GEWEX.SRB.html": 0.5016907559278415,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceRelativeHumidity/CRU4.02/CRU4.02.html": 0.4998302727882658,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceRelativeHumidity/ERA5/ERA5.html": 0.4997209766295145,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/CLASS/CLASS.html": 0.4995640508989842,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/WECANN/WECANN.html": 0.5003959748420757,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/MOD16A2/MOD16A2.html": 0.49977884249423526,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/DOLCE/DOLCE.html": 0.49972174902350885,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/CLASS/CLASS.html": 0.49964909637292226,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/WECANN/WECANN.html": 0.49986297486076037,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/Albedo/GEWEX.SRB/GEWEX.SRB.html": 0.5005701723624405,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetLWRadiation/CERESed4.1/CERESed4.1.html": 0.49995014805847005,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/CERESed4.1/CERESed4.1.html": 0.49984447029519596,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/GEWEX.SRB/GEWEX.SRB.html": 0.5000272017265612,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardLWRadiation/CERESed4.1/CERESed4.1.html": 0.49961671800096247
+   },
+   "off_tick": {
+    "n": 0,
+    "mae_pooled": null,
+    "on_tick_mae_pooled": 0.2387622306864583
+   },
+   "same_answer_as": {
+    "full_baseline": 0.3868421052631579,
+    "scale_1x": 0.9947368421052631
+   }
+  },
+  "scale_5x": {
+   "n": 380,
+   "mae": 0.2386557994349638,
+   "signed_error": 0.09749533866266388,
+   "median_answer_position": 0.49986297486076037,
+   "answer_share": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.9921052631578947,
+    "3": 0.005263157894736842,
+    "4": 0.0,
+    "off": 0.002631578947368421
+   },
+   "distinct_answers_per_map": {
+    "median": 1.0,
+    "min": 1,
+    "max": 2
+   },
+   "maps_one_answer_covers_90pct": 19,
+   "median_within_map_spearman": 0.33817873900825596,
+   "maps_with_constant_answer": 16,
+   "maps_within_map_spearman_ge_05": 0,
+   "between_map_spearman_median_answer_vs_median_truth": -0.19298245614035087,
+   "map_median_answer": {
+    "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalTemperatureRange/CRU4.02/CRU4.02.html": 0.49982086642395784,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/CMAPv1904/CMAPv1904.html": 0.5018972939066358,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/GPCCv2018/GPCCv2018.html": 0.4999900410409673,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/CERESed4.1/CERESed4.1.html": 0.5000032739472192,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/CERESed4.1/CERESed4.1.html": 0.5014834621131885,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/GEWEX.SRB/GEWEX.SRB.html": 0.5016907559278415,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceRelativeHumidity/CRU4.02/CRU4.02.html": 0.4998302727882658,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceRelativeHumidity/ERA5/ERA5.html": 0.4997209766295145,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/CLASS/CLASS.html": 0.4995640508989842,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/WECANN/WECANN.html": 0.5003959748420757,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/MOD16A2/MOD16A2.html": 0.49977884249423526,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/DOLCE/DOLCE.html": 0.49972174902350885,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/CLASS/CLASS.html": 0.49964909637292226,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/WECANN/WECANN.html": 0.49986297486076037,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/Albedo/GEWEX.SRB/GEWEX.SRB.html": 0.5005701723624405,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetLWRadiation/CERESed4.1/CERESed4.1.html": 0.49995014805847005,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/CERESed4.1/CERESed4.1.html": 0.49984447029519596,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/GEWEX.SRB/GEWEX.SRB.html": 0.5000272017265612,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardLWRadiation/CERESed4.1/CERESed4.1.html": 0.49961671800096247
+   },
+   "off_tick": {
+    "n": 1,
+    "mae_pooled": 0.38302487092395887,
+    "on_tick_mae_pooled": 0.2382748784020112
+   },
+   "same_answer_as": {
+    "full_baseline": 0.39473684210526316,
+    "scale_1x": 0.9921052631578947
+   }
+  },
+  "context_65": {
+   "n": 380,
+   "mae": 0.2619772259509494,
+   "signed_error": 0.13992741634606112,
+   "median_answer_position": 0.4999900410409673,
+   "answer_share": {
+    "0": 0.0,
+    "1": 0.11842105263157894,
+    "2": 0.5815789473684211,
+    "3": 0.2736842105263158,
+    "4": 0.002631578947368421,
+    "off": 0.02368421052631579
+   },
+   "distinct_answers_per_map": {
+    "median": 3.0,
+    "min": 2,
+    "max": 5
+   },
+   "maps_one_answer_covers_90pct": 2,
+   "median_within_map_spearman": -0.05136316173413332,
+   "maps_with_constant_answer": 0,
+   "maps_within_map_spearman_ge_05": 0,
+   "between_map_spearman_median_answer_vs_median_truth": 0.0035087719298245615,
+   "map_median_answer": {
+    "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalTemperatureRange/CRU4.02/CRU4.02.html": 0.49982086642395784,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/CMAPv1904/CMAPv1904.html": 0.5018972939066358,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/GPCCv2018/GPCCv2018.html": 0.4999900410409673,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/CERESed4.1/CERESed4.1.html": 0.5000032739472192,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/CERESed4.1/CERESed4.1.html": 0.7484062403416711,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/GEWEX.SRB/GEWEX.SRB.html": 0.5016907559278415,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceRelativeHumidity/CRU4.02/CRU4.02.html": 0.4998302727882658,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceRelativeHumidity/ERA5/ERA5.html": 0.4997209766295145,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/CLASS/CLASS.html": 0.6315219890662693,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/WECANN/WECANN.html": 0.7501870110352105,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/MOD16A2/MOD16A2.html": 0.49977884249423526,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/DOLCE/DOLCE.html": 0.49972174902350885,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/CLASS/CLASS.html": 0.49964909637292226,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/WECANN/WECANN.html": 0.49986297486076037,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/Albedo/GEWEX.SRB/GEWEX.SRB.html": 0.5608136985679284,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetLWRadiation/CERESed4.1/CERESed4.1.html": 0.49995014805847005,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/CERESed4.1/CERESed4.1.html": 0.49984447029519596,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/GEWEX.SRB/GEWEX.SRB.html": 0.5000272017265612,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardLWRadiation/CERESed4.1/CERESed4.1.html": 0.49961671800096247
+   },
+   "off_tick": {
+    "n": 9,
+    "mae_pooled": 0.2001993354120397,
+    "on_tick_mae_pooled": 0.26347588097749974
+   },
+   "same_answer_as": {
+    "full_baseline": 0.6868421052631579,
+    "scale_1x": 0.5815789473684211
+   }
+  },
+  "context_129": {
+   "n": 380,
+   "mae": 0.27282601282276475,
+   "signed_error": 0.15979884243697803,
+   "median_answer_position": 0.5000032739472192,
+   "answer_share": {
+    "0": 0.0,
+    "1": 0.12105263157894737,
+    "2": 0.48947368421052634,
+    "3": 0.34210526315789475,
+    "4": 0.0,
+    "off": 0.04736842105263158
+   },
+   "distinct_answers_per_map": {
+    "median": 3.0,
+    "min": 3,
+    "max": 5
+   },
+   "maps_one_answer_covers_90pct": 0,
+   "median_within_map_spearman": -0.10508708060835435,
+   "maps_with_constant_answer": 0,
+   "maps_within_map_spearman_ge_05": 0,
+   "between_map_spearman_median_answer_vs_median_truth": 0.1280701754385965,
+   "map_median_answer": {
+    "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalTemperatureRange/CRU4.02/CRU4.02.html": 0.49982086642395784,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/CMAPv1904/CMAPv1904.html": 0.5018972939066358,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/GPCCv2018/GPCCv2018.html": 0.4999900410409673,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/CERESed4.1/CERESed4.1.html": 0.5000032739472192,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/CERESed4.1/CERESed4.1.html": 0.7484062403416711,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/GEWEX.SRB/GEWEX.SRB.html": 0.6269523397635759,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceRelativeHumidity/CRU4.02/CRU4.02.html": 0.4998302727882658,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceRelativeHumidity/ERA5/ERA5.html": 0.4997209766295145,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/CLASS/CLASS.html": 0.7100683808325104,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/WECANN/WECANN.html": 0.7501870110352105,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/MOD16A2/MOD16A2.html": 0.49977884249423526,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/DOLCE/DOLCE.html": 0.49972174902350885,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/CLASS/CLASS.html": 0.49964909637292226,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/WECANN/WECANN.html": 0.49986297486076037,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/Albedo/GEWEX.SRB/GEWEX.SRB.html": 0.5608136985679284,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetLWRadiation/CERESed4.1/CERESed4.1.html": 0.7501705702643413,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/CERESed4.1/CERESed4.1.html": 0.49984447029519596,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/GEWEX.SRB/GEWEX.SRB.html": 0.5000272017265612,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardLWRadiation/CERESed4.1/CERESed4.1.html": 0.49961671800096247
+   },
+   "off_tick": {
+    "n": 18,
+    "mae_pooled": 0.24381121970505581,
+    "on_tick_mae_pooled": 0.2742687373424298
+   },
+   "same_answer_as": {
+    "full_baseline": 0.7131578947368421,
+    "scale_1x": 0.48947368421052634
+   }
+  },
+  "context_257": {
+   "n": 380,
+   "mae": 0.26705545848874085,
+   "signed_error": 0.15900274871294706,
+   "median_answer_position": 0.5000272017265612,
+   "answer_share": {
+    "0": 0.007894736842105263,
+    "1": 0.10526315789473684,
+    "2": 0.4868421052631579,
+    "3": 0.32105263157894737,
+    "4": 0.002631578947368421,
+    "off": 0.07631578947368421
+   },
+   "distinct_answers_per_map": {
+    "median": 4.0,
+    "min": 2,
+    "max": 7
+   },
+   "maps_one_answer_covers_90pct": 0,
+   "median_within_map_spearman": 0.009089782328225396,
+   "maps_with_constant_answer": 0,
+   "maps_within_map_spearman_ge_05": 0,
+   "between_map_spearman_median_answer_vs_median_truth": 0.21052631578947367,
+   "map_median_answer": {
+    "https://www.ilamb.org/CMIP6/historical/Forcings/DiurnalTemperatureRange/CRU4.02/CRU4.02.html": 0.49982086642395784,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/CMAPv1904/CMAPv1904.html": 0.5018972939066358,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/Precipitation/GPCCv2018/GPCCv2018.html": 0.4999900410409673,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardLWRadiation/CERESed4.1/CERESed4.1.html": 0.5000032739472192,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/CERESed4.1/CERESed4.1.html": 0.7484062403416711,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceDownwardSWRadiation/GEWEX.SRB/GEWEX.SRB.html": 0.5620018888857876,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceRelativeHumidity/CRU4.02/CRU4.02.html": 0.5042623697721578,
+    "https://www.ilamb.org/CMIP6/historical/Forcings/SurfaceRelativeHumidity/ERA5/ERA5.html": 0.4997209766295145,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/CLASS/CLASS.html": 0.670271542337615,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/EvaporativeFraction/WECANN/WECANN.html": 0.7501870110352105,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Evapotranspiration/MOD16A2/MOD16A2.html": 0.49977884249423526,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/LatentHeat/DOLCE/DOLCE.html": 0.49972174902350885,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/Runoff/CLASS/CLASS.html": 0.49964909637292226,
+    "https://www.ilamb.org/CMIP6/historical/HydrologyCycle/SensibleHeat/WECANN/WECANN.html": 0.49986297486076037,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/Albedo/GEWEX.SRB/GEWEX.SRB.html": 0.5608136985679284,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetLWRadiation/CERESed4.1/CERESed4.1.html": 0.7501705702643413,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/CERESed4.1/CERESed4.1.html": 0.49984447029519596,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceNetRadiation/GEWEX.SRB/GEWEX.SRB.html": 0.5679014766535923,
+    "https://www.ilamb.org/CMIP6/historical/RadiationandEnergyCycle/SurfaceUpwardLWRadiation/CERESed4.1/CERESed4.1.html": 0.49961671800096247
+   },
+   "off_tick": {
+    "n": 29,
+    "mae_pooled": 0.18376741969657504,
+    "on_tick_mae_pooled": 0.27393680642313634
+   },
+   "same_answer_as": {
+    "full_baseline": 0.7421052631578947,
+    "scale_1x": 0.4868421052631579
+   }
+  }
+ }
+}

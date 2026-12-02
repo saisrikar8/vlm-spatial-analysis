@@ -1,0 +1,15 @@
+{
+  "job_id": "41526704",
+  "status": "verified",
+  "calls": 40,
+  "valid": 40,
+  "elapsed": "00:04:28",
+  "checks": [
+    "Exact local rescore equals HPC summary and paired contrasts",
+    "Independent source-equal normalized MAE agrees",
+    "All predictions finite",
+    "Expected 154/616/2610 visual token counts",
+    "Frozen script and manifest hashes match HPC"
+  ],
+  "evaluation_job_id": "41529545"
+}

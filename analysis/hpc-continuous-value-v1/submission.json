@@ -1,0 +1,9 @@
+{
+  "job_id": "41526704",
+  "selection": "pilot",
+  "expected_calls": 40,
+  "snapshot": "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/continuous-value-v1",
+  "output": "runs/continuous-value-41526704",
+  "log": "logs/continuous-value-41526704.out",
+  "status": "submitted"
+}

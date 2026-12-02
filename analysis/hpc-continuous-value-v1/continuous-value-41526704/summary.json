@@ -1,0 +1,232 @@
+{
+  "full_low": {
+    "n": 4,
+    "valid": 4,
+    "sources_with_valid": 2,
+    "sources_total": 2,
+    "source_equal_normalized_mae_valid": 0.50262350286229,
+    "per_source": {
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html": {
+        "n": 2,
+        "valid": 2,
+        "units": "kg m-2",
+        "mae_valid": 22.521212787513864,
+        "normalized_mae_valid": 0.6747022625548901
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html": {
+        "n": 2,
+        "valid": 2,
+        "units": "kg m-2",
+        "mae_valid": 8.6746546068049,
+        "normalized_mae_valid": 0.33054474316968985
+      }
+    }
+  },
+  "full_baseline": {
+    "n": 4,
+    "valid": 4,
+    "sources_with_valid": 2,
+    "sources_total": 2,
+    "source_equal_normalized_mae_valid": 0.50262350286229,
+    "per_source": {
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html": {
+        "n": 2,
+        "valid": 2,
+        "units": "kg m-2",
+        "mae_valid": 22.521212787513864,
+        "normalized_mae_valid": 0.6747022625548901
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html": {
+        "n": 2,
+        "valid": 2,
+        "units": "kg m-2",
+        "mae_valid": 8.6746546068049,
+        "normalized_mae_valid": 0.33054474316968985
+      }
+    }
+  },
+  "full_high": {
+    "n": 4,
+    "valid": 4,
+    "sources_with_valid": 2,
+    "sources_total": 2,
+    "source_equal_normalized_mae_valid": 0.5033322534013692,
+    "per_source": {
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html": {
+        "n": 2,
+        "valid": 2,
+        "units": "kg m-2",
+        "mae_valid": 18.371212787513862,
+        "normalized_mae_valid": 0.5503743937131567
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html": {
+        "n": 2,
+        "valid": 2,
+        "units": "kg m-2",
+        "mae_valid": 11.9746546068049,
+        "normalized_mae_valid": 0.45629011308958173
+      }
+    }
+  },
+  "scale_1x": {
+    "n": 4,
+    "valid": 4,
+    "sources_with_valid": 2,
+    "sources_total": 2,
+    "source_equal_normalized_mae_valid": 0.3782956340205565,
+    "per_source": {
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html": {
+        "n": 2,
+        "valid": 2,
+        "units": "kg m-2",
+        "mae_valid": 14.221212787513863,
+        "normalized_mae_valid": 0.42604652487142314
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html": {
+        "n": 2,
+        "valid": 2,
+        "units": "kg m-2",
+        "mae_valid": 8.6746546068049,
+        "normalized_mae_valid": 0.33054474316968985
+      }
+    }
+  },
+  "scale_3x": {
+    "n": 4,
+    "valid": 4,
+    "sources_with_valid": 2,
+    "sources_total": 2,
+    "source_equal_normalized_mae_valid": 0.3782956340205565,
+    "per_source": {
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html": {
+        "n": 2,
+        "valid": 2,
+        "units": "kg m-2",
+        "mae_valid": 14.221212787513863,
+        "normalized_mae_valid": 0.42604652487142314
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html": {
+        "n": 2,
+        "valid": 2,
+        "units": "kg m-2",
+        "mae_valid": 8.6746546068049,
+        "normalized_mae_valid": 0.33054474316968985
+      }
+    }
+  },
+  "scale_4x": {
+    "n": 4,
+    "valid": 4,
+    "sources_with_valid": 2,
+    "sources_total": 2,
+    "source_equal_normalized_mae_valid": 0.3782956340205565,
+    "per_source": {
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html": {
+        "n": 2,
+        "valid": 2,
+        "units": "kg m-2",
+        "mae_valid": 14.221212787513863,
+        "normalized_mae_valid": 0.42604652487142314
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html": {
+        "n": 2,
+        "valid": 2,
+        "units": "kg m-2",
+        "mae_valid": 8.6746546068049,
+        "normalized_mae_valid": 0.33054474316968985
+      }
+    }
+  },
+  "scale_5x": {
+    "n": 4,
+    "valid": 4,
+    "sources_with_valid": 2,
+    "sources_total": 2,
+    "source_equal_normalized_mae_valid": 0.3782956340205565,
+    "per_source": {
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html": {
+        "n": 2,
+        "valid": 2,
+        "units": "kg m-2",
+        "mae_valid": 14.221212787513863,
+        "normalized_mae_valid": 0.42604652487142314
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html": {
+        "n": 2,
+        "valid": 2,
+        "units": "kg m-2",
+        "mae_valid": 8.6746546068049,
+        "normalized_mae_valid": 0.33054474316968985
+      }
+    }
+  },
+  "context_65": {
+    "n": 4,
+    "valid": 4,
+    "sources_with_valid": 2,
+    "sources_total": 2,
+    "source_equal_normalized_mae_valid": 0.44045956844142325,
+    "per_source": {
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html": {
+        "n": 2,
+        "valid": 2,
+        "units": "kg m-2",
+        "mae_valid": 18.371212787513862,
+        "normalized_mae_valid": 0.5503743937131567
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html": {
+        "n": 2,
+        "valid": 2,
+        "units": "kg m-2",
+        "mae_valid": 8.6746546068049,
+        "normalized_mae_valid": 0.33054474316968985
+      }
+    }
+  },
+  "context_129": {
+    "n": 4,
+    "valid": 4,
+    "sources_with_valid": 2,
+    "sources_total": 2,
+    "source_equal_normalized_mae_valid": 0.44045956844142325,
+    "per_source": {
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html": {
+        "n": 2,
+        "valid": 2,
+        "units": "kg m-2",
+        "mae_valid": 18.371212787513862,
+        "normalized_mae_valid": 0.5503743937131567
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html": {
+        "n": 2,
+        "valid": 2,
+        "units": "kg m-2",
+        "mae_valid": 8.6746546068049,
+        "normalized_mae_valid": 0.33054474316968985
+      }
+    }
+  },
+  "context_257": {
+    "n": 4,
+    "valid": 4,
+    "sources_with_valid": 2,
+    "sources_total": 2,
+    "source_equal_normalized_mae_valid": 0.44045956844142325,
+    "per_source": {
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/GlobalCarbon/GlobalCarbon.html": {
+        "n": 2,
+        "valid": 2,
+        "units": "kg m-2",
+        "mae_valid": 18.371212787513862,
+        "normalized_mae_valid": 0.5503743937131567
+      },
+      "https://www.ilamb.org/CMIP6/historical/EcosystemandCarbonCycle/Biomass/Tropical/Tropical.html": {
+        "n": 2,
+        "valid": 2,
+        "units": "kg m-2",
+        "mae_valid": 8.6746546068049,
+        "normalized_mae_valid": 0.33054474316968985
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "job_id": "41529545",
+  "selection": "test",
+  "expected_calls": 3800,
+  "points": 380,
+  "source_groups": 19,
+  "snapshot": "/global/scratch/users/tummalasaisrikar/vlm-spatial-analysis/submissions/continuous-value-v1",
+  "output": "runs/continuous-value-41529545",
+  "log": "logs/continuous-value-41529545.out",
+  "status": "submitted"
+}

@@ -877,3 +877,85 @@ No model output is shown or invented.
 <!-- END SAVED EXAMPLES -->
 
 
+## Continuous-value evaluation — job 41529545 (completed)
+
+Job **41529545** finished in 35m11s with exit code 0 (A40, frozen snapshot `submissions/continuous-value-v1`). The model was base Qwen2.5-VL-7B-Instruct with no training. There were 3,800 calls: 380 held-out land points from 19 source groups, times ten paired conditions. The prompt, rendering and conditions are those in the [protocol](docs/continuous-value-protocol.md), unchanged since the pilot. This is a new numerical task with a new renderer, legend and prompt, so compare conditions within this table rather than against the earlier color-choice accuracies.
+
+**Validation.** The job made 3,800 unique calls, matching the test split exactly, with no development source groups. Every call has status `ok` and a finite numeric answer. Visual tokens were 154, 616 and 2,610 for full low, baseline and high, and 616 for every crop and context condition. Downloaded files match their HPC SHA-256 hashes, and the script and manifest hashes match the frozen values. A local rescore with the frozen scorer reproduces the HPC `answers.csv`, `summary.json` and `paired_contrasts.json` exactly. A separately written parser and MAE calculation agrees as well. [Validation report](analysis/hpc-continuous-value-v1/evaluation-validation.json) · [Validator](scripts/validate_continuous_value.py).
+
+| Condition | Valid / total | Source-equal normalized MAE (lower is better) |
+|---|---|---|
+| Full map, low (154 tokens) | 380 / 380 | 0.304 |
+| Full map, baseline (616 tokens) | 380 / 380 | 0.285 |
+| Full map, high (2,610 tokens) | 380 / 380 | 0.278 |
+| Centered crop 1× / 3× / 4× / 5× | 380 / 380 each | 0.240 / 0.240 / 0.239 / 0.239 |
+| Native-position context 65 / 129 / 257 | 380 / 380 each | 0.262 / 0.273 / 0.267 |
+| *Constant: always answer the colorbar midpoint* | — | *0.240* |
+
+Normalized MAE is the absolute error divided by the map's colorbar range. It is averaged within each source group, then equally across the 19 groups. Paired differences, valid on both sides, average within each group first; the 95% intervals are descriptive bootstraps over source groups:
+- Low minus baseline resolution: +0.018 [0.005, 0.033].
+- High minus baseline: −0.007 [−0.024, 0.012].
+- 65×65 context minus full map: −0.023 [−0.041, −0.008].
+- 5× minus 1× scale: −0.001 [−0.003, 0.000].
+
+[Paired contrasts](analysis/hpc-continuous-value-v1/continuous-value-41529545/paired_contrasts.json).
+
+![Continuous value: target enlargement](analysis/hpc-continuous-value-v1/continuous_value_scale.png)
+
+![Continuous value: visible context](analysis/hpc-continuous-value-v1/continuous_value_context.png)
+
+![Continuous value: processing resolution](analysis/hpc-continuous-value-v1/continuous_value_resolution.png)
+
+![Continuous value: prediction vs truth](analysis/hpc-continuous-value-v1/continuous_value_scatter.png)
+
+These are numerical-error charts, not the earlier accuracy charts. The dashed line is a constant answer, not a model. Reproduce them with `python scripts/plot_continuous_value.py --run analysis/hpc-continuous-value-v1/continuous-value-41529545` ([plotting script](scripts/plot_continuous_value.py)).
+
+**What the raw answers show.** Predictions do not follow the true value within a map. The median per-map Spearman correlation between prediction and truth is about 0 (−0.03 to 0.05) in every full-map and context condition. Almost every answer is one of the five tick labels printed on the colorbar: 351–371 of 380 in each full-map and context condition, and 379–380 of 380 in each crop condition. They are usually the middle label (50%) or the fourth (75%), as the scatter plot shows.
+- **Crop conditions:** at 1× and 3× the model gave exactly one answer per map (19 distinct answers for 19 maps). At 1× it was the middle tick label for all 380 points, and at 5× for 377. 1× and 3× matched on 380 of 380 points, and 1× and 5× on 377. Their MAE therefore equals the midpoint constant almost exactly, rather than reflecting better reading of enlarged pixels.
+- **Full-map and context conditions:** these more often answered the 75% tick, which raised error because true values lean toward the low end of the colorbar (median reference at 0.40 of the range). Full baseline beat the midpoint constant on only 2 of 19 maps.
+
+The low-resolution and context differences above are statistically consistent but small. They mainly reflect which tick label the model defaults to, not more accurate reading.
+
+**Input check.** The behavior is not a rendering bug. Every point has its own image in every condition, all 20 per map. The marker sits at the image center, and the pixel under it matches the reference color. In the two 5× inputs below from one map (precipitation, colorbar 0.02–20.1 mm d⁻¹), both targets are visibly dark purple, near the low end. True values are 1.99 (left) and 4.41 (right). The model answered `10.1`, the middle tick label, for both, at 5× and on the full map.
+
+![Two scale_5x inputs from one map; the model answered 10.1 for both](analysis/hpc-continuous-value-v1/continuous_value_example_pair.png)
+
+**Is the model estimating and then rounding to the nearest tick?** No. If it were, the tick it answers would usually be the one nearest the true value. For answers that equal a tick label, the table compares the tick nearest the truth (rows) with the tick the model gave (columns), for the full map at baseline resolution:
+
+| Tick nearest true value ↓ / model answered → | 0 (min) | 1 | 2 (middle) | 3 | 4 (max) |
+|---|---|---|---|---|---|
+| 0 (min) | **0** | 11 | 39 | 28 | 1 |
+| 1 | 0 | **16** | 43 | 40 | 0 |
+| 2 (middle) | 0 | 13 | **29** | 53 | 0 |
+| 3 | 0 | 6 | 32 | **40** | 0 |
+| 4 (max) | 0 | 0 | 4 | **1** | 0 |
+
+Every row has roughly the same distribution, mostly the middle or fourth tick, whatever the true value. For the 79 points nearest the lowest tick, the model never answered the lowest tick. It matched the nearest tick on 85 of 356 on-tick answers. The expected number is 87.5 if it picked ticks at its usual overall rates while ignoring the image. Every condition is close to that chance level, for example 5× scale 103 vs 101.9, high resolution 89 vs 93.7, and context 65 108 vs 96.0.
+
+An answer counts as on-tick when it equals a tick's printed label, which is rounded to three significant figures, or its exact value. An earlier draft of this analysis compared answers only with the exact values and undercounted copied labels, for example `10.1` printed for 10.0756. The tick choice is effectively independent of the target's color. This rules out rounding of a correct estimate in the final answer. It does not rule out an estimate the model forms but never uses. [Tick analysis](analysis/hpc-continuous-value-v1/tick_analysis.json) · [Script](scripts/continuous_value_tick_analysis.py).
+
+**Next diagnostic (completed).** On the two development maps only, compare three things: a plain target-color patch next to the same colorbar, a prompt asking for the position along the colorbar (0–1), and a step-by-step prompt that asks for the target color before the value. The goal is to find which step fails: locating the target, matching its color to the colorbar, or converting that position to a number. Any prompt chosen from this would get a new versioned protocol and a single frozen run on the held-out maps. Submitted November 19, 2026 as HPC job **41574481** (360 calls). It completed the same day; see [Continuous-value diagnostic](#continuous-value-diagnostic--job-41574481-completed). [Submission record](analysis/hpc-continuous-value-diagnostic-v1/submission.json). The patch inputs use 20 evenly spaced colorbar colors per development map, because the development points cluster at the dark end. [Protocol](docs/continuous-value-diagnostic-protocol.md) · [Script](scripts/continuous_value_diagnostic.py) · [Launcher](slurm/run_continuous_value_diagnostic.sbatch).
+
+**Limitations.**
+- The 19 source groups can share scientific products or model outputs.
+- Points were sampled uniformly over eligible pixels, not balanced by value.
+- Full-range colorbars compress typical values when a map has outliers, and PNG color quantization limits precision.
+- These are behavioral results under one prompt. They do not identify an internal cause, such as an encoder bottleneck or attention failure.
+- The source target was 30 groups; only 21 were available (2 development, 19 evaluation).
+
+[Raw responses](analysis/hpc-continuous-value-v1/continuous-value-41529545/responses.jsonl) · [Scored answers](analysis/hpc-continuous-value-v1/continuous-value-41529545/answers.csv) · [Summary](analysis/hpc-continuous-value-v1/continuous-value-41529545/summary.json) · [Untouched HPC summaries](analysis/hpc-continuous-value-v1/continuous-value-41529545/hpc-original/) · [Submission](analysis/hpc-continuous-value-v1/evaluation-submission.json).
+
+### Representative saved input and output
+
+**`source02-point00`** is the first held-out point in sorted order, chosen in advance and not for its outcome. Source: ILAMB CRU4.02 diurnal temperature range, in K. Colorbar 0.733–21.474, ticks 0.73 / 5.92 / 11.10 / 16.29 / 21.47. Reference value **10.27**.
+
+| Condition | Actual input image | Raw model output |
+|---|---|---|
+| full_low / full_baseline | <img src="experiments/continuous-value-v1/images/source02-point00-full.png" width="260" alt="Actual model input"> | <code>16.3</code> / <code>16.3</code> |
+| full_high | (same image as above) | <code>11.1</code> |
+| scale_1x | <img src="experiments/continuous-value-v1/images/source02-point00-scale_1x.png" width="260" alt="Actual model input"> | <code>11.1</code> |
+| scale_5x | <img src="experiments/continuous-value-v1/images/source02-point00-scale_5x.png" width="260" alt="Actual model input"> | <code>11.1</code> |
+| context_65 | <img src="experiments/continuous-value-v1/images/source02-point00-context_65.png" width="260" alt="Actual model input"> | <code>11.1</code> |
+
+The 3×, 4×, 129 and 257 conditions also answered `11.1`. Every answer here is a rounded tick label. The true value falls near the middle tick, so the midpoint answer happens to be close for this point.
+
